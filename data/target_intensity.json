@@ -1,29 +1,47 @@
 [
   {
-    "country": "Iran",
-    "attacks": "14",
-    "previous": "2",
-    "intensity": "High",
-    "trend": "up",
-    "deltaPct": 600,
-    "class": "intensity-high"
-  },
-  {
     "country": "Israel",
-    "attacks": "12",
+    "attacks": "17",
     "previous": "0",
-    "intensity": "High",
+    "intensity": "Critical",
     "trend": "up",
     "deltaPct": null,
     "class": "intensity-high"
   },
   {
+    "country": "Iran",
+    "attacks": "10",
+    "previous": "2",
+    "intensity": "High",
+    "trend": "up",
+    "deltaPct": 400,
+    "class": "intensity-high"
+  },
+  {
+    "country": "Lebanon",
+    "attacks": "4",
+    "previous": "0",
+    "intensity": "Medium",
+    "trend": "up",
+    "deltaPct": null,
+    "class": "intensity-med"
+  },
+  {
+    "country": "Syria",
+    "attacks": "4",
+    "previous": "0",
+    "intensity": "Medium",
+    "trend": "up",
+    "deltaPct": null,
+    "class": "intensity-med"
+  },
+  {
     "country": "Yemen",
-    "attacks": "2",
+    "attacks": "4",
     "previous": "1",
     "intensity": "Medium",
     "trend": "up",
-    "deltaPct": 100,
+    "deltaPct": 300,
     "class": "intensity-med"
   },
   {
@@ -36,39 +54,21 @@
     "class": "intensity-med"
   },
   {
-    "country": "Syria",
-    "attacks": "1",
-    "previous": "0",
-    "intensity": "Low",
-    "trend": "up",
-    "deltaPct": null,
-    "class": "intensity-low"
-  },
-  {
     "country": "Saudi Arabia",
-    "attacks": "1",
+    "attacks": "2",
     "previous": "0",
-    "intensity": "Low",
+    "intensity": "Medium",
     "trend": "up",
     "deltaPct": null,
-    "class": "intensity-low"
-  },
-  {
-    "country": "Lebanon",
-    "attacks": "0",
-    "previous": "0",
-    "intensity": "Low",
-    "trend": "down",
-    "deltaPct": 0,
-    "class": "intensity-low"
+    "class": "intensity-med"
   },
   {
     "country": "Jordan",
-    "attacks": "0",
+    "attacks": "1",
     "previous": "0",
     "intensity": "Low",
-    "trend": "down",
-    "deltaPct": 0,
+    "trend": "up",
+    "deltaPct": null,
     "class": "intensity-low"
   }
 ]
