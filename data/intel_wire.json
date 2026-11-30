@@ -1,5 +1,133 @@
 [
   {
+    "titleEn": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+    "titleAr": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+    "link": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+    "source": "The Hacker News",
+    "pubDate": 1796017567000,
+    "summaryEn": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS…",
+    "summaryAr": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS…",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Yemen president to continue military operations ‘until Houthis defeated’",
+    "titleAr": "Yemen president to continue military operations ‘until Houthis defeated’",
+    "link": "https://www.aljazeera.com/news/2026/11/30/yemen-president-to-continue-military-operations-until-houthis-defeated?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1796017316000,
+    "summaryEn": "Yemeni President Rashad al-Alimi gives updates on ongoing military operations across Marib, Taiz, Saada and Hodeidah.",
+    "summaryAr": "Yemeni President Rashad al-Alimi gives updates on ongoing military operations across Marib, Taiz, Saada and Hodeidah.",
+    "tags": [
+      {
+        "textEn": "MARITIME",
+        "textAr": "ملاحة بحرية",
+        "class": "tag-urgent"
+      }
+    ]
+  },
+  {
+    "titleEn": "Oil heads for first monthly loss in five on Middle East exports - TradingView",
+    "titleAr": "Oil heads for first monthly loss in five on Middle East exports - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR2xSMUozMkU2T2kxLUNhdmNwYjRNS0lOTWhscl9QYzZ0ZHJuOXQ1S0RFMGYwU3NhZDVBV0dEUUFLX0JKTE1GZFhMT1o0SThRb2pkTVB0NV9xSWdrWFBkNGMzaDRUNzFIbGR2aVA1YjdWaVNRVWRIRmtMd3JSUldWYWc1N3V0SU1rLUhkNnNNcHhybWEtM192ZVpDQ00zSllGSHZRQVlCZ05STGVkd2tGcm1qWF81NExoWGdaamszMDBKRWlFRXVLS1pIV1hWUQ?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1796012340000,
+    "summaryEn": "Oil heads for first monthly loss in five on Middle East exports TradingView",
+    "summaryAr": "Oil heads for first monthly loss in five on Middle East exports TradingView",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
+    "titleAr": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
+    "link": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1796011060000,
+    "summaryEn": "Iran's navy also says three oil tankers hit mines in the Strait of Hormuz, blaming 'misleading assurances' from the US.",
+    "summaryAr": "Iran's navy also says three oil tankers hit mines in the Strait of Hormuz, blaming 'misleading assurances' from the US.",
+    "tags": [
+      {
+        "textEn": "MARITIME",
+        "textAr": "ملاحة بحرية",
+        "class": "tag-urgent"
+      }
+    ]
+  },
+  {
+    "titleEn": "Israel to seek death penalty for Palestinian in first case under new law",
+    "titleAr": "Israel to seek death penalty for Palestinian in first case under new law",
+    "link": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1796004251000,
+    "summaryEn": "Israel military intends to indict Qadri Samara, accused of killing a settler in occupied West Bank, under amended law.",
+    "summaryAr": "Israel military intends to indict Qadri Samara, accused of killing a settler in occupied West Bank, under amended law.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Oil heads for first monthly loss in five on Middle East exports - Tri-City Herald",
+    "titleAr": "Oil heads for first monthly loss in five on Middle East exports - Tri-City Herald",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQVNuYzBqZXVwamN0Qml2ZXRCM3M5X3N3ZmxacTVXaHJkVG1hSlVWZzQ4Uk1xN09uQXd4RDBBSHhXVVpsV1lVSWwtS3Bsaks2NUhKT2o3TkRrMTZGVEFSa25OSGZSMGdxb2pXZzFZcTlFaXJQOWpzUlhrMDRSQ29yQktld0VIdw?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1796003587000,
+    "summaryEn": "Oil heads for first monthly loss in five on Middle East exports Tri-City Herald",
+    "summaryAr": "Oil heads for first monthly loss in five on Middle East exports Tri-City Herald",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Israel approves pilot entry of foreign forces into Gaza to disarm Hamas",
+    "titleAr": "Israel approves pilot entry of foreign forces into Gaza to disarm Hamas",
+    "link": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1795996954000,
+    "summaryEn": "Israeli cabinet clears first contingent of the US-backed International Stabilization Force into Palestinian territory.",
+    "summaryAr": "Israeli cabinet clears first contingent of the US-backed International Stabilization Force into Palestinian territory.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Iran war live: US claims to destroy Iranian mine-laying vessel in Hormuz",
+    "titleAr": "Iran war live: US claims to destroy Iranian mine-laying vessel in Hormuz",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1795996800000,
+    "summaryEn": "Araghchi says 'no new development' in indirect talks with the US, as Saudi-led coalition and Houthis trade attacks.",
+    "summaryAr": "Araghchi says 'no new development' in indirect talks with the US, as Saudi-led coalition and Houthis trade attacks.",
+    "tags": [
+      {
+        "textEn": "MARITIME",
+        "textAr": "ملاحة بحرية",
+        "class": "tag-urgent"
+      }
+    ]
+  },
+  {
     "titleEn": "Iran's supreme leader orders intelligence ministry overhaul - Reuters",
     "titleAr": "Iran's supreme leader orders intelligence ministry overhaul - Reuters",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNem0tdVpsLUNBOTdVUXdSV181V05pSkgxNVl5eGp6M3luUnAwRlc4SXMxWkNSV0NrYWJqQmZsOHg2Ui1GYVBRVGJUY0JfcHVtaDV0eGhGSFN5VHN0M2VBZktyeHJ0Mk1kMkJHSDZQVWlDNmdVMF9WNkFCS0JkeHhZTWJuQUxCaHA2NExpbi1ldnZkM0dPNW5WZ3d2U2RGZ3BOa25XSTM5RVBiWEZEdGQwT253?oc=5",
@@ -32,66 +160,18 @@
     ]
   },
   {
-    "titleEn": "Eisenkot plays down prospect of forming unity government with Netanyahu",
-    "titleAr": "Eisenkot plays down prospect of forming unity government with Netanyahu",
-    "link": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1795983384000,
-    "summaryEn": "Two hold a 'businesslike' meeting after Netanyahu offers to temporarily relinquish power in a unity Israeli government.",
-    "summaryAr": "Two hold a 'businesslike' meeting after Netanyahu offers to temporarily relinquish power in a unity Israeli government.",
+    "titleEn": "Israel approves limited International Stabilization Force mission to enter Gaza - Reuters",
+    "titleAr": "Israel approves limited International Stabilization Force mission to enter Gaza - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX2dHc0E4MEpMM0thcDdIVGNuRmZ5aU9VaW1zTzVheWhpaGhnUHdxS2U0QWtTYm0xT1RQLWFVZlVwOW5rMkRld05EeW9teFN4dXJ4VEM2ZkVyS3NOaldwTE83NjVENzYtY1dmMk1uQW5NRFVqWFNaelNoeWRrM20wX21rU3BpWWdmRWNNTTZxY1ZUTkJTZktSWk1JWWl1eUUyczJGa1pzZm1wZnhEb1FLQi15dUZZczROMWg1a25FRWpQR2ppUHljeVdR?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1795983840000,
+    "summaryEn": "Israel approves limited International Stabilization Force mission to enter Gaza Reuters",
+    "summaryAr": "Israel approves limited International Stabilization Force mission to enter Gaza Reuters",
     "tags": [
       {
         "textEn": "INTEL",
         "textAr": "استخبارات",
         "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Where things stand after Eisenkot-Netanyahu coalition talks",
-    "titleAr": "Where things stand after Eisenkot-Netanyahu coalition talks",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/where-things-stand-after-eisenkot-netanyahu-coalition-talks?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1795980765000,
-    "summaryEn": "Israel’s Prime Minister-designate Gadi Eisenkot is downplaying the prospect of forming a unity government.",
-    "summaryAr": "Israel’s Prime Minister-designate Gadi Eisenkot is downplaying the prospect of forming a unity government.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "War of words: Israel’s ‘Jewish terrorism’ debate",
-    "titleAr": "War of words: Israel’s ‘Jewish terrorism’ debate",
-    "link": "https://www.aljazeera.com/video/the-listening-post/2026/11/29/war-of-words-israels-jewish-terrorism-debate?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1795980623000,
-    "summaryEn": "As Gaza fades from headlines, West Bank violence spikes - and Israeli media wrestle with the idea of ‘Jewish terrorism’.",
-    "summaryAr": "As Gaza fades from headlines, West Bank violence spikes - and Israeli media wrestle with the idea of ‘Jewish terrorism’.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Saudi-led coalition urges Houthis to return to negotiations",
-    "titleAr": "Saudi-led coalition urges Houthis to return to negotiations",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-urges-houthis-to-return-to-negotiations?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1795979653000,
-    "summaryEn": "Saudi-led coalition spokesperson Turki al-Maliki says Yemen’s war could end “tomorrow” if the Houthis return to talks.",
-    "summaryAr": "Saudi-led coalition spokesperson Turki al-Maliki says Yemen’s war could end “tomorrow” if the Houthis return to talks.",
-    "tags": [
-      {
-        "textEn": "MARITIME",
-        "textAr": "ملاحة بحرية",
-        "class": "tag-urgent"
       }
     ]
   },
@@ -119,38 +199,6 @@
     "pubDate": 1795973219000,
     "summaryEn": "Israel's Eisenkot plays down unity government option after meeting Netanyahu Reuters",
     "summaryAr": "Israel's Eisenkot plays down unity government option after meeting Netanyahu Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Israeli politician vows to build Jewish temple at Al-Aqsa",
-    "titleAr": "Israeli politician vows to build Jewish temple at Al-Aqsa",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/israeli-politician-vows-to-build-jewish-temple-at-al-aqsa?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1795972851000,
-    "summaryEn": "Israeli politician Moshe Feiglin vowed to build a Jewish temple at Al-Aqsa Mosque in occupied East Jerusalem.",
-    "summaryAr": "Israeli politician Moshe Feiglin vowed to build a Jewish temple at Al-Aqsa Mosque in occupied East Jerusalem.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Jerusalem Daily: Netanyahu offers to rotate Israeli premiership",
-    "titleAr": "Jerusalem Daily: Netanyahu offers to rotate Israeli premiership",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/jerusalem-daily-netanyahu-offers-to-rotate-israeli-premiership?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1795972225000,
-    "summaryEn": "Israeli caretaker Prime Minister Benjamin Netanyahu has proposed a rotating premiership with his rival Gadi Eisenkot.",
-    "summaryAr": "Israeli caretaker Prime Minister Benjamin Netanyahu has proposed a rotating premiership with his rival Gadi Eisenkot.",
     "tags": [
       {
         "textEn": "INTEL",
@@ -192,13 +240,13 @@
     ]
   },
   {
-    "titleEn": "Mezzan Holding Updates On Unit's Distribution Agreement With Johnson & Johnson (Middle East) - TradingView",
-    "titleAr": "Mezzan Holding Updates On Unit's Distribution Agreement With Johnson & Johnson (Middle East) - TradingView",
-    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPVGxIcmxwbms0ak5jZ09pTHVEUUpQM3J4M0RNXy1xUW1nUS05SnVNOUJCQV90ZU41MWNscUpIT3dkbFhxUU5ZdThmNG0tX1dzTU9BZzJMeGNuaEY0VV81LVhUVl84MDd5NTYwdGtOOElTTTNmV3gxNE5PaE1DeDBwVHZPZjdYMmw3S3pDQlRzdnB0RFdURDVXTUM4RGNMdlY5UzNCc2UzUDlNeWhDcEJlbFpJLWRrSzRTNHZEX0hTT1dPV0pFMTVsWk4tT1I5Znlnb0YxZGJtZnI0bGc4TW1wbTVIbVl3SHB3RWo2TjNpMA?oc=5",
+    "titleEn": "Iran War Upends IEA’s Oil Market Outlook as Global Supply and Demand to Contract in 2026 - EnergyNow.com",
+    "titleAr": "Iran War Upends IEA’s Oil Market Outlook as Global Supply and Demand to Contract in 2026 - EnergyNow.com",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPak5XcGxWUXBlNVhTbFd3RkFvM2dzMUdvcm84a3Nzc2hxLVJYMU1zOHBsYlY0eV90Z2NlY0xDajNSdUxweFJ6WVprRjNzOHVrT0cwbXM0LUZvRHRmdF9VMEN0NUZpZ1VjYjFNeEdiSHZ1SHpyZ2otTVhyLXVsb09yVm1NUUhQM2dMMUNkQjFCalh1a2Y3bjlqX1ZNOHFVRDM5Ylh2clBwd0JmTUFtcmZUeUUyRnhsRXNjeUE?oc=5",
     "source": "Reuters (Google News)",
-    "pubDate": 1795930620000,
-    "summaryEn": "Mezzan Holding Updates On Unit's Distribution Agreement With Johnson & Johnson (Middle East) TradingView",
-    "summaryAr": "Mezzan Holding Updates On Unit's Distribution Agreement With Johnson & Johnson (Middle East) TradingView",
+    "pubDate": 1795906214000,
+    "summaryEn": "Iran War Upends IEA’s Oil Market Outlook as Global Supply and Demand to Contract in 2026 EnergyNow.com",
+    "summaryAr": "Iran War Upends IEA’s Oil Market Outlook as Global Supply and Demand to Contract in 2026 EnergyNow.com",
     "tags": [
       {
         "textEn": "INTEL",
@@ -256,6 +304,22 @@
     ]
   },
   {
+    "titleEn": "Iran's flogging of singer was warning from anxious hardliners, insiders say - Reuters",
+    "titleAr": "Iran's flogging of singer was warning from anxious hardliners, insiders say - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdHEwNVJXaUs1bXFUR0FoQUQ2TTJWNThDakwyUkMxZk41VlYwYUthWVdNck1vT3pIY1BZdjQ4S3RIOFZuUlRjRUZoRUxxTmRaOVI1ZjU2RURfVzJMSGo0RVpnZ29XTmlXeV9zbExvOWMwdEZ6a0ozQzBZNkhsQWpsamFrTnlLMUgwTnpHd2htUTdrRUw3a0F5V1lTUDI2dDRTbjQ1UjBObzdKUm50N2hfTHNzVE1hSDNGMng0?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1795876004000,
+    "summaryEn": "Iran's flogging of singer was warning from anxious hardliners, insiders say Reuters",
+    "summaryAr": "Iran's flogging of singer was warning from anxious hardliners, insiders say Reuters",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
     "titleEn": "Adviser to Iran's supreme leader warns Iraq not to become 'tool of Trump' - L'Orient Today",
     "titleAr": "Adviser to Iran's supreme leader warns Iraq not to become 'tool of Trump' - L'Orient Today",
     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcVRHdjlUdnFHSEZaOXZrYmlLYXRZLWRGTUJqVUVvQ0FSV1I4SkhsaW9TZTRfTnhndnVDNWZXeDUxRktOaWh0NXd4MkZGQTRyRjJ1bjNXZGJlQ0lxQV90bkVZVGg1VEVDVU5jbExQcDFfNmNHeUZGVmhaV2liUXNqVzF6SWk1VTJKa0YwRTJMbEJib2YxQjNQVEVVT202NEt4Tk5GM2VTdzlXNFJ5Z0ZPU2p4VkwxNGZ3clg4bTctbGI?oc=5",
@@ -288,22 +352,6 @@
     ]
   },
   {
-    "titleEn": "Iran War Upends IEA’s Oil Market Outlook as Global Supply and Demand to Contract in 2026 - EnergyNow.com",
-    "titleAr": "Iran War Upends IEA’s Oil Market Outlook as Global Supply and Demand to Contract in 2026 - EnergyNow.com",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPak5XcGxWUXBlNVhTbFd3RkFvM2dzMUdvcm84a3Nzc2hxLVJYMU1zOHBsYlY0eV90Z2NlY0xDajNSdUxweFJ6WVprRjNzOHVrT0cwbXM0LUZvRHRmdF9VMEN0NUZpZ1VjYjFNeEdiSHZ1SHpyZ2otTVhyLXVsb09yVm1NUUhQM2dMMUNkQjFCalh1a2Y3bjlqX1ZNOHFVRDM5Ylh2clBwd0JmTUFtcmZUeUUyRnhsRXNjeUE?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1795868683000,
-    "summaryEn": "Iran War Upends IEA’s Oil Market Outlook as Global Supply and Demand to Contract in 2026 EnergyNow.com",
-    "summaryAr": "Iran War Upends IEA’s Oil Market Outlook as Global Supply and Demand to Contract in 2026 EnergyNow.com",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
     "titleEn": "Oil Majors’ Output in the Middle East - Energy News, Top Headlines, Commentaries, Features & Events - EnergyNow.com",
     "titleAr": "Oil Majors’ Output in the Middle East - Energy News, Top Headlines, Commentaries, Features & Events - EnergyNow.com",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxeFpxWkNNYlVBb1pyTDBwaHFjaFdDbTFtaXV4RFRyYzc1NVg4cy1xbjNvTHM5Q25UWEM4NXpnTXE5a3lGYV9fRHhzZUQyTlJ1blRtN291Smw2RTkzZzMyRkFndWJGS3Ffc1lkRkZNOGZGS3NYUkE?oc=5",
@@ -311,22 +359,6 @@
     "pubDate": 1795868459000,
     "summaryEn": "Oil Majors’ Output in the Middle East - Energy News, Top Headlines, Commentaries, Features & Events EnergyNow.com",
     "summaryAr": "Oil Majors’ Output in the Middle East - Energy News, Top Headlines, Commentaries, Features & Events EnergyNow.com",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Iran's flogging of singer was warning from anxious hardliners, insiders say - Reuters",
-    "titleAr": "Iran's flogging of singer was warning from anxious hardliners, insiders say - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdHEwNVJXaUs1bXFUR0FoQUQ2TTJWNThDakwyUkMxZk41VlYwYUthWVdNck1vT3pIY1BZdjQ4S3RIOFZuUlRjRUZoRUxxTmRaOVI1ZjU2RURfVzJMSGo0RVpnZ29XTmlXeV9zbExvOWMwdEZ6a0ozQzBZNkhsQWpsamFrTnlLMUgwTnpHd2htUTdrRUw3a0F5V1lTUDI2dDRTbjQ1UjBObzdKUm50N2hfTHNzVE1hSDNGMng0?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1795850040000,
-    "summaryEn": "Iran's flogging of singer was warning from anxious hardliners, insiders say Reuters",
-    "summaryAr": "Iran's flogging of singer was warning from anxious hardliners, insiders say Reuters",
     "tags": [
       {
         "textEn": "INTEL",
@@ -679,38 +711,6 @@
     "pubDate": 1795533448000,
     "summaryEn": "Nearly 1,000 children are among those killed or injured by explosives left over from the conflict, figures show.",
     "summaryAr": "Nearly 1,000 children are among those killed or injured by explosives left over from the conflict, figures show.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation",
-    "titleAr": "VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation",
-    "link": "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
-    "source": "The Hacker News",
-    "pubDate": 1795526906000,
-    "summaryEn": "Broadcom has shipped patches to address 23 vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Avi Load Balancer, including one critical bug that could be abuse…",
-    "summaryAr": "Broadcom has shipped patches to address 23 vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Avi Load Balancer, including one critical bug that could be abuse…",
-    "tags": [
-      {
-        "textEn": "ZERO-DAY",
-        "textAr": "يوم-الصفر",
-        "class": "tag-purple"
-      }
-    ]
-  },
-  {
-    "titleEn": "Google Researcher Shows How a Single Bit Change in .NET Files Bypassed Windows Code Integrity",
-    "titleAr": "Google Researcher Shows How a Single Bit Change in .NET Files Bypassed Windows Code Integrity",
-    "link": "https://thehackernews.com/2026/11/google-researcher-shows-how-single-bit.html",
-    "source": "The Hacker News",
-    "pubDate": 1795521720000,
-    "summaryEn": "A quirk in how the .NET Framework loads a program file let a local attacker run untrusted code past two separate protections on Windows built to block it, Google Project Zero resea…",
-    "summaryAr": "A quirk in how the .NET Framework loads a program file let a local attacker run untrusted code past two separate protections on Windows built to block it, Google Project Zero resea…",
     "tags": [
       {
         "textEn": "INTEL",
