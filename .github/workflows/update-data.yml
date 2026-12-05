@@ -30,15 +30,25 @@ jobs:
       - name: Validate generated artifacts before committing
         run: node scripts/validate-data.cjs
 
-      - name: Commit and push updated data
+      # A bot push using the built-in token does not trigger ordinary CI;
+      # run the SAME complete release gate against the new observations first.
+      - name: Full independent CI against freshly generated CTI observations
+        run: npm run ci
+
+      - name: Commit and publish schema-approved CTI snapshot
+        if: github.ref == 'refs/heads/main'
+        shell: bash
         run: |
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/
-          if git diff --staged --quiet; then
-            echo "No data changes in this cycle."
+          set -euo pipefail
+          git add -- data/
+          node scripts/check-cti-publish-paths.cjs
+          if git diff --cached --quiet; then
+            echo "No CTI changes in this cycle."
             exit 0
           fi
-          git commit -m "chore(data): auto-update Middle East intel wire, CVEs and target intensity"
-          git pull origin main --rebase
-          git push
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore(data): schema- and CI-verified CTI snapshot"
+          # Fast-forward-only. Never rebase onto untested source changes.
+          # If main advanced, fail visibly; the next scheduled cycle recovers.
+          git push origin HEAD:refs/heads/main
