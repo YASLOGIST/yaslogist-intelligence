@@ -93,21 +93,44 @@ jobs:
           });
           NODE
 
-      - name: Commit generated assets
+      - name: Validate generated README data before publication
+        run: node scripts/validate-readme-assets.cjs
+
+      - name: Publish only verified assets to content-only branch
+        if: github.ref == 'refs/heads/main'
         shell: bash
-        env:
-          BRANCH: ${{ github.ref_name }}
         run: |
           set -euo pipefail
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add assets/github-contribution-grid-snake-dark.svg assets/readme-telemetry/
+          branch="automation/intelligence-readme-assets"
+          temp="$(mktemp -d)"
+          mkdir -p "$temp/output/assets/readme-telemetry"
+          cp assets/github-contribution-grid-snake-dark.svg "$temp/output/assets/"
+          cp assets/readme-telemetry/quality.json \
+            assets/readme-telemetry/surface.json \
+            assets/readme-telemetry/site-latency.json \
+            "$temp/output/assets/readme-telemetry/"
 
-          if git diff --staged --quiet; then
-            echo 'Kinetic assets are already current.'
-            exit 0
+          git fetch origin "refs/heads/$branch:refs/remotes/origin/$branch" --no-tags
+          git worktree add --detach "$temp/data" "refs/remotes/origin/$branch"
+          expected="$(printf '%s\n' \
+            assets/github-contribution-grid-snake-dark.svg \
+            assets/readme-telemetry/quality.json \
+            assets/readme-telemetry/site-latency.json \
+            assets/readme-telemetry/surface.json)"
+          actual="$(git -C "$temp/data" ls-tree -r --name-only HEAD)"
+          if [[ "$actual" != "$expected" ]]; then
+            echo "::error::Unexpected content-only branch structure; aborting publication"
+            exit 1
           fi
 
-          git commit -m 'chore(readme): refresh kinetic motion and telemetry'
-          git pull --rebase origin "$BRANCH"
-          git push origin "HEAD:$BRANCH"
+          cp "$temp/output/assets/github-contribution-grid-snake-dark.svg" "$temp/data/assets/"
+          cp "$temp/output/assets/readme-telemetry/"*.json "$temp/data/assets/readme-telemetry/"
+          git -C "$temp/data" add -A -- assets/
+          if git -C "$temp/data" diff --cached --quiet; then
+            echo "No new README data; source remains unchanged."
+            exit 0
+          fi
+          git -C "$temp/data" config user.name "github-actions[bot]"
+          git -C "$temp/data" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C "$temp/data" commit -m "chore(kinetic): refresh README-only motion and telemetry"
+          git -C "$temp/data" push origin "HEAD:refs/heads/$branch"
