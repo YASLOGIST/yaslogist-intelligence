@@ -10,11 +10,11 @@
   },
   {
     "country": "Israel",
-    "attacks": "7",
+    "attacks": "10",
     "previous": "1",
     "intensity": "High",
     "trend": "up",
-    "deltaPct": 600,
+    "deltaPct": 900,
     "class": "intensity-high"
   },
   {
@@ -27,8 +27,8 @@
     "class": "intensity-high"
   },
   {
-    "country": "Yemen",
-    "attacks": "4",
+    "country": "Syria",
+    "attacks": "2",
     "previous": "0",
     "intensity": "Medium",
     "trend": "up",
@@ -36,7 +36,7 @@
     "class": "intensity-med"
   },
   {
-    "country": "Syria",
+    "country": "Yemen",
     "attacks": "2",
     "previous": "0",
     "intensity": "Medium",
