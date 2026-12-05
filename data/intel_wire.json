@@ -1,12 +1,12 @@
 [
   {
-    "titleEn": "US F-16 jet crashes near Strait of Hormuz, Trump says pilot ‘in good shape’",
-    "titleAr": "US F-16 jet crashes near Strait of Hormuz, Trump says pilot ‘in good shape’",
-    "link": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
+    "titleEn": "Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs Sanaa",
+    "titleAr": "Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs Sanaa",
+    "link": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss",
     "source": "Al Jazeera",
-    "pubDate": 1796436888000,
-    "summaryEn": "Investigation under way to determine whether the aircraft went down due to enemy fire or a technical malfunction.",
-    "summaryAr": "Investigation under way to determine whether the aircraft went down due to enemy fire or a technical malfunction.",
+    "pubDate": 1796473891000,
+    "summaryEn": "The Saudi-led coalition said it intercepted and destroyed several drones launched by the Houthis towards the kingdom.",
+    "summaryAr": "The Saudi-led coalition said it intercepted and destroyed several drones launched by the Houthis towards the kingdom.",
     "tags": [
       {
         "textEn": "MARITIME",
@@ -16,13 +16,29 @@
     ]
   },
   {
-    "titleEn": "Rights group urges probe into suspected Israeli looting of property in Gaza",
-    "titleAr": "Rights group urges probe into suspected Israeli looting of property in Gaza",
-    "link": "https://www.aljazeera.com/news/2026/12/5/rights-group-urges-probe-into-suspected-israeli-looting-of-property-in-gaza?traffic_source=rss",
+    "titleEn": "US F-16 aircraft downed near Hormuz: What happened and how?",
+    "titleAr": "US F-16 aircraft downed near Hormuz: What happened and how?",
+    "link": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss",
     "source": "Al Jazeera",
-    "pubDate": 1796433679000,
-    "summaryEn": "Euro-Med Human Rights Monitor raises suspicions of Israel exporting metals from Gaza rubble to Europe.",
-    "summaryAr": "Euro-Med Human Rights Monitor raises suspicions of Israel exporting metals from Gaza rubble to Europe.",
+    "pubDate": 1796470170000,
+    "summaryEn": "Conflicting reports emerge as US F-16 jet crashes near Iranian waters.",
+    "summaryAr": "Conflicting reports emerge as US F-16 jet crashes near Iranian waters.",
+    "tags": [
+      {
+        "textEn": "MARITIME",
+        "textAr": "ملاحة بحرية",
+        "class": "tag-urgent"
+      }
+    ]
+  },
+  {
+    "titleEn": "Qatar PM calls for dialogue ‘to save lives’ in Middle East and beyond",
+    "titleAr": "Qatar PM calls for dialogue ‘to save lives’ in Middle East and beyond",
+    "link": "https://www.aljazeera.com/news/2026/12/5/qatar-pm-calls-for-dialogue-to-save-lives-in-middle-east-and-beyond?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1796469083000,
+    "summaryEn": "Heads of government and ministers meet in Doha to discuss cooperation and reducing reliance on Washington in diplomacy.",
+    "summaryAr": "Heads of government and ministers meet in Doha to discuss cooperation and reducing reliance on Washington in diplomacy.",
     "tags": [
       {
         "textEn": "INTEL",
@@ -32,13 +48,125 @@
     ]
   },
   {
-    "titleEn": "US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape' - Reuters",
-    "titleAr": "US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape' - Reuters",
+    "titleEn": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+    "titleAr": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+    "source": "The Hacker News",
+    "pubDate": 1796468699000,
+    "summaryEn": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vu…",
+    "summaryAr": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vu…",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Gaza families face winter storms in fragile, flooded tents",
+    "titleAr": "Gaza families face winter storms in fragile, flooded tents",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/gaza-families-face-winter-storms-in-fragile-flooded-tents?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1796468053000,
+    "summaryEn": "Displaced families in Gaza are struggling to survive winter in fragile tents, with little food and no shelter.",
+    "summaryAr": "Displaced families in Gaza are struggling to survive winter in fragile tents, with little food and no shelter.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "What’s next for Lebanon; could Hezbollah clash with the government?",
+    "titleAr": "What’s next for Lebanon; could Hezbollah clash with the government?",
+    "link": "https://www.aljazeera.com/news/2026/12/5/whats-next-for-lebanon-could-hezbollah-clash-with-the-government?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1796467341000,
+    "summaryEn": "Protests continue to rage as government aims to disarm Iran-backed group - could it lead to a conflict?",
+    "summaryAr": "Protests continue to rage as government aims to disarm Iran-backed group - could it lead to a conflict?",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Stopping war in Trump’s age of hard power | Episode 3",
+    "titleAr": "Stopping war in Trump’s age of hard power | Episode 3",
+    "link": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1796467159000,
+    "summaryEn": "In an age of quick-fix peace deals, drone warfare and shifting powers, is the art of conflict negotiation dead?",
+    "summaryAr": "In an age of quick-fix peace deals, drone warfare and shifting powers, is the art of conflict negotiation dead?",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "‘Enough with the siege’: Gaza’s residents battle floodwaters and disease",
+    "titleAr": "‘Enough with the siege’: Gaza’s residents battle floodwaters and disease",
+    "link": "https://www.aljazeera.com/news/2026/12/5/enough-with-the-siege-gazas-residents-battle-flooding-disease?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1796462849000,
+    "summaryEn": "Twelve displacement camps flood overnight as storms batter Gaza, and WHO warns flooding is driving meningitis outbreak.",
+    "summaryAr": "Twelve displacement camps flood overnight as storms batter Gaza, and WHO warns flooding is driving meningitis outbreak.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "In Yemen’s besieged Taiz, war forces children to learn from home",
+    "titleAr": "In Yemen’s besieged Taiz, war forces children to learn from home",
+    "link": "https://www.aljazeera.com/features/2026/12/5/in-yemens-besieged-taiz-war-forces-children-to-learn-from-home?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1796461079000,
+    "summaryEn": "More than half a million students face disruption to their education as war forces schools in Taiz to close.",
+    "summaryAr": "More than half a million students face disruption to their education as war forces schools in Taiz to close.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Donald Trump: Rescued US F-16 pilot is in ‘great shape' after going down near Iran - The Jerusalem Post",
+    "titleAr": "Donald Trump: Rescued US F-16 pilot is in ‘great shape' after going down near Iran - The Jerusalem Post",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wZVlHanYzTlU2RW5oUGNjQXRkM2lFQnVCb3UtZ1hzcE85WjRBU0JWSmlsVUVGZ2pramt3bFNiZzlDbnAxUXl6R0xXNG1tWW9aUVp1UVZmUmRTVXcxeW9idlBxQ1RGZGdHdWc?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1796460468000,
+    "summaryEn": "Donald Trump: Rescued US F-16 pilot is in ‘great shape' after going down near Iran The Jerusalem Post",
+    "summaryAr": "Donald Trump: Rescued US F-16 pilot is in ‘great shape' after going down near Iran The Jerusalem Post",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "US F-16 pilot in good condition after fighter downed near Iran, US military says - Reuters",
+    "titleAr": "US F-16 pilot in good condition after fighter downed near Iran, US military says - Reuters",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5",
     "source": "Reuters (Google News)",
-    "pubDate": 1796429976000,
-    "summaryEn": "US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape' Reuters",
-    "summaryAr": "US F-16 fighter jet goes down near Iran, Trump says pilot 'in great shape' Reuters",
+    "pubDate": 1796456994000,
+    "summaryEn": "US F-16 pilot in good condition after fighter downed near Iran, US military says Reuters",
+    "summaryAr": "US F-16 pilot in good condition after fighter downed near Iran, US military says Reuters",
     "tags": [
       {
         "textEn": "INTEL",
@@ -48,29 +176,61 @@
     ]
   },
   {
-    "titleEn": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
-    "titleAr": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1796428800000,
-    "summaryEn": "A US F-16 war jet crashes near the Strait of Hormuz, with the pilot rescued and the cause currently under investigation.",
-    "summaryAr": "A US F-16 war jet crashes near the Strait of Hormuz, with the pilot rescued and the cause currently under investigation.",
+    "titleEn": "Middle East latest: Ballistic missile targeting Riyadh intercepted - The National",
+    "titleAr": "Middle East latest: Ballistic missile targeting Riyadh intercepted - The National",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbFZRV0RZN0E1VGY2VXZmWTV5aG9WV1M1NTMzb3dPNTdod3M5Z2R5RXJIemlvN2JEQ2dMR19HM1U5cGNkZGgyd095WFJIemVFdkVDZU56Vks3TVh1TWxfLVJYakVhcjViX3VjMVJwT3NUdS1TZ29hd0JyT0RPMVd4NF9fWnd5YURQSTFwRGFMZ3BWUQ?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1796454197000,
+    "summaryEn": "Middle East latest: Ballistic missile targeting Riyadh intercepted The National",
+    "summaryAr": "Middle East latest: Ballistic missile targeting Riyadh intercepted The National",
     "tags": [
       {
-        "textEn": "MARITIME",
-        "textAr": "ملاحة بحرية",
-        "class": "tag-urgent"
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
       }
     ]
   },
   {
-    "titleEn": "Palestinian dies of medical neglect in Israeli prison, rights groups say",
-    "titleAr": "Palestinian dies of medical neglect in Israeli prison, rights groups say",
-    "link": "https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss",
+    "titleEn": "Middle East war: 4 things UAE residents need to know today - Gulf News",
+    "titleAr": "Middle East war: 4 things UAE residents need to know today - Gulf News",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSGUxMVhJVXhEX1B5azI5a1p3bktUd2Vmc1ZJcDRicVZ2SWJNZzY1Mi1zeWRaSEt2MHJiRDlwdFZqOVFITDFndmtsUUVkQkE5dTZfOHZROXpuWWZGMGpyMTJSUFJoR3YwV0I2RmtMNlJCbDNtb2Jad0xYcnR0VVk5dVpkNTNSUDJzTkY5enE2a011S1BnUVdkZldR0gGqAUFVX3lxTE1VSDVvQzFUUlRodjJvZE1QSkpyVEM2Z05fMGVoeGs3X2p1cm1ZZElHaEhXcmJqd21YSTBKNWM5ZVJwUkVKTGFfVDJRMFVVMEVuQmhQRVhLQVpRRG1GVjRFTUExY2FQWWx2bUVYMmNrYlFSeDlsRlFObnpSVkFOLWlLSkluWVdJZkZ4a1h1YXFTckZicDFHLXA3cXlNYjdnZHBMRnA4akhuYlNn?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1796453241000,
+    "summaryEn": "Middle East war: 4 things UAE residents need to know today Gulf News",
+    "summaryAr": "Middle East war: 4 things UAE residents need to know today Gulf News",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+    "titleAr": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+    "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+    "source": "The Hacker News",
+    "pubDate": 1796449869000,
+    "summaryEn": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft …",
+    "summaryAr": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft …",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "At least four people killed in Russian missile attacks on Ukraine",
+    "titleAr": "At least four people killed in Russian missile attacks on Ukraine",
+    "link": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
     "source": "Al Jazeera",
-    "pubDate": 1796428036000,
-    "summaryEn": "Bassem Omeir is one of 93 Palestinians known to have died in Israeli custody since the start of Israel’s war on Gaza.",
-    "summaryAr": "Bassem Omeir is one of 93 Palestinians known to have died in Israeli custody since the start of Israel’s war on Gaza.",
+    "pubDate": 1796448535000,
+    "summaryEn": "President Volodymyr Zelenskyy raises alarm over 'ballistic terror' amid lack of Patriot missiles to defend Ukraine.",
+    "summaryAr": "President Volodymyr Zelenskyy raises alarm over 'ballistic terror' amid lack of Patriot missiles to defend Ukraine.",
     "tags": [
       {
         "textEn": "INTEL",
@@ -96,13 +256,13 @@
     ]
   },
   {
-    "titleEn": "Lewis Hamilton urges urgent international flood relief effort in Gaza",
-    "titleAr": "Lewis Hamilton urges urgent international flood relief effort in Gaza",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/lewis-hamilton-urges-urgent-international-flood-relief-effort-in-gaza?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1796419818000,
-    "summaryEn": "Formula One champion Lewis Hamilton urges urgent humanitarian action in Gaza amid flooding and harsh winter conditions.",
-    "summaryAr": "Formula One champion Lewis Hamilton urges urgent humanitarian action in Gaza amid flooding and harsh winter conditions.",
+    "titleEn": "Escalation in Middle East Possible in Coming Days, Polish PM Says - EnergyNow.com",
+    "titleAr": "Escalation in Middle East Possible in Coming Days, Polish PM Says - EnergyNow.com",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVXBEWEFlSG9EdHRhc2NkY1Npd0puaG1jVWMyX0lNZVBWT05RaTc1MzNoenJwdmIyYW9vYlRRTjR1Mm1sT1EtRnJoRk9DQnJxYk5tLTJwNndQUV9UdFlLMzEtZ0ZURHFVVDR6c1hoWXNYZlpQQVFpNEtRdkxjY1RYQl9iWkJORHN1UmxURXl6dmJtZC1RWVdzNU91VQ?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1796425583000,
+    "summaryEn": "Escalation in Middle East Possible in Coming Days, Polish PM Says EnergyNow.com",
+    "summaryAr": "Escalation in Middle East Possible in Coming Days, Polish PM Says EnergyNow.com",
     "tags": [
       {
         "textEn": "INTEL",
@@ -112,18 +272,18 @@
     ]
   },
   {
-    "titleEn": "Is Hezbollah losing its ability to get what it wants in Lebanon?",
-    "titleAr": "Is Hezbollah losing its ability to get what it wants in Lebanon?",
-    "link": "https://www.aljazeera.com/news/2026/12/4/is-hezbollah-losing-its-ability-to-get-what-it-wants-in-lebanon?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1796418264000,
-    "summaryEn": "The government’s willingness to challenge Hezbollah is growing, but enforcing its decisions remains a test.",
-    "summaryAr": "The government’s willingness to challenge Hezbollah is growing, but enforcing its decisions remains a test.",
+    "titleEn": "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
+    "titleAr": "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX3F2LThWR2FYcXNKTjZlUVBXMUUxVjhURktGV0JDMEJKMUhwejF1ckVhZXFzU0FnaU9WQ19sY2RnWTdwYW1EMUpfNXE0TWROWXpQZURfT21wTU8xVzh3VEQ2eXNSb3M4ZkpyZ1daNkxYandWWHVDWFNfTUdHSTg0aXdrV29zNnZnQmJHWHI1MDZKZWhBVnRISmxzejd4OWljNDhUOVRyYlQ4cFZCM2xQYzV6WkY4T0RNb3dBcUJGbmxzdkIzV0VHaQ?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1796425232000,
+    "summaryEn": "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region Reuters",
+    "summaryAr": "Saudi Arabia says it destroyed ballistic missile launched by Yemen's Houthis towards Riyadh region Reuters",
     "tags": [
       {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
+        "textEn": "MARITIME",
+        "textAr": "ملاحة بحرية",
+        "class": "tag-urgent"
       }
     ]
   },
@@ -140,54 +300,6 @@
         "textEn": "MARITIME",
         "textAr": "ملاحة بحرية",
         "class": "tag-urgent"
-      }
-    ]
-  },
-  {
-    "titleEn": "Can Gadi Eisenkot replace Netanyahu as Israel’s leader?",
-    "titleAr": "Can Gadi Eisenkot replace Netanyahu as Israel’s leader?",
-    "link": "https://www.aljazeera.com/video/inside-story/2026/12/4/can-gadi-eisenkot-replace-netanyahu-as-israels-leader?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1796415711000,
-    "summaryEn": "Intense negotiations to form a coalition government continue.",
-    "summaryAr": "Intense negotiations to form a coalition government continue.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Iran seeks collective cooperation as it hosts ECO summit months into war",
-    "titleAr": "Iran seeks collective cooperation as it hosts ECO summit months into war",
-    "link": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1796414719000,
-    "summaryEn": "Senior officials from 10 nations convene in Tehran amid conflict, sanctions, inflation and a naval blockade by the US.",
-    "summaryAr": "Senior officials from 10 nations convene in Tehran amid conflict, sanctions, inflation and a naval blockade by the US.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Why is Jared Kushner suing over a book about his Middle East dealings?",
-    "titleAr": "Why is Jared Kushner suing over a book about his Middle East dealings?",
-    "link": "https://www.aljazeera.com/news/2026/12/4/why-is-jared-kushner-suing-over-a-book-about-his-middle-east-dealings?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1796412486000,
-    "summaryEn": "Trump’s son-in-law is suing an author and his publisher over claims that Gulf leaders gave him access to at least $2bn.",
-    "summaryAr": "Trump’s son-in-law is suing an author and his publisher over claims that Gulf leaders gave him access to at least $2bn.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
       }
     ]
   },
@@ -236,22 +348,6 @@
         "textEn": "INTEL",
         "textAr": "استخبارات",
         "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Middle East latest: IRGC says three oil tankers hit naval mines in Strait of Hormuz - The National",
-    "titleAr": "Middle East latest: IRGC says three oil tankers hit naval mines in Strait of Hormuz - The National",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVlFSaTl5dGlOdVRtQ1dFVkFwMVJmV3NxNHFUd3NwOWNvWmR6YWlteUNlUnhqZDBJWWpDcmFsUDN4Q0hUWnVtX09QTnJLQXMwbE9XNWVwaFNqRVRYSG1ySHBTeVk5eWN4N0hzUzZfakgzWmRweFMyckpKb3k1Ni1JWkhuUktxcFFVczUwYQ?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1796389509000,
-    "summaryEn": "Middle East latest: IRGC says three oil tankers hit naval mines in Strait of Hormuz The National",
-    "summaryAr": "Middle East latest: IRGC says three oil tankers hit naval mines in Strait of Hormuz The National",
-    "tags": [
-      {
-        "textEn": "MARITIME",
-        "textAr": "ملاحة بحرية",
-        "class": "tag-urgent"
       }
     ]
   },
@@ -327,22 +423,6 @@
     "pubDate": 1796381623000,
     "summaryEn": "A child's death lays bare mine dangers in southern Lebanon Reuters",
     "summaryAr": "A child's death lays bare mine dangers in southern Lebanon Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Oil extends decline as rising US inventories offset Middle East disruptions - The Lufkin Daily News",
-    "titleAr": "Oil extends decline as rising US inventories offset Middle East disruptions - The Lufkin Daily News",
-    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQNVhZakF6b1ZkeGgwdUFjQ21mQ0pVdzlXYnNWc1p1V0Z3TjNTdjJVV1A3TDUxUW5jUmFzeGV3N01DMGwtTTdZeGxKUVY3ZlhXa0RYQ1hjTFpKN2R0Y0ZYdEJTeXhVaUxUMG1HMVhVWGZ1YkREY3pZSzNRUE1fOUxMOWRVdmR5N00tUUFjVTdWenNjR1pOQ05TYUozODdONUdEUW5sTF9RemM3WjBGa2g3X05ubWVwMlVBelZwSFhSTXZNNlVVcGpBQzBSNFRQcS1zOWpuVmNGS3d0UGc2VWYzRDBvck1uWjQwRGZXN2pEQmJ5algwNmJTY252enZ1aGhFQnhQdGhn?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1796381508000,
-    "summaryEn": "Oil extends decline as rising US inventories offset Middle East disruptions The Lufkin Daily News",
-    "summaryAr": "Oil extends decline as rising US inventories offset Middle East disruptions The Lufkin Daily News",
     "tags": [
       {
         "textEn": "INTEL",
@@ -544,54 +624,6 @@
     ]
   },
   {
-    "titleEn": "Oil extends decline as rising US supply offsets Middle East disruptions - Tri-City Herald",
-    "titleAr": "Oil extends decline as rising US supply offsets Middle East disruptions - Tri-City Herald",
-    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN0JjY3hMTnI4QWM0bXVPcHl5VUw4Z3N1dG9fRHVkUS1vbWduWG5zVFhNdTNiZzh6a3ViYV9SeHI3dmVVbFFFdEswSFpNRmJMVHdhQWpWQmtpNndHMnpMdTdhcWxPMjJsWTZzcVJTZDRsaEdtMHdXTC02Z0pGazIteHh2Y2R2Zw?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1796348460000,
-    "summaryEn": "Oil extends decline as rising US supply offsets Middle East disruptions Tri-City Herald",
-    "summaryAr": "Oil extends decline as rising US supply offsets Middle East disruptions Tri-City Herald",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Oil extends decline as rising US supply offsets Middle East disruptions - Bradenton Herald",
-    "titleAr": "Oil extends decline as rising US supply offsets Middle East disruptions - Bradenton Herald",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBpb21hbUNRWGg5RUZVTDVUb2wwbm42bmhkQzd1ZENiM1RTMk1LcUdSLUtvanJOM2tuT09GdmRhMGM2a3pLbUtvc280M2YybWlaTHQxc2JlbXN4cjBueFlUVzhGSGMxRXVIUFdyY3Y0eU5LLVpiRncwaFBJR2pERzg?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1796348460000,
-    "summaryEn": "Oil extends decline as rising US supply offsets Middle East disruptions Bradenton Herald",
-    "summaryAr": "Oil extends decline as rising US supply offsets Middle East disruptions Bradenton Herald",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Oil extends decline as rising US supply offsets Middle East disruptions - Belleville News-Democrat",
-    "titleAr": "Oil extends decline as rising US supply offsets Middle East disruptions - Belleville News-Democrat",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1RanpSUHRBRUxpdG5mQUhCYjFsVjB3SUVScUh0dFExRmU1cUtJOG1pdVprclNOZ25ISUNQVjQ4aTVxMko0cmZzR1dielBJT1J1NkpQeVJCckFUWFg4V3RkQVhCSnlaTS04enBVRlRsLVg5by1oT3M4?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1796348460000,
-    "summaryEn": "Oil extends decline as rising US supply offsets Middle East disruptions Belleville News-Democrat",
-    "summaryAr": "Oil extends decline as rising US supply offsets Middle East disruptions Belleville News-Democrat",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
     "titleEn": "US-backed peacekeeping force to enter Gaza within 60 days - Reuters",
     "titleAr": "US-backed peacekeeping force to enter Gaza within 60 days - Reuters",
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PYS1EaTVzd2J4M0tXNzZraU1vWDFzOFI5TEd1ZFd1MFNHV1VoRlVhWTRkeHh2aG90LVlZUWhYaWs5cXBwUjV4cUZNR3AtYVhfb3prZHp3UWgyblhNQWR2VTJ4Z0pOcVk?oc=5",
@@ -599,6 +631,22 @@
     "pubDate": 1796331877000,
     "summaryEn": "US-backed peacekeeping force to enter Gaza within 60 days Reuters",
     "summaryAr": "US-backed peacekeeping force to enter Gaza within 60 days Reuters",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Jared Kushner sues over book alleging access to $2 billion from Middle East - San Luis Obispo Tribune",
+    "titleAr": "Jared Kushner sues over book alleging access to $2 billion from Middle East - San Luis Obispo Tribune",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9nRDdDbVFiYmdjaEJxNUREdk51TENrT3FuSVFRcVdIRk9yM1Z5YlVFd1I3Zkh1TUI0U1FmZl80WmFuMHQ1NXE2bm9XTDlyVTJMWmdGY3Awb3VJRHA0anhFMkIyQm5yOFNrRGZsRDhRTnZUa28?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1796331240000,
+    "summaryEn": "Jared Kushner sues over book alleging access to $2 billion from Middle East San Luis Obispo Tribune",
+    "summaryAr": "Jared Kushner sues over book alleging access to $2 billion from Middle East San Luis Obispo Tribune",
     "tags": [
       {
         "textEn": "INTEL",
@@ -628,7 +676,7 @@
     "titleAr": "Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks - Reuters",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUTNfYW40dGhPUWJtbjlEck5kUWRoQUFZMDFpVEFKM0oyYV9fS25DczdwUnNiNGFWeXNYX1NKelMxUWxLOVVLQ2RueHZyYWtIWVcybjNxeVA1amJxUjFudk1iQ1dlTEtUaEl0Q1VEOEYxVUtSaFgxcUc2NEpyS0F3eTMxR3gxYnRRanVYVER1VHpyeWxENHF1ZTF1UlhkckRFdkp1UXlOQnVVVHFYTGRoVmM3bFFvSzQx?oc=5",
     "source": "Reuters (Google News)",
-    "pubDate": 1796330388000,
+    "pubDate": 1796330936000,
     "summaryEn": "Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks Reuters",
     "summaryAr": "Oil settles $2 per barrel lower as market weighs mounting supply and Gulf tanker attacks Reuters",
     "tags": [
@@ -656,66 +704,18 @@
     ]
   },
   {
-    "titleEn": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
-    "titleAr": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
-    "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-    "source": "The Hacker News",
-    "pubDate": 1796322223000,
-    "summaryEn": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are mea…",
-    "summaryAr": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are mea…",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Jared Kushner sues Simon & Schuster, journalist over book about Middle East ties - Reuters",
-    "titleAr": "Jared Kushner sues Simon & Schuster, journalist over book about Middle East ties - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUzRtV3dsemZDT1R3eW1fckRWN3RFaG1Vb09FellDY3kzNlpRSnRab0tBemdrTGhsR1dvWWNycmF0a2VzUEZ3Z1dhOXJaQ29XUGRJdG9IcmNSRWpEeFhqM2Z4WldlMHZwUmdLY29DbXVYbm5XTWdLN2tKYzBySE03dzJzNENuME5IVkpKRzJPb3FtVk9SUWUxb2p5a0l3T013bXlzekhobmNMSUxvVkg2WWtNZ1o0NVljMTFheTZselpfWnZCUnRQR0V3?oc=5",
+    "titleEn": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack - BBC",
+    "titleAr": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack - BBC",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fTm9WaE1BdWdldGRWTFpJdlhiVnhjWlUxNDN5SE45a2xMSmtkVDloX295cnJZWDhOWWhzaVFQMDVNS3JpTDhPWFJkQ2NCX1lSQjdCQm1Wbk03ekE?oc=5",
     "source": "Reuters (Google News)",
-    "pubDate": 1796316480000,
-    "summaryEn": "Jared Kushner sues Simon & Schuster, journalist over book about Middle East ties Reuters",
-    "summaryAr": "Jared Kushner sues Simon & Schuster, journalist over book about Middle East ties Reuters",
+    "pubDate": 1796325057000,
+    "summaryEn": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack BBC",
+    "summaryAr": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack BBC",
     "tags": [
       {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Jared Kushner sues Simon & Schuster, journalist over book about Middle East ties - Bradenton Herald",
-    "titleAr": "Jared Kushner sues Simon & Schuster, journalist over book about Middle East ties - Bradenton Herald",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tc1VJTkZVQ0JUOHowTEh5TDlqd2l3U0VVTkJvNDNvLXVlMUM2SWdyZXdKZnp5STFaa1AtakZ2MXZhQjZUYkZKN3Rfbm1qd3lOV1lkTXNJWUd0cHItZzdfM3JMSTUyN3htYnhlMmR6WHRIZXBLUjdIMnZlRmFaMWM?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1796316420000,
-    "summaryEn": "Jared Kushner sues Simon & Schuster, journalist over book about Middle East ties Bradenton Herald",
-    "summaryAr": "Jared Kushner sues Simon & Schuster, journalist over book about Middle East ties Bradenton Herald",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Jared Kushner sues Simon & Schuster, journalist over book about Middle East ties - Charlotte Observer",
-    "titleAr": "Jared Kushner sues Simon & Schuster, journalist over book about Middle East ties - Charlotte Observer",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQT3JGNFhBRHlYcUhRU1k3UjRnaV96bTkxMElJVUJHV0ZmWVI2a2ZZbXpLa0o2MzhYbTYxZnBZRXJsMWN6cFR3VWRSY1ZuY0p5RG1aWEw0V2ctcllRLWtCWFZjUEhQcUZWSF9FNG1iakZKaW9KN1hnNVg1TTlQN01DR0RiMlY5Q0hOQ0E?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1796316420000,
-    "summaryEn": "Jared Kushner sues Simon & Schuster, journalist over book about Middle East ties Charlotte Observer",
-    "summaryAr": "Jared Kushner sues Simon & Schuster, journalist over book about Middle East ties Charlotte Observer",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
+        "textEn": "MARITIME",
+        "textAr": "ملاحة بحرية",
+        "class": "tag-urgent"
       }
     ]
   }
