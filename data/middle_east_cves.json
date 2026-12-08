@@ -1,58 +1,58 @@
 [
   {
-    "id": "CVE-2026-120157",
-    "system": "InfoScan",
-    "severity": "Medium",
-    "cvss": 6.9,
-    "badge": "badge-medium"
+    "id": "CVE-2026-90436",
+    "system": "Apache Axis 1.x (EOL)",
+    "severity": "Critical",
+    "cvss": 9.8,
+    "badge": "badge-critical"
   },
   {
-    "id": "CVE-2026-117659",
-    "system": "InfoScan",
+    "id": "CVE-2026-40217",
+    "system": "LiteLLM",
+    "severity": "High",
+    "cvss": 8.8,
+    "badge": "badge-high"
+  },
+  {
+    "id": "CVE-2024-10441",
+    "system": "DiskStation Manager (DSM)",
+    "severity": "Critical",
+    "cvss": 9.8,
+    "badge": "badge-critical"
+  },
+  {
+    "id": "CVE-2026-96805",
+    "system": "EB2",
     "severity": "High",
     "cvss": 8.5,
     "badge": "badge-high"
   },
   {
-    "id": "CVE-2026-112136",
-    "system": "Mendix Studio Pro 11",
-    "severity": "Critical",
-    "cvss": 9.2,
-    "badge": "badge-critical"
-  },
-  {
-    "id": "CVE-2026-106175",
-    "system": "FortiOS",
-    "severity": "Low",
-    "cvss": 2.1,
-    "badge": "badge-low"
-  },
-  {
-    "id": "CVE-2026-85115",
-    "system": ".NET Client Library for SIMATIC S7 Webserver API",
-    "severity": "Medium",
-    "cvss": 6.8,
-    "badge": "badge-medium"
-  },
-  {
-    "id": "CVE-2026-85114",
-    "system": ".NET Client Library for SIMATIC S7 Webserver API",
+    "id": "CVE-2026-125273",
+    "system": "EB2",
     "severity": "High",
-    "cvss": 8.7,
+    "cvss": 8.5,
     "badge": "badge-high"
   },
   {
-    "id": "CVE-2026-111497",
-    "system": "Brotli",
+    "id": "CVE-2026-124281",
+    "system": "EB2",
+    "severity": "Medium",
+    "cvss": 5.3,
+    "badge": "badge-medium"
+  },
+  {
+    "id": "CVE-2026-126088",
+    "system": "OpenPLC Runtime",
     "severity": "Critical",
     "cvss": 9.2,
     "badge": "badge-critical"
   },
   {
-    "id": "CVE-2026-90817",
-    "system": "REDCap",
-    "severity": "Critical",
-    "cvss": 9.8,
-    "badge": "badge-critical"
+    "id": "CVE-2026-125132",
+    "system": "libumqtt",
+    "severity": "High",
+    "cvss": 8.8,
+    "badge": "badge-high"
   }
 ]
