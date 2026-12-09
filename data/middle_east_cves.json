@@ -1,58 +1,58 @@
 [
   {
-    "id": "CVE-2026-90436",
-    "system": "Apache Axis 1.x (EOL)",
+    "id": "CVE-2026-90817",
+    "system": "REDCap",
     "severity": "Critical",
     "cvss": 9.8,
     "badge": "badge-critical"
   },
   {
-    "id": "CVE-2026-40217",
-    "system": "LiteLLM",
-    "severity": "High",
-    "cvss": 8.8,
-    "badge": "badge-high"
-  },
-  {
-    "id": "CVE-2024-10441",
-    "system": "DiskStation Manager (DSM)",
+    "id": "CVE-2026-129448",
+    "system": "Apache Roller",
     "severity": "Critical",
     "cvss": 9.8,
     "badge": "badge-critical"
   },
   {
-    "id": "CVE-2026-96805",
-    "system": "EB2",
-    "severity": "High",
-    "cvss": 8.5,
-    "badge": "badge-high"
+    "id": "CVE-2026-123890",
+    "system": "VMware vCenter",
+    "severity": "Critical",
+    "cvss": 9.8,
+    "badge": "badge-critical"
   },
   {
-    "id": "CVE-2026-125273",
-    "system": "EB2",
-    "severity": "High",
-    "cvss": 8.5,
-    "badge": "badge-high"
+    "id": "CVE-2026-76466",
+    "system": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+    "severity": "Critical",
+    "cvss": 9.8,
+    "badge": "badge-critical"
   },
   {
-    "id": "CVE-2026-124281",
-    "system": "EB2",
+    "id": "CVE-2025-42884",
+    "system": "SAP NetWeaver Enterprise Portal",
     "severity": "Medium",
-    "cvss": 5.3,
+    "cvss": 6.5,
     "badge": "badge-medium"
   },
   {
-    "id": "CVE-2026-126088",
-    "system": "OpenPLC Runtime",
+    "id": "CVE-2026-134624",
+    "system": "MailAssure",
     "severity": "Critical",
-    "cvss": 9.2,
+    "cvss": 9.3,
     "badge": "badge-critical"
   },
   {
-    "id": "CVE-2026-125132",
-    "system": "libumqtt",
-    "severity": "High",
-    "cvss": 8.8,
-    "badge": "badge-high"
+    "id": "CVE-2026-133968",
+    "system": "MONAI Label",
+    "severity": "Critical",
+    "cvss": 9.8,
+    "badge": "badge-critical"
+  },
+  {
+    "id": "CVE-2026-119055",
+    "system": "EcoStruxure™ Power Build Rapsody",
+    "severity": "Medium",
+    "cvss": 4.6,
+    "badge": "badge-medium"
   }
 ]
