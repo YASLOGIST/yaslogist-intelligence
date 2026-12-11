@@ -1,58 +1,58 @@
 [
   {
-    "id": "CVE-2026-133469",
-    "system": "xen-orchestra",
+    "id": "CVE-2023-25915",
+    "system": "AK-SM800A",
     "severity": "Critical",
-    "cvss": 9.8,
+    "cvss": 9.9,
     "badge": "badge-critical"
   },
   {
-    "id": "CVE-2026-133324",
-    "system": "MiCollab",
-    "severity": "Medium",
-    "cvss": 5.3,
-    "badge": "badge-medium"
-  },
-  {
-    "id": "CVE-2026-133323",
-    "system": "MiCollab",
-    "severity": "Critical",
-    "cvss": 10,
-    "badge": "badge-critical"
-  },
-  {
-    "id": "CVE-2026-133311",
-    "system": "MiCollab",
-    "severity": "Medium",
-    "cvss": 5.9,
-    "badge": "badge-medium"
-  },
-  {
-    "id": "CVE-2026-133303",
-    "system": "MiCollab",
-    "severity": "Critical",
-    "cvss": 9,
-    "badge": "badge-critical"
-  },
-  {
-    "id": "CVE-2026-133275",
-    "system": "MiCollab",
-    "severity": "Medium",
-    "cvss": 5.3,
-    "badge": "badge-medium"
-  },
-  {
-    "id": "CVE-2026-103406",
-    "system": "Session Smart Conductor",
-    "severity": "Critical",
-    "cvss": 9.8,
-    "badge": "badge-critical"
-  },
-  {
-    "id": "CVE-2025-41450",
-    "system": "AK-SM 8xxA Series",
+    "id": "CVE-2023-25914",
+    "system": "AK-SM800A",
     "severity": "High",
-    "cvss": 8.2,
+    "cvss": 8.8,
+    "badge": "badge-high"
+  },
+  {
+    "id": "CVE-2026-136716",
+    "system": "Drupal core",
+    "severity": "Critical",
+    "cvss": 9.8,
+    "badge": "badge-critical"
+  },
+  {
+    "id": "CVE-2026-129243",
+    "system": "geoserver",
+    "severity": "High",
+    "cvss": 8.8,
+    "badge": "badge-high"
+  },
+  {
+    "id": "CVE-2026-120705",
+    "system": "geoserver",
+    "severity": "High",
+    "cvss": 8.6,
+    "badge": "badge-high"
+  },
+  {
+    "id": "CVE-2026-125160",
+    "system": "TYPO3 CMS",
+    "severity": "Medium",
+    "cvss": 6.3,
+    "badge": "badge-medium"
+  },
+  {
+    "id": "CVE-2026-61500",
+    "system": "hfs",
+    "severity": "Critical",
+    "cvss": 9.3,
+    "badge": "badge-critical"
+  },
+  {
+    "id": "CVE-2026-88850",
+    "system": "0751-9x01",
+    "severity": "High",
+    "cvss": 7.2,
     "badge": "badge-high"
   }
 ]
