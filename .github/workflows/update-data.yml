@@ -2,7 +2,8 @@ name: Update CTI Data
 
 on:
   schedule:
-    - cron: '0 */2 * * *' # Every 2 hours
+    - cron: '17 */2 * * *' # Off-peak primary update every 2 hours (UTC)
+    - cron: '43 * * * *' # Guarded recovery opportunity every hour (UTC)
   workflow_dispatch:       # Manual trigger
 
 permissions:
@@ -22,21 +23,44 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '24'
+
+      - name: Determine whether recovery update is due
+        id: due
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          EVENT_SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          node - <<'JS'
+          const fs = require('node:fs');
+          let age = Infinity;
+          try {
+            const meta = JSON.parse(fs.readFileSync('data/meta.json', 'utf8'));
+            const ts = Date.parse(meta.generatedAt);
+            if (meta.source === 'pipeline' && Number.isFinite(ts) && ts <= Date.now()) age = (Date.now() - ts) / 60000;
+          } catch {}
+          const recovery = process.env.EVENT_NAME === 'schedule' && process.env.EVENT_SCHEDULE === '43 * * * *';
+          const due = !recovery || age >= 180;
+          fs.appendFileSync(process.env.GITHUB_OUTPUT, 'refresh=' + due + '\n');
+          console.log('Recovery check: ageMinutes=' + Math.round(age) + ' refresh=' + due);
+          JS
 
       - name: Ingest Middle East intel wire, CVEs and target intensity
+        if: steps.due.outputs.refresh == 'true'
         run: node update_data.js
 
       - name: Validate generated artifacts before committing
+        if: steps.due.outputs.refresh == 'true'
         run: node scripts/validate-data.cjs
 
       # A bot push using the built-in token does not trigger ordinary CI;
       # run the SAME complete release gate against the new observations first.
       - name: Full independent CI against freshly generated CTI observations
+        if: steps.due.outputs.refresh == 'true'
         run: npm run ci
 
       - name: Commit and publish schema-approved CTI snapshot
-        if: github.ref == 'refs/heads/main'
+        if: github.ref == 'refs/heads/main' && steps.due.outputs.refresh == 'true'
         shell: bash
         run: |
           set -euo pipefail
