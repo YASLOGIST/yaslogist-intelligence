@@ -1,58 +1,58 @@
 [
   {
-    "id": "CVE-2023-25915",
-    "system": "AK-SM800A",
-    "severity": "Critical",
-    "cvss": 9.9,
-    "badge": "badge-critical"
-  },
-  {
-    "id": "CVE-2023-25914",
-    "system": "AK-SM800A",
+    "id": "CVE-2026-80466",
+    "system": "0751-9x01",
     "severity": "High",
-    "cvss": 8.8,
+    "cvss": 8.7,
     "badge": "badge-high"
   },
   {
-    "id": "CVE-2026-136716",
-    "system": "Drupal core",
-    "severity": "Critical",
-    "cvss": 9.8,
-    "badge": "badge-critical"
-  },
-  {
-    "id": "CVE-2026-129243",
-    "system": "geoserver",
-    "severity": "High",
-    "cvss": 8.8,
-    "badge": "badge-high"
-  },
-  {
-    "id": "CVE-2026-120705",
-    "system": "geoserver",
-    "severity": "High",
-    "cvss": 8.6,
-    "badge": "badge-high"
-  },
-  {
-    "id": "CVE-2026-125160",
-    "system": "TYPO3 CMS",
+    "id": "CVE-2026-128062",
+    "system": "BridgeLink",
     "severity": "Medium",
-    "cvss": 6.3,
+    "cvss": 6.9,
     "badge": "badge-medium"
   },
   {
-    "id": "CVE-2026-61500",
-    "system": "hfs",
+    "id": "CVE-2026-128061",
+    "system": "BridgeLink",
+    "severity": "High",
+    "cvss": 7.1,
+    "badge": "badge-high"
+  },
+  {
+    "id": "CVE-2026-128050",
+    "system": "Mirth Connect",
     "severity": "Critical",
     "cvss": 9.3,
     "badge": "badge-critical"
   },
   {
-    "id": "CVE-2026-88850",
-    "system": "0751-9x01",
+    "id": "CVE-2026-126500",
+    "system": "OFFIS DCMTK Toolkit",
+    "severity": "Medium",
+    "cvss": 6,
+    "badge": "badge-medium"
+  },
+  {
+    "id": "CVE-2026-125130",
+    "system": "OFFIS DCMTK Toolkit",
     "severity": "High",
-    "cvss": 7.2,
+    "cvss": 8.8,
     "badge": "badge-high"
+  },
+  {
+    "id": "CVE-2026-87887",
+    "system": "Acronis Backup plugin for cPanel & WHM",
+    "severity": "High",
+    "cvss": 7.5,
+    "badge": "badge-high"
+  },
+  {
+    "id": "CVE-2026-139934",
+    "system": "Azure API Management (APIM)",
+    "severity": "Critical",
+    "cvss": 9.8,
+    "badge": "badge-critical"
   }
 ]
