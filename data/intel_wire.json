@@ -1,5 +1,53 @@
 [
   {
+    "titleEn": "Ben-Gvir sprayed by water cannon during anti-Eisenkot protest",
+    "titleAr": "Ben-Gvir sprayed by water cannon during anti-Eisenkot protest",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-by-water-cannon-during-anti-eisenkot-protest?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1797119661000,
+    "summaryEn": "Israel’s ex-National Security Minister Itamar Ben-Gvir was sprayed by a water cannon at anti-Eisenkot protests.",
+    "summaryAr": "Israel’s ex-National Security Minister Itamar Ben-Gvir was sprayed by a water cannon at anti-Eisenkot protests.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Ben-Gvir sprayed with sewage water during anti-Eisenkot protest",
+    "titleAr": "Ben-Gvir sprayed with sewage water during anti-Eisenkot protest",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-with-sewage-water-during-anti-eisenkot-protest?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1797116817000,
+    "summaryEn": "Israel’s ex-National Security Minister Ben-Gvir was sprayed by a water cannon at protests against Eisenkot’s government.",
+    "summaryAr": "Israel’s ex-National Security Minister Ben-Gvir was sprayed by a water cannon at protests against Eisenkot’s government.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Syrian activist returns to Sednaya prison where he was detained",
+    "titleAr": "Syrian activist returns to Sednaya prison where he was detained",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-sv-omar-alshogre-returns-saydnaya-prison-syria?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1797103991000,
+    "summaryEn": "Omar Alshogre revisited Syria’s notorious Sednaya prison for the first time since he left in 2015.",
+    "summaryAr": "Omar Alshogre revisited Syria’s notorious Sednaya prison for the first time since he left in 2015.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
     "titleEn": "Who should be responsible for ISIL-linked detainees?",
     "titleAr": "Who should be responsible for ISIL-linked detainees?",
     "link": "https://www.aljazeera.com/video/inside-story/2026/12/12/who-should-be-responsible-for-isil-linked-detainees?traffic_source=rss",
@@ -48,38 +96,6 @@
     ]
   },
   {
-    "titleEn": "Middle East latest: Houthi drones fired towards Saudi Arabia intercepted - The National",
-    "titleAr": "Middle East latest: Houthi drones fired towards Saudi Arabia intercepted - The National",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbDlXaGlPdnNhamxmQmNsM0VNNV9lVjFaeG80dEN6ZzVQZ2lvYkVtTTVVSkh6TEVKQVZ3bzdJdVdNUGNFcC0xa25XVVhGVy15Tl9rS0MxanBYM0ZzQWJVUDJHcGVrVUF2NlFnSl9LWTBhTlE4UHZUQmlhX1phLVUzYkVEbkxDcHc3SktoRHlHZXNQNVNXUGpn?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797099099000,
-    "summaryEn": "Middle East latest: Houthi drones fired towards Saudi Arabia intercepted The National",
-    "summaryAr": "Middle East latest: Houthi drones fired towards Saudi Arabia intercepted The National",
-    "tags": [
-      {
-        "textEn": "MARITIME",
-        "textAr": "ملاحة بحرية",
-        "class": "tag-urgent"
-      }
-    ]
-  },
-  {
-    "titleEn": "Houthi-run news agency reports 55 killed in Saudi strikes on Yemen - Reuters",
-    "titleAr": "Houthi-run news agency reports 55 killed in Saudi strikes on Yemen - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeXhENGNzdFZ6dDI0X0VRdk5fNTdFRS12Xzd3a3RUMmpLc2NBOThfWUpqWmVNRzBBa0g1cVBGa2JjcEdnM1BMa25HeW5IVE03UVRGRmMzN3NKZksxUW1UaFZkV2ZzUVVjTEtfZVV6QXVYZnRQcHBzNnRralIzb19zbE9TMDNTT21wY3dCVzgzN002M0E2TnRfUTRNQVBCMUN6ckh4bWxjOE9Mdk5hdG5ONVFn?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797097200000,
-    "summaryEn": "Houthi-run news agency reports 55 killed in Saudi strikes on Yemen Reuters",
-    "summaryAr": "Houthi-run news agency reports 55 killed in Saudi strikes on Yemen Reuters",
-    "tags": [
-      {
-        "textEn": "MARITIME",
-        "textAr": "ملاحة بحرية",
-        "class": "tag-urgent"
-      }
-    ]
-  },
-  {
     "titleEn": "Iran shuts down schools, offices as energy shortage bites",
     "titleAr": "Iran shuts down schools, offices as energy shortage bites",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/iran-shuts-down-schools-offices-as-energy-shortage-bites?traffic_source=rss",
@@ -87,166 +103,6 @@
     "pubDate": 1797094960000,
     "summaryEn": "Authorities in Iran closed schools and government offices for the second time in a week.",
     "summaryAr": "Authorities in Iran closed schools and government offices for the second time in a week.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Iran's Khamenei rejects calls to act as top Shi'ite Muslim authority - Reuters",
-    "titleAr": "Iran's Khamenei rejects calls to act as top Shi'ite Muslim authority - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUlhzZzN0aHF2dmJJMDVtWElUQ1NnTXQzd3oxLXlNSVlKNEh2bVNQRGw1VFVOY1V3cGNseUpvM0VvYTFyYlZOZ1ZoT1EtLU1NV2xGVUxqUmVzSWo2SmZDVUI0RlNsa0ljMXZEMHA0RThNQ0tMWXhrQUFYN2h2am9aalFVM3Q0ZEd1aC1NVlJzX0MxN0FYdU9OanFERV9IVUxYSFc5U0tBNHpVYWZfdHdDekNtSVpSTjJwR2ZlMGp6ZzhpcFRRcXpubDNUSVU5WjA?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797094249000,
-    "summaryEn": "Iran's Khamenei rejects calls to act as top Shi'ite Muslim authority Reuters",
-    "summaryAr": "Iran's Khamenei rejects calls to act as top Shi'ite Muslim authority Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "No Final Saudi Nuclear Power Deal Until Riyadh Recognizes Israel, US Says - U.S. News & World Report",
-    "titleAr": "No Final Saudi Nuclear Power Deal Until Riyadh Recognizes Israel, US Says - U.S. News & World Report",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNV3VvT2ZSbmRiWURCbGxqemRITkZ6bHhscUxsN1p6MFk5SjJ6bDg1QkN2UThKX0xDN2l1ZUpYTjJ6QjF5eERVVEFwRERRa21fNjQ4cng2WTRiR1p1RGtQcmhuQjd0S3N3ZXJQaDZnaUhvLVZzYnVVV2hyZFd5dl92RmNpbU85aHpSY0RNdjlDWmIyWndxcWdFaDNNRjlRNUxCY1h3MnZDV2RqM0VhTXFGNUpaczRsNy1LdGxYU1BaaV82MnNC?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797093840000,
-    "summaryEn": "No Final Saudi Nuclear Power Deal Until Riyadh Recognizes Israel, US Says U.S. News & World Report",
-    "summaryAr": "No Final Saudi Nuclear Power Deal Until Riyadh Recognizes Israel, US Says U.S. News & World Report",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
-    "titleAr": "Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
-    "link": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1797092857000,
-    "summaryEn": "Yemen's army says the Houthis attacked Aden's al-Tawahi district with three 'suicide drones'.",
-    "summaryAr": "Yemen's army says the Houthis attacked Aden's al-Tawahi district with three 'suicide drones'.",
-    "tags": [
-      {
-        "textEn": "MARITIME",
-        "textAr": "ملاحة بحرية",
-        "class": "tag-urgent"
-      }
-    ]
-  },
-  {
-    "titleEn": "Why are tensions between Hezbollah and Lebanon’s government escalating?",
-    "titleAr": "Why are tensions between Hezbollah and Lebanon’s government escalating?",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/why-are-tensions-between-hezbollah-and-lebanons-government-escalating?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1797087946000,
-    "summaryEn": "Rising tensions between Hezbollah and the Lebanese government have sparked protests across Lebanon.",
-    "summaryAr": "Rising tensions between Hezbollah and the Lebanese government have sparked protests across Lebanon.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Gazan infant delivered by C-section after Israeli strike kills mother, medics say - Reuters",
-    "titleAr": "Gazan infant delivered by C-section after Israeli strike kills mother, medics say - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOLVU5MXNHdzhzajhENFlvWENDa1hYaHVDeXZBYzAxT0hnaTZOdlNNc1pmX0tCRDJzazRNeXhqZ0dJc1hpdVVzR3VqdUs3bFlLN1MxWWFtbUR4LUE1QnB0dVV3bF90LS1MVTJYSGdZMXBQSEo3ODlKeFNHRmZUaVZfV3lsSmk0ZXowMW5uNDhjbF9KSTNVaEhyWGpXZnNLZ0JYMzY1dEMwMndwamJHeFd6dlFtUE0xZUVKQTlVeDZNN0cwV1pTNWFfaG5JRnRSSTg?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797087694000,
-    "summaryEn": "Gazan infant delivered by C-section after Israeli strike kills mother, medics say Reuters",
-    "summaryAr": "Gazan infant delivered by C-section after Israeli strike kills mother, medics say Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Gaza doctors deliver baby after Israeli strike kills pregnant mother",
-    "titleAr": "Gaza doctors deliver baby after Israeli strike kills pregnant mother",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1797087524000,
-    "summaryEn": "A Palestinian baby was delivered by emergency caesarean section after his pregnant mother and his father were killed.",
-    "summaryAr": "A Palestinian baby was delivered by emergency caesarean section after his pregnant mother and his father were killed.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Jerusalem Daily: Netanyahu calls himself ‘Israel’s next Prime Minister’",
-    "titleAr": "Jerusalem Daily: Netanyahu calls himself ‘Israel’s next Prime Minister’",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/jerusalem-daily-netanyahu-calls-himself-israels-next-prime?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1797087437000,
-    "summaryEn": "Jerusalem Daily: Netanyahu calls himself ‘Israel’s next Prime Minister’",
-    "summaryAr": "Jerusalem Daily: Netanyahu calls himself ‘Israel’s next Prime Minister’",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza - Reuters",
-    "titleAr": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPejM5ZXEweEVCZTQtQXhlZ2o0ZmpjeUhSUlZWeGh6aGtjLVJKTldZeWdWZE9yTGE3T0lVOE54UC00WlkwbThzRFhyNENnb29kODFuT1NraXJUZzkyRGtxZGNTbHZlWmdhZ3djN1dmWkxKQ2pod0M0d0tuWUZoYVB1NndPck1nNlctQWpPcGtNU2hMLUZSNDE1NTE1Rmdnb0Mwb29lb0cxU1hwb2xjZWRwTXF0RkY0Y0J3LTVORw?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797087223000,
-    "summaryEn": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza Reuters",
-    "summaryAr": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Palestinian triathlete chases Olympic dream in brother’s memory",
-    "titleAr": "Palestinian triathlete chases Olympic dream in brother’s memory",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/palestinian-triathlete-chases-olympic-dream-in-brothers-memory?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1797084893000,
-    "summaryEn": "Palestinian triathlete chases Olympic dream in brother’s memory",
-    "summaryAr": "Palestinian triathlete chases Olympic dream in brother’s memory",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Palestinian triathlete Abdelrahman Tantish sets sights on 2028 Olympics",
-    "titleAr": "Palestinian triathlete Abdelrahman Tantish sets sights on 2028 Olympics",
-    "link": "https://www.aljazeera.com/sports/2026/12/12/palestinian-triathlete-abdelrahman-tantish?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1797081942000,
-    "summaryEn": "'I don't want to be famous; I just want to be an Olympian,' Abdelrahman Tantish, from Gaza, tells Al Jazeera.",
-    "summaryAr": "'I don't want to be famous; I just want to be an Olympian,' Abdelrahman Tantish, from Gaza, tells Al Jazeera.",
     "tags": [
       {
         "textEn": "INTEL",
@@ -272,22 +128,6 @@
     ]
   },
   {
-    "titleEn": "Yemen's Houthis threaten attacks on Riyadh financial district, Jeddah port - Reuters",
-    "titleAr": "Yemen's Houthis threaten attacks on Riyadh financial district, Jeddah port - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeVlSc1VxNUZod1FSNVZtY2F0SkhSbU1yRWpfLTRTSjBaWS1Sd0R5VHN6ZjFaaEx0SEJZako2ODdVeU1UaWF4OHNmT2h1MEJsV2FHcTZyTE1oYXUyUUNseEVFZV9QbW5odU56LXI2eF9naEg3WUxmcHYzUExLaTlxTEljNkl6YXNMT2dGOG80V2xxMlYzQmRvd1V0UHVzUjNYUTFQTmFPOERVcFpjdFRIeg?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797024959000,
-    "summaryEn": "Yemen's Houthis threaten attacks on Riyadh financial district, Jeddah port Reuters",
-    "summaryAr": "Yemen's Houthis threaten attacks on Riyadh financial district, Jeddah port Reuters",
-    "tags": [
-      {
-        "textEn": "MARITIME",
-        "textAr": "ملاحة بحرية",
-        "class": "tag-urgent"
-      }
-    ]
-  },
-  {
     "titleEn": "International Police Take Down Chaos Ransomware, Arrest 4",
     "titleAr": "International Police Take Down Chaos Ransomware, Arrest 4",
     "link": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
@@ -300,22 +140,6 @@
         "textEn": "RANSOMWARE",
         "textAr": "برمجيات الفدية",
         "class": "tag-urgent"
-      }
-    ]
-  },
-  {
-    "titleEn": "Iran announces second shutdown on Saturday to face gas shortages, flu spread - Reuters",
-    "titleAr": "Iran announces second shutdown on Saturday to face gas shortages, flu spread - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR3Y2eDhuNzlja2ItRnFuZ2thS0k4cnJXMmZhX3h6YThjVUdQN1QyN3BTaUR0ZkR4el92MldBeHhYRFRTaGpOMWtiZDZuQlJyWDFfemYyR3c4SnhUd2dwdGt4MDVCMGxtMWVnUUdXTU1MYktKMnYxVnhFYk1Jc21WYWpxdU9yYmc2WG1CLXp0OGlnWGdYN2xjcXVTMTNEVEV0dTktNGljTUkwVWFaaGR6MVZlRnUyd29nYUVhTV9LTXA?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797018659000,
-    "summaryEn": "Iran announces second shutdown on Saturday to face gas shortages, flu spread Reuters",
-    "summaryAr": "Iran announces second shutdown on Saturday to face gas shortages, flu spread Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
       }
     ]
   },
@@ -343,38 +167,6 @@
     "pubDate": 1797007297000,
     "summaryEn": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to dep…",
     "summaryAr": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to dep…",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Yemen's Houthis threaten Saudi capital's towers, calls Jeddah port 'legitimate target' - The Jerusalem Post",
-    "titleAr": "Yemen's Houthis threaten Saudi capital's towers, calls Jeddah port 'legitimate target' - The Jerusalem Post",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HaG5EWVhpWURvS3RlUlRRNU1HNTVYMEY5akFUMk9fczZxSXlWSFF1NEZMblluakQyMG43Wk01Qkxrd1lUYlJ1RmVuRmFmSXBGOXRENWVoZ05SS1o0YXhDZzBOWGJ0NklRLVE?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797001657000,
-    "summaryEn": "Yemen's Houthis threaten Saudi capital's towers, calls Jeddah port 'legitimate target' The Jerusalem Post",
-    "summaryAr": "Yemen's Houthis threaten Saudi capital's towers, calls Jeddah port 'legitimate target' The Jerusalem Post",
-    "tags": [
-      {
-        "textEn": "MARITIME",
-        "textAr": "ملاحة بحرية",
-        "class": "tag-urgent"
-      }
-    ]
-  },
-  {
-    "titleEn": "Airbus Delivers First Airbus A330ne to Middle East Airlines - TradingView",
-    "titleAr": "Airbus Delivers First Airbus A330ne to Middle East Airlines - TradingView",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSnVka2hkVDJtcUFWQ1c0RnMzamFnTnRsWUo1MXlybjBsZndMdjBJd1MxUFlmb3loRGx5cGItSzJKV0NpSjkzS0pUa2Z2SnQ0S2pfWHFtNzJMdjFCbmNoUXpUZE9Lc195M05KZ2VhNkFmT2N5VXl4YkNuMUZPNkNvX0xycTktVnZVRmVkWENieEZmcG9qRTk3YUd1d29ES2tReDFPS250aGx6M3hUd2REcDd6UmhodGFCc1hGSDNfT2Q3WTM0aFBiRg?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1796997436000,
-    "summaryEn": "Airbus Delivers First Airbus A330ne to Middle East Airlines TradingView",
-    "summaryAr": "Airbus Delivers First Airbus A330ne to Middle East Airlines TradingView",
     "tags": [
       {
         "textEn": "INTEL",
@@ -416,38 +208,6 @@
     ]
   },
   {
-    "titleEn": "Iran threats loom over ex-Trump adviser John Bolton's impending prison term - Reuters",
-    "titleAr": "Iran threats loom over ex-Trump adviser John Bolton's impending prison term - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaFVzNDk4YlhwYk5hWkN4blU4Q2p4UXljZTJ2eTY1eHUydDJrU0lEVkxLTzk2blJDUHRoMXFkdm5zRVRrSFl6aDFTbV9OSDJSUWhnQnBYLVF1d28zVGtDcmFIQVJOdUh4YUNTWTR1ZFh2S1lkRG5XQmRsZjAwMjVoX21YS0VrelJYMDliakt5N1JOTnZ1Q3RqQl9NR3YzT0lTQk1ScUhXQ2ZBdjU0T1VhUVJMRnNJOS04VERhRWhXMjV0YWtHZjFr?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1796991537000,
-    "summaryEn": "Iran threats loom over ex-Trump adviser John Bolton's impending prison term Reuters",
-    "summaryAr": "Iran threats loom over ex-Trump adviser John Bolton's impending prison term Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "COMMENTARY: Weekend Reads: Iran oil sanctions buster, critical minerals gap, AI threat to GDP - Reuters",
-    "titleAr": "COMMENTARY: Weekend Reads: Iran oil sanctions buster, critical minerals gap, AI threat to GDP - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbUF0bUpGTVpCUVNwNFk4eUhUT283NjJPUmVobGZoTXFOZktMalhLSTVrS3RyUHpuU2JBWG9tUzNqT2xsVTNaOUl0bTFIWUhlNmR6NVVmdHlWeXNsNTNCcm5fbWhsZld2TFV5YUJya1ZYZnVDN2xfWWYyXzVXVVFZVXhOUUdGQUhUWHBuTnpidmp4MEZuYWdxR0lGYmlQek95UWZwMHk0emxIVnlOUDd3V1NEeTU1Ym1hWHBuak8tU3ZUTVBBcGRBUm54UlozQ1FEYjlJYURIcV9wSGhG?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1796991297000,
-    "summaryEn": "COMMENTARY: Weekend Reads: Iran oil sanctions buster, critical minerals gap, AI threat to GDP Reuters",
-    "summaryAr": "COMMENTARY: Weekend Reads: Iran oil sanctions buster, critical minerals gap, AI threat to GDP Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
     "titleEn": "CISA Adds One Known Exploited Vulnerability to Catalog",
     "titleAr": "CISA Adds One Known Exploited Vulnerability to Catalog",
     "link": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
@@ -480,22 +240,6 @@
     ]
   },
   {
-    "titleEn": "Iran says two oil tankers hit naval mines in Strait of Hormuz - Al Arabiya English",
-    "titleAr": "Iran says two oil tankers hit naval mines in Strait of Hormuz - Al Arabiya English",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZmZVUEt5Y0w0b1RtUzFGSXQ5MTNrZVNJd1VjbTFDUms0RTUwZzB6bzdwSXQ4Qnh5anpWYmpFRkRsY1RlZG5YZ3RwN2ZrbTdlSFBRcGxVOFZzdzVUT3F1QmxDMk12YmFDMllqdk5mV1gycUZ6NTU2Y2g3WWh0TGdHS3BaWkRTVGc2OFdkYWRJNmZrYmlWcUNtNXFwT0YzdGlOUENUMTdma1VQOFZzX3g0MUlOdTdacjdIaWc40gHAAUFVX3lxTE9uRlJxSzkzV3FGNUFrWTNkclVjNHAzWDNuZzJOWS1aN1BMc2p3Vk5JaFFsaU81V3NsaXFBUnF0SU01cXpQc0xKUHBUWnA0dDJ3M0xEZFRibllUem0wWFRJNTJ0aURUeV81c2hMdW5sdWhZWjNFZ2ZoYzJpV3E3amNjbnppV0haazRPVjJuQlE2RTJqeTdOZU1ZWkxxYTVZUjVmdlRRUW1lNGZoenNNcmZrQXA1aVVfTUZta3lEVzIwcQ?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1796983560000,
-    "summaryEn": "Iran says two oil tankers hit naval mines in Strait of Hormuz Al Arabiya English",
-    "summaryAr": "Iran says two oil tankers hit naval mines in Strait of Hormuz Al Arabiya English",
-    "tags": [
-      {
-        "textEn": "MARITIME",
-        "textAr": "ملاحة بحرية",
-        "class": "tag-urgent"
-      }
-    ]
-  },
-  {
     "titleEn": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
     "titleAr": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
     "link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
@@ -508,22 +252,6 @@
         "textEn": "ZERO-DAY",
         "textAr": "يوم-الصفر",
         "class": "tag-purple"
-      }
-    ]
-  },
-  {
-    "titleEn": "Middle East Crude-Benchmarks extend losses in contango - TradingView",
-    "titleAr": "Middle East Crude-Benchmarks extend losses in contango - TradingView",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWVBhN01IQzN4NTBiQTdqNGtQZjFlaU5janVQMEZFcVJQNnNmS29YZXAyTG94N0JmUzZGM2Z3VTZ3MlFrbWVTLUg3NXVwdElYZ21kMFVKT0hya0M0eVhGWHJPdXJCWlFnQzBjQnZJb1FRSlh3LThqNHBRWldaWHBaUkprYndiQzFSRHN6REFfQnNTRlZJOTlER0xWQ09OWjdkNks2X3N2OGtaM3o0M0Y0YU1kVzEydGpPVk9tdmotMUE2Zw?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1796981130000,
-    "summaryEn": "Middle East Crude-Benchmarks extend losses in contango TradingView",
-    "summaryAr": "Middle East Crude-Benchmarks extend losses in contango TradingView",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
       }
     ]
   },
@@ -544,38 +272,6 @@
     ]
   },
   {
-    "titleEn": "The challenges awaiting Gadi Eisenkot, Israel's new leader - Reuters",
-    "titleAr": "The challenges awaiting Gadi Eisenkot, Israel's new leader - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPekw5dXFjQ0dRZWotLVlUbXlfRVhfSEtuMS14cnpvTmVSa1hsZjdlYzhadU42cjlzQ2ZCbFc1NUZhMXRKWFIzRmN3cnhCZG1BZnI1cm9wdnNKZ0xJelhmV3hRRU1MWXBGZGZoelljMnBqSUxlOEQzZERuSzJFZmNDaXBMeXRENFdQMDVQcmhOWTFMdVc5bVM0VVpZaXZVdWx3R0JLSHJYYm5hbUg0MzhMcU13?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1796975988000,
-    "summaryEn": "The challenges awaiting Gadi Eisenkot, Israel's new leader Reuters",
-    "summaryAr": "The challenges awaiting Gadi Eisenkot, Israel's new leader Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Netanyahu out, Eisenkot in as Israel swears in new government - Reuters",
-    "titleAr": "Netanyahu out, Eisenkot in as Israel swears in new government - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1GWHlhV1VNLTJhNG5uRXcxc0JHa1UxQUVqRWk4a0FUWTFsWDhxYXMzR2ZtSzBUT2NwbW1VZHNvRGhVQkZTOW1YaW9nbGs3b0JrdnRobDNLRUUxYjZ5VGxyZU5LdllFVnZKNlloenNsRURWb0NhM055dUtR?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1796966982000,
-    "summaryEn": "Netanyahu out, Eisenkot in as Israel swears in new government Reuters",
-    "summaryAr": "Netanyahu out, Eisenkot in as Israel swears in new government Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
     "titleEn": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
     "titleAr": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
     "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
@@ -592,54 +288,6 @@
     ]
   },
   {
-    "titleEn": "Lebanon stands up to Hezbollah — and lifts Trump’s Middle East dream - New York Post",
-    "titleAr": "Lebanon stands up to Hezbollah — and lifts Trump’s Middle East dream - New York Post",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTko3RFFNZDQzQy1vanRHSDlWME91SDZQckxzUUZnbnl5UlF2QmhNVTZqY2RGR2RkTGJ1VUJTc0EyaEV2ZGxwVXY1bFJBNURGUHdxam5VLWZSU0Nia2cxZWVSN0ZZTUM1UWRGekw0T1owcER0em5lSS1UMnFIUThudDh1X1F0VTJoRS1HaUw1ZXg1VnQ2Ul92SnZEQlZxREk?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1796955900000,
-    "summaryEn": "Lebanon stands up to Hezbollah — and lifts Trump’s Middle East dream New York Post",
-    "summaryAr": "Lebanon stands up to Hezbollah — and lifts Trump’s Middle East dream New York Post",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Oil falls on US House vote to curb Iran war, Netanyahu departure - Reuters",
-    "titleAr": "Oil falls on US House vote to curb Iran war, Netanyahu departure - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1796955000000,
-    "summaryEn": "Oil falls on US House vote to curb Iran war, Netanyahu departure Reuters",
-    "summaryAr": "Oil falls on US House vote to curb Iran war, Netanyahu departure Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Brent Crude Heads For 4% Weekly Fall Despite Middle East Tanker Attacks. Why Is Oil Still Sliding? - NDTV Profit",
-    "titleAr": "Brent Crude Heads For 4% Weekly Fall Despite Middle East Tanker Attacks. Why Is Oil Still Sliding? - NDTV Profit",
-    "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQNnJ2bGFOU1NmWldNdDU3YnF6SHJ3S3JHdjNON3RNZmlUUjlaaldTUGlzRGhIQm12cGRNNWxMSmZyejRwWEtTZzBuRUtQQUJsZmhwb3JrUnd0LTZiMUNfeWx5OFlUTlJTSkdQWExjY1l4WWRtakg0aFN1NlRKT2hUYjJGMnUyUFJnbVhvYURQSXdOVmpyZ0wxS0hEbjZLdkFiUlN6NFN5SDNBTzJpaVBsVFFlbkQ2SGk3eVJvbU9JeWhpMXlra3hqV2dwOXl3RVJOb1MzOTFvLWh4dHdiZl8wMEo2aGpoN1BjeU5RUFQtc3NELXg2NXJFOEVjRURudzRVcmw4MWxnTlpMTWZGeVVIMHNZeTFib1lRYmfSAaICQVVfeXFMT1hadnRyY3VjT0U5UlJBZWpkY1RibFFCR3RiZjRIX2NKS2VIcG9GNkpNSHZzVXJRSGJrR2pqRmR6R2c0bEtDcDdCY09WMl9FeHBrQ2hPWjNrbWoyeVZOX3ZHNHY0dUQ5YllKZjJPR2xISlBMckNJNjROZkVQVmlic0loWUtpU1lEZ3RtMF93MDZ2ckdDWXVIWGpjZ3FPWGk0bWVYcEd4R25obm1nTjdYdC1DRnQ5UUhnd05KTVNyTWFFS0JTSXItMnRaWXU0RWVlMVFXOFdKTFcyY2ZBMXpiZmJFcGdqQ3ZrYzFGaldCVDZsVFFKdE9IUVVMejRpampXUHFoUzg3T0VJU1MyWlNrT0NJTUdzclNmZ0tUZTdHa1Etdmc?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1796950208000,
-    "summaryEn": "Brent Crude Heads For 4% Weekly Fall Despite Middle East Tanker Attacks. Why Is Oil Still Sliding? NDTV Profit",
-    "summaryAr": "Brent Crude Heads For 4% Weekly Fall Despite Middle East Tanker Attacks. Why Is Oil Still Sliding? NDTV Profit",
-    "tags": [
-      {
-        "textEn": "MARITIME",
-        "textAr": "ملاحة بحرية",
-        "class": "tag-urgent"
-      }
-    ]
-  },
-  {
     "titleEn": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
     "titleAr": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
     "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
@@ -647,54 +295,6 @@
     "pubDate": 1796947942000,
     "summaryEn": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
     "summaryAr": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Israel's Eisenkot ousts Netanyahu, takes power with fragile new government - Reuters",
-    "titleAr": "Israel's Eisenkot ousts Netanyahu, takes power with fragile new government - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU9jSkxVakxGTjZZSmllRTRHSEpYcFNtZU1VTlc4d3VJSEVObURDenA1OV9lRUdwVm1EakYzRDFTZTRERUEtamdsNXV5LUY4dU9NWGVkLVhHOHpfZmtXRGJ3OUtzbUFCVlVGZ3p3dFB0dlZGem1jb0k4VlF4czJ3OENkQXhqLXdVLWhmTzFQc2FlcFVnY2k5d2ZqRFdjQlpCSkRzQ2VweWNRWFVyRTBmYUh0R0R4Y2JV?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1796947055000,
-    "summaryEn": "Israel's Eisenkot ousts Netanyahu, takes power with fragile new government Reuters",
-    "summaryAr": "Israel's Eisenkot ousts Netanyahu, takes power with fragile new government Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Gadi Eisenkot Replaces Benjamin Netanyahu as Israel Prime Minister After Knesset Vote: how 15 outlets framed it - NewsCord",
-    "titleAr": "Gadi Eisenkot Replaces Benjamin Netanyahu as Israel Prime Minister After Knesset Vote: how 15 outlets framed it - NewsCord",
-    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNYk9lRmNhQmhOdzhhS2RZaDZselpJVjNNYkh3cGs5Y2F1aUlaaWk3M3MtODB0dV9RRS1hQnpMTGtoUS01TXdrcHVqRzBMZDNwLW5iTXdPUU5oTHowenJtUjRVTXJFZXJqRDRSaVNDVkdGeW0xXzFIVHVCT1JueUNISWpxRzBqcU9KX0VQQU15X1R0cXZ2cHhXTHR4R0JSZkdrSXI0RS1tQXl6WkplLU5fdnNPWTdiM3ZTS1dFSTgzeVlqaExZcUtCUTQ1S2lBLWtVV1F4RzFwYWZSVjhUamVRcTJPSW5keFotbkE?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1796944977000,
-    "summaryEn": "Gadi Eisenkot Replaces Benjamin Netanyahu as Israel Prime Minister After Knesset Vote: how 15 outlets framed it NewsCord",
-    "summaryAr": "Gadi Eisenkot Replaces Benjamin Netanyahu as Israel Prime Minister After Knesset Vote: how 15 outlets framed it NewsCord",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Israel Live Updates: Gadi Eisenkot wins confidence vote, Netanyahu out as PM - The Indian Express",
-    "titleAr": "Israel Live Updates: Gadi Eisenkot wins confidence vote, Netanyahu out as PM - The Indian Express",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeXYxWERYMEJUQ3I3WWlENjAtMVpFeFY5MWlsWWV5dG5KajBUdnlEMXlLcGNLejhDOGhBc001ZmJvUjlRMFBaUEl6cnlsTlllWjQyZGpSaG5lQlhjek9iV0U2ZUdQbk1qM0hUS1RzTDNidGNzaTBTSG9oTV9SX3MzN3I1WXhUSUZoa1RBV2tzdmthcEk5V1hGdVdkaFJTR25tdUNpeFhyeUdrSTFka0ZGejdsYnpGZHhBYmtGYlBmcEpaM09leWNLNk5Xa05aMzRp0gHQAUFVX3lxTE55djFYRFgwQlRDcjdZaUQ2MC0xWkV4VjkxaWxZZXl0bkpqMFR2eUQxeUtwY0t6OEM4aEFzTTVmYm9SOVEwUFpQSXpyeWxOWWVaNDJkalJobmVCWGN6T2JXRTZlR1BuTWozSFRLVHNMM2J0Y3NpMFNIb2hNX1JfczM3cjVZeFRJRmhrVEFXa3N2a2FwSTlXWEZ1V2RoUlNHbm11Q2l4WHJ5R2tJMWRrRkZ6N2xiekZkeEFia0ZiUGZwSlozT2V5Y0s2TldrTlozNGk?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1796944664000,
-    "summaryEn": "Israel Live Updates: Gadi Eisenkot wins confidence vote, Netanyahu out as PM The Indian Express",
-    "summaryAr": "Israel Live Updates: Gadi Eisenkot wins confidence vote, Netanyahu out as PM The Indian Express",
     "tags": [
       {
         "textEn": "INTEL",
@@ -716,6 +316,406 @@
         "textEn": "RANSOMWARE",
         "textAr": "برمجيات الفدية",
         "class": "tag-urgent"
+      }
+    ]
+  },
+  {
+    "titleEn": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
+    "titleAr": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
+    "link": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Middle East",
+    "pubDate": 1796940775000,
+    "summaryEn": "Israel's former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and vowed to \"change the course\" of the country.",
+    "summaryAr": "Israel's former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and vowed to \"change the course\" of the country.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+    "titleAr": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+    "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+    "source": "The Hacker News",
+    "pubDate": 1796928265000,
+    "summaryEn": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CV…",
+    "summaryAr": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CV…",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+    "titleAr": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+    "link": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+    "source": "The Hacker News",
+    "pubDate": 1796926708000,
+    "summaryEn": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-…",
+    "summaryAr": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-…",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Emperador Ransomware Attack Spills From One Company to Another",
+    "titleAr": "Emperador Ransomware Attack Spills From One Company to Another",
+    "link": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
+    "source": "Dark Reading",
+    "pubDate": 1796920382000,
+    "summaryEn": "The Imperialis threat group used credentials obtained from one intrusion to target a sister company in a coordinated attack.",
+    "summaryAr": "The Imperialis threat group used credentials obtained from one intrusion to target a sister company in a coordinated attack.",
+    "tags": [
+      {
+        "textEn": "RANSOMWARE",
+        "textAr": "برمجيات الفدية",
+        "class": "tag-urgent"
+      }
+    ]
+  },
+  {
+    "titleEn": "Why is flooding in Gaza so bad?",
+    "titleAr": "Why is flooding in Gaza so bad?",
+    "link": "https://www.bbc.co.uk/news/videos/cmx20j7kg3d5o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Middle East",
+    "pubDate": 1796919706000,
+    "summaryEn": "BBC Verify looks at flooding in Gaza and satellite imagery showing tent camps and makeshift shelters covering the strip.",
+    "summaryAr": "BBC Verify looks at flooding in Gaza and satellite imagery showing tent camps and makeshift shelters covering the strip.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "ChatGPT spots man is having stroke in chat about tech support",
+    "titleAr": "ChatGPT spots man is having stroke in chat about tech support",
+    "link": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Middle East",
+    "pubDate": 1796918942000,
+    "summaryEn": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.",
+    "summaryAr": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+    "titleAr": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+    "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
+    "source": "The Hacker News",
+    "pubDate": 1796911257000,
+    "summaryEn": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. Th…",
+    "summaryAr": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. Th…",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+    "titleAr": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+    "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+    "source": "CISA Advisories",
+    "pubDate": 1796904000000,
+    "summaryEn": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-0342 Palo Alto PAN-OS Improper Ver…",
+    "summaryAr": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-0342 Palo Alto PAN-OS Improper Ver…",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Systerel S2OPC",
+    "titleAr": "Systerel S2OPC",
+    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
+    "source": "CISA Advisories",
+    "pubDate": 1796904000000,
+    "summaryEn": "View CSAF Summary Successful exploitation of this vulnerability may allow an attacker to forge a discovery entry. The following versions of Systerel S2OPC are affected: S2OPC >=1.0…",
+    "summaryAr": "View CSAF Summary Successful exploitation of this vulnerability may allow an attacker to forge a discovery entry. The following versions of Systerel S2OPC are affected: S2OPC >=1.0…",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Sunhillo Sureline",
+    "titleAr": "Sunhillo Sureline",
+    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
+    "source": "CISA Advisories",
+    "pubDate": 1796904000000,
+    "summaryEn": "View CSAF Summary Successful exploitation of these vulnerabilities could result in unauthenticated access, execution of arbitrary commands, and data exfiltration on the target devi…",
+    "summaryAr": "View CSAF Summary Successful exploitation of these vulnerabilities could result in unauthenticated access, execution of arbitrary commands, and data exfiltration on the target devi…",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
+    "titleAr": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
+    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
+    "source": "CISA Advisories",
+    "pubDate": 1796904000000,
+    "summaryEn": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to cause a denial-of-service condition. The following versions of Cirrus Link Solutions, …",
+    "summaryAr": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to cause a denial-of-service condition. The following versions of Cirrus Link Solutions, …",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Dynon SkyView HDX EFIS",
+    "titleAr": "Dynon SkyView HDX EFIS",
+    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
+    "source": "CISA Advisories",
+    "pubDate": 1796904000000,
+    "summaryEn": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute unauthorized commands, which would impact the confidentiality, integrity, and …",
+    "summaryAr": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute unauthorized commands, which would impact the confidentiality, integrity, and …",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Sungrow Logger1000A",
+    "titleAr": "Sungrow Logger1000A",
+    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
+    "source": "CISA Advisories",
+    "pubDate": 1796904000000,
+    "summaryEn": "View CSAF Summary Successful exploitation of these vulnerabilities could allow for an attacker to execute arbitrary code, gain unauthorized access to privileged accounts, or access…",
+    "summaryAr": "View CSAF Summary Successful exploitation of these vulnerabilities could allow for an attacker to execute arbitrary code, gain unauthorized access to privileged accounts, or access…",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "CyberPower Systems PowerPanel Business Edition (PPBE)",
+    "titleAr": "CyberPower Systems PowerPanel Business Edition (PPBE)",
+    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
+    "source": "CISA Advisories",
+    "pubDate": 1796904000000,
+    "summaryEn": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to upload and execute arbitrary code. The following versions of CyberPower Systems PowerP…",
+    "summaryAr": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to upload and execute arbitrary code. The following versions of CyberPower Systems PowerP…",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
+    "titleAr": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
+    "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01",
+    "source": "CISA Advisories",
+    "pubDate": 1796904000000,
+    "summaryEn": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to utilize an insecure update mechanism, obtain sensitive information, and use hard-coded…",
+    "summaryAr": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to utilize an insecure update mechanism, obtain sensitive information, and use hard-coded…",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
+    "titleAr": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
+    "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
+    "source": "CISA Advisories",
+    "pubDate": 1796904000000,
+    "summaryEn": "Update December 11, 2026 : CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Exploited Vulnerabilities (KEV) Catalog on Dec. 10, 2026. Pu…",
+    "summaryAr": "Update December 11, 2026 : CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Exploited Vulnerabilities (KEV) Catalog on Dec. 10, 2026. Pu…",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+    "titleAr": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+    "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+    "source": "The Hacker News",
+    "pubDate": 1796883953000,
+    "summaryEn": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of th…",
+    "summaryAr": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of th…",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+    "titleAr": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+    "source": "The Hacker News",
+    "pubDate": 1796883608000,
+    "summaryEn": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tra…",
+    "summaryAr": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tra…",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
+    "titleAr": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
+    "link": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
+    "source": "Dark Reading",
+    "pubDate": 1796856725000,
+    "summaryEn": "CVE-2026-142748, a remote code execution flaw affecting Microsoft's Internet Information Services (IIS), could have a broad reach across the tech ecosystem.",
+    "summaryAr": "CVE-2026-142748, a remote code execution flaw affecting Microsoft's Internet Information Services (IIS), could have a broad reach across the tech ecosystem.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
+    "titleAr": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
+    "link": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
+    "source": "Dark Reading",
+    "pubDate": 1796850847000,
+    "summaryEn": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack, with an AI-assisted component.",
+    "summaryAr": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack, with an AI-assisted component.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+    "titleAr": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+    "link": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+    "source": "The Hacker News",
+    "pubDate": 1796828041000,
+    "summaryEn": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers…",
+    "summaryAr": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers…",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Iranian man denies spying on UK Foreign Office staff",
+    "titleAr": "Iranian man denies spying on UK Foreign Office staff",
+    "link": "https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Middle East",
+    "pubDate": 1796824203000,
+    "summaryEn": "It is alleged the taxi driver carried out surveillance on Foreign Office staff for Iran.",
+    "summaryAr": "It is alleged the taxi driver carried out surveillance on Foreign Office staff for Iran.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Iran in public shutdown over flu outbreak and gas shortages",
+    "titleAr": "Iran in public shutdown over flu outbreak and gas shortages",
+    "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Middle East",
+    "pubDate": 1796820583000,
+    "summaryEn": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
+    "summaryAr": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
+    "titleAr": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
+    "link": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
+    "source": "CISA Advisories",
+    "pubDate": 1796817600000,
+    "summaryEn": "CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-23871 Meta Platforms WhatsApp Impro…",
+    "summaryAr": "CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-23871 Meta Platforms WhatsApp Impro…",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+    "titleAr": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+    "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+    "source": "The Hacker News",
+    "pubDate": 1796815584000,
+    "summaryEn": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnera…",
+    "summaryAr": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnera…",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
       }
     ]
   }
