@@ -1,12 +1,652 @@
 [
   {
-    "titleEn": "Iran claims drone attack on Kuwaiti airbase",
-    "titleAr": "Iran claims drone attack on Kuwaiti airbase",
-    "link": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
+    "titleEn": "US lawmakers, advocates push for reforms to prevent military suicides",
+    "titleAr": "US lawmakers, advocates push for reforms to prevent military suicides",
+    "link": "https://www.aljazeera.com/news/2026/12/14/us-lawmakers-advocates-push-for-reforms-to-prevent-military-suicides?traffic_source=rss",
     "source": "Al Jazeera",
-    "pubDate": 1797226532000,
-    "summaryEn": "Iran's IRGC says Kuwait's Ali ⁠Al Salem airbase is used to guide US drones.",
-    "summaryAr": "Iran's IRGC says Kuwait's Ali ⁠Al Salem airbase is used to guide US drones.",
+    "pubDate": 1797286909000,
+    "summaryEn": "The US Navy has acknowledged 124 suicide attempts since the Iran war began, spurring questions about mental healthcare.",
+    "summaryAr": "The US Navy has acknowledged 124 suicide attempts since the Iran war began, spurring questions about mental healthcare.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "What are the powers of Israel’s new October 7 commission?",
+    "titleAr": "What are the powers of Israel’s new October 7 commission?",
+    "link": "https://www.aljazeera.com/news/2026/12/14/what-are-the-powers-of-israels-new-october-7-commission?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1797286584000,
+    "summaryEn": "The inquiry announced by Prime Minister Gadi Eisenkot's government is due to have a broad scope and consequences.",
+    "summaryAr": "The inquiry announced by Prime Minister Gadi Eisenkot's government is due to have a broad scope and consequences.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Lebanon judge acts on Beirut port blast: Who could be held responsible?",
+    "titleAr": "Lebanon judge acts on Beirut port blast: Who could be held responsible?",
+    "link": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-acts-on-beirut-port-blast-who-could-be-held-responsible?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1797283834000,
+    "summaryEn": "Embattled judge has issued multiple summonses in the highly sensitive case, six years after the devastating blast.",
+    "summaryAr": "Embattled judge has issued multiple summonses in the highly sensitive case, six years after the devastating blast.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "EU’s Kallas headed to Israel for talks with new gov’t on potential reset",
+    "titleAr": "EU’s Kallas headed to Israel for talks with new gov’t on potential reset",
+    "link": "https://www.aljazeera.com/news/2026/12/14/eus-kallas-headed-to-israel-for-talks-with-new-govt-on-potential-reset?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1797283666000,
+    "summaryEn": "EU's chief diplomat calls first signs from new Israeli government on Gaza and occupied West Bank 'positive'.",
+    "summaryAr": "EU's chief diplomat calls first signs from new Israeli government on Gaza and occupied West Bank 'positive'.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "How do the Houthis keep attacking Saudi Arabia?",
+    "titleAr": "How do the Houthis keep attacking Saudi Arabia?",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/how-do-the-houthis-keep-attacking-saudi-arabia?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1797283560000,
+    "summaryEn": "Yemen’s Houthis are attacking Saudi Arabia with increasing frequency and intensity.",
+    "summaryAr": "Yemen’s Houthis are attacking Saudi Arabia with increasing frequency and intensity.",
+    "tags": [
+      {
+        "textEn": "MARITIME",
+        "textAr": "ملاحة بحرية",
+        "class": "tag-urgent"
+      }
+    ]
+  },
+  {
+    "titleEn": "Top Vatican cardinal holds call with Iranian president, urges dialogue for peace - Reuters",
+    "titleAr": "Top Vatican cardinal holds call with Iranian president, urges dialogue for peace - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ3F6Ymc3MC1UOUNkY0RqZkhxZ2VCcGRBbU1fQVhBRGUxcVY1dmFIblp3NjBiX0RwNmRCZ3ljVFptMko5OXNOWkw0VGJZRmlWeWlKRnFmVXlNUWZmNF9XeWM5dzVOZVl6Y1NXX2pXOHVtYjQxN1VobEt0RnRJSXVPRDZlWV80dTVfSU9tNGt1OW5EOE03clY0LWZTREFqdHlVSWtHMXhBZ01lTFV3ckR4ZDFyUkdRTk0w?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797280661000,
+    "summaryEn": "Top Vatican cardinal holds call with Iranian president, urges dialogue for peace Reuters",
+    "summaryAr": "Top Vatican cardinal holds call with Iranian president, urges dialogue for peace Reuters",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Iran issues orders aimed at breaking the US naval blockade, top security official says - Reuters",
+    "titleAr": "Iran issues orders aimed at breaking the US naval blockade, top security official says - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYm9BWEJoNEhTQncxWWlHMVFXSjVobWphMzRIbkZ1YnptWHpuM0VqQ1BFaDAtQUFnWllzRTdDdmlFUEwtSWhfM2JheVhSMmRDNG9HYnZQTHZVUlFDLVg0NWQwQ2hTam9kQnVyMXlvRFF6S1pGbWdzREllZFR2Y3AwS3g4YjNhNWY3QUtLUEZ1SkszLUo5dE5wTWpsYnlnVm81TVBSXy1uMnlrOWxWM29RaUhJSWRfVHRnWVk2WEIzXzVKcU5mNTZyRDVEM1A?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797279463000,
+    "summaryEn": "Iran issues orders aimed at breaking the US naval blockade, top security official says Reuters",
+    "summaryAr": "Iran issues orders aimed at breaking the US naval blockade, top security official says Reuters",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Yemen coalition launches dozens of attacks on Houthis along Taiz front",
+    "titleAr": "Yemen coalition launches dozens of attacks on Houthis along Taiz front",
+    "link": "https://www.aljazeera.com/news/2026/12/14/yemen-coalition-launches-dozens-of-attacks-on-houthis-along-taiz-front?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1797279451000,
+    "summaryEn": "Fighting around the city of Taiz, besieged by the Houthis, remains intense.",
+    "summaryAr": "Fighting around the city of Taiz, besieged by the Houthis, remains intense.",
+    "tags": [
+      {
+        "textEn": "MARITIME",
+        "textAr": "ملاحة بحرية",
+        "class": "tag-urgent"
+      }
+    ]
+  },
+  {
+    "titleEn": "Morocco's king appoints envoy to Israel - Reuters",
+    "titleAr": "Morocco's king appoints envoy to Israel - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ2p5UzQzQ21mdk8ydHNzc1VlLTd2eGdJS2JvdTM1dTVaWmNBOHNmaGctYld6eGNCWHQ4SDlSUkRyT0xqMWRhb284V05WakxEOGZsdWdKb3RJMjBvSWk2QTdqWUtnREtUbEZqR2RXQ1RyMXljaHllbm43Yk1zcEVIbi1CdF85bkRTLUdHVlRRV01XSUU?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797278267000,
+    "summaryEn": "Morocco's king appoints envoy to Israel Reuters",
+    "summaryAr": "Morocco's king appoints envoy to Israel Reuters",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Will the West’s ‘reset’ with Israel mean any change?",
+    "titleAr": "Will the West’s ‘reset’ with Israel mean any change?",
+    "link": "https://www.aljazeera.com/video/inside-story/2026/12/14/will-the-wests-reset-with-israel-mean-any-change?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1797275683000,
+    "summaryEn": "Western powers have welcomed Israel’s new government as a chance to realign relations.",
+    "summaryAr": "Western powers have welcomed Israel’s new government as a chance to realign relations.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais",
+    "titleAr": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais",
+    "link": "https://www.aljazeera.com/news/2026/12/14/opec-can-deal-with-instability-from-conflict-in-iran-and-yemen-al-ghais?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1797274316000,
+    "summaryEn": "OPEC chief tells Al Jazeera organisation dismisses forecast that oil demand will drop in 2027.",
+    "summaryAr": "OPEC chief tells Al Jazeera organisation dismisses forecast that oil demand will drop in 2027.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "EU imposes new sanctions on Iran citing supermarket hacks",
+    "titleAr": "EU imposes new sanctions on Iran citing supermarket hacks",
+    "link": "https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1797273888000,
+    "summaryEn": "Brussels sanctions IRGC's 'offensive cyber unit' Shahid Kaveh for attacks that sparked fires and wasted food.",
+    "summaryAr": "Brussels sanctions IRGC's 'offensive cyber unit' Shahid Kaveh for attacks that sparked fires and wasted food.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "AI-Assisted Hacks Hit NASA, Energy Department And Nearly 80 Other Government Agencies, Report Says - Forbes Middle East",
+    "titleAr": "AI-Assisted Hacks Hit NASA, Energy Department And Nearly 80 Other Government Agencies, Report Says - Forbes Middle East",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWkVwTVd0Q2xyVl95RGlsS0t2YTc4OW1xSVh2S09mZWFkRU0tZ2hFUGFHWkNLd0RtYXp3WjJ3RkhTWTlKbVlFOWxtT3NXYVBkT1MtWWlkT0FKNFdHZGUyWmt3Zm5wUGF6Wm4tSHpsYTlJb0NRSzlSQTZKMnFOdkwyQkRGbWpodXdndm1aMVYxc1h6TWtCb1ZFdjNmc3gtZk9iTEYwVmFtNFBKcTJkbWtrOVNfWW5ubG96WHZyQTZiem9ORm5yNV9JRnFZODNEbC00cG5tWVhEV0FtdVZFMmgtNGVsY01CWVRCYXc?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797272842000,
+    "summaryEn": "AI-Assisted Hacks Hit NASA, Energy Department And Nearly 80 Other Government Agencies, Report Says Forbes Middle East",
+    "summaryAr": "AI-Assisted Hacks Hit NASA, Energy Department And Nearly 80 Other Government Agencies, Report Says Forbes Middle East",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Trump at G20 touts record of ‘settling wars’, wants to ‘get Iran done’",
+    "titleAr": "Trump at G20 touts record of ‘settling wars’, wants to ‘get Iran done’",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-at-g20-touts-record-of-settling-wars-wants-to-get-iran?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1797268512000,
+    "summaryEn": "US President Donald Trump told leaders at the G20 summit that he's settled eight wars.",
+    "summaryAr": "US President Donald Trump told leaders at the G20 summit that he's settled eight wars.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "EU's Kallas to visit Israel, outlines priorities for engagement - Reuters",
+    "titleAr": "EU's Kallas to visit Israel, outlines priorities for engagement - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNDgxVm5SbVZWWWYtV1lIYkVDbVI2bk9TMUE3WWZMUW41d0JKNzI4TlBpd2FQbXJfbWtCNTdXWFZ3ZGlMWlJGaHU4eFFWTXRoRjNaZEQ0OGZVVTRXLWh5WVBybE5IOWgzT3NRN2RoQjYwaEdXYTFXaE8wUFRuV0E4RjM5VnZkeEltSnpIS0p5UG1FWjlsdmJDUDNjYkxqYWdUZk4tRG00OHpkcFJ4?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797267401000,
+    "summaryEn": "EU's Kallas to visit Israel, outlines priorities for engagement Reuters",
+    "summaryAr": "EU's Kallas to visit Israel, outlines priorities for engagement Reuters",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+    "titleAr": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+    "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+    "source": "The Hacker News",
+    "pubDate": 1797267125000,
+    "summaryEn": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of …",
+    "summaryAr": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of …",
+    "tags": [
+      {
+        "textEn": "RANSOMWARE",
+        "textAr": "برمجيات الفدية",
+        "class": "tag-urgent"
+      }
+    ]
+  },
+  {
+    "titleEn": "India says sailors missing after attack on UAE boat near Oman",
+    "titleAr": "India says sailors missing after attack on UAE boat near Oman",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/india-says-sailors-missing-after-attack-on-uae-boat-near-oman?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1797266545000,
+    "summaryEn": "India’s foreign ministry says it believes a UAE-flagged vessel came under attack off Oman's coast.",
+    "summaryAr": "India’s foreign ministry says it believes a UAE-flagged vessel came under attack off Oman's coast.",
+    "tags": [
+      {
+        "textEn": "MARITIME",
+        "textAr": "ملاحة بحرية",
+        "class": "tag-urgent"
+      }
+    ]
+  },
+  {
+    "titleEn": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+    "titleAr": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+    "link": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+    "source": "BleepingComputer",
+    "pubDate": 1797266177000,
+    "summaryEn": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 se…",
+    "summaryAr": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 se…",
+    "tags": [
+      {
+        "textEn": "RANSOMWARE",
+        "textAr": "برمجيات الفدية",
+        "class": "tag-urgent"
+      }
+    ]
+  },
+  {
+    "titleEn": "Five tankers ablaze in Strait of Hormuz, Iran says, blaming mines - Reuters",
+    "titleAr": "Five tankers ablaze in Strait of Hormuz, Iran says, blaming mines - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQjhLSDZOenMxQllQbDR0NEQ5ejlrMExBakYybEpkOTJieF9TMFNoQklkcXFEcS10SmphaVI5UkJzd29VMmhMcWxsMTJINFFvY3dobVFtazdRMzhjamR5b0tuUGV4d21vS2NJWkdabWUtdGItcEN1eHNqOTJqeHYwRUtiQk5KclM3MjBsR0p3clBmSmVXZk5QV3U1dklqcG9CSmJfQ09Md21RcDZxUzkxRg?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797265859000,
+    "summaryEn": "Five tankers ablaze in Strait of Hormuz, Iran says, blaming mines Reuters",
+    "summaryAr": "Five tankers ablaze in Strait of Hormuz, Iran says, blaming mines Reuters",
+    "tags": [
+      {
+        "textEn": "MARITIME",
+        "textAr": "ملاحة بحرية",
+        "class": "tag-urgent"
+      }
+    ]
+  },
+  {
+    "titleEn": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+    "titleAr": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+    "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Middle East",
+    "pubDate": 1797264182000,
+    "summaryEn": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+    "summaryAr": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Israel’s new prime minister announces October 7 investigation",
+    "titleAr": "Israel’s new prime minister announces October 7 investigation",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israels-new-prime-minister-announces-october-7-investigation?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1797264151000,
+    "summaryEn": "Israeli PM Gadi Eisenkot has announced the formation of an official commission of inquiry into the October 7 attack.",
+    "summaryAr": "Israeli PM Gadi Eisenkot has announced the formation of an official commission of inquiry into the October 7 attack.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Oil Rebounds From 4-Month Lows on Continued Attacks in Middle East - GV Wire",
+    "titleAr": "Oil Rebounds From 4-Month Lows on Continued Attacks in Middle East - GV Wire",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOLXdGUFZPVVlremxscDZxNzMzQlgtMnNJZUZKdjJjQ1h3VTBkSnhTRGNvX0I2R296UTFWdGR5RUotS1N6aVBZZ3gtaHlrZUJ0UmFTTU4tcmk1Wl9ZOWd5emxEdzFWVER4blBEWi1vRjQzV3l1X1BWY0ZjNzZQT3NadG16SHpmOUpHQmNrT252NDJjVVdlRzR0NDNhbG5JQQ?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797263350000,
+    "summaryEn": "Oil Rebounds From 4-Month Lows on Continued Attacks in Middle East GV Wire",
+    "summaryAr": "Oil Rebounds From 4-Month Lows on Continued Attacks in Middle East GV Wire",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Backup is now a security control: Building the 2027 MSP stack",
+    "titleAr": "Backup is now a security control: Building the 2027 MSP stack",
+    "link": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+    "source": "BleepingComputer",
+    "pubDate": 1797260471000,
+    "summaryEn": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security contr…",
+    "summaryAr": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security contr…",
+    "tags": [
+      {
+        "textEn": "RANSOMWARE",
+        "textAr": "برمجيات الفدية",
+        "class": "tag-urgent"
+      }
+    ]
+  },
+  {
+    "titleEn": "Yemen's Houthis say Saudi strike on Hodeidah hospital kills seven people - Reuters",
+    "titleAr": "Yemen's Houthis say Saudi strike on Hodeidah hospital kills seven people - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNl8yck5IT3JpTWh2MWJCRXI5NFhvUVVSbzlGYkxfU2QwdWJNQzNCU0trYzFBa3daWGZ1S1dxdjNsbEF6dWp1eEkyWWhQTTdoOHhMWHUzUlJYWXZJeDByX2tzcVVvM2RMN0dUUkNyNzQyMDFIczd4QnI1Y005MkVnZWhKM2tXbm9MeTJ6b2xVSzBPcldWQmxwTGVSVmlNRGQ5a3ZTckNsRzNvU2RWcHZYa25ZSGkxdXRUMVE5bHBnUEZIcDg?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797256583000,
+    "summaryEn": "Yemen's Houthis say Saudi strike on Hodeidah hospital kills seven people Reuters",
+    "summaryAr": "Yemen's Houthis say Saudi strike on Hodeidah hospital kills seven people Reuters",
+    "tags": [
+      {
+        "textEn": "MARITIME",
+        "textAr": "ملاحة بحرية",
+        "class": "tag-urgent"
+      }
+    ]
+  },
+  {
+    "titleEn": "Most Gulf stocks gain on diplomacy hopes; Saudi slips on Houthi risks - Reuters",
+    "titleAr": "Most Gulf stocks gain on diplomacy hopes; Saudi slips on Houthi risks - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRmlITGdic0pKZC1WVEtxT3JOelFqUUxobXI0Vmt1Y0ItNW9xN2dTaUtoM082cU1TM2lsSUlXUC1YX2VjSGpJRWRyQVF1Z1JTRHVMTFNsanVobXdtX3Vqc3VvVFRIamdsZ1cwc3JHRWkyM1BHd1BYLV95SHlLWWdFR2NsS2Q0YWhnalhHN09rbUpkSUk2Z1Q3VFkyZTdVb0YzNkp1QURIUnYzNGtSX1ZIMkNEUVJQNE0?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797254514000,
+    "summaryEn": "Most Gulf stocks gain on diplomacy hopes; Saudi slips on Houthi risks Reuters",
+    "summaryAr": "Most Gulf stocks gain on diplomacy hopes; Saudi slips on Houthi risks Reuters",
+    "tags": [
+      {
+        "textEn": "MARITIME",
+        "textAr": "ملاحة بحرية",
+        "class": "tag-urgent"
+      }
+    ]
+  },
+  {
+    "titleEn": "Israel's new government launches inquiry into October 7 security lapses - Reuters",
+    "titleAr": "Israel's new government launches inquiry into October 7 security lapses - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRWM5UHlXZFNWcnJkS0Z0Sm9ZV09yRl9ZeHgyb1ktWTJTVDZ1QnRMSUxQLU4tbTVQZktRdzdVUjBneVdkZlRJTE5RcE5YeTE3MWZWSk9fTkRGcVJVZkZSS1Z4NE1PN3VUWUZSVDNaN1NoVTM5a2YzU3NPNjI4RmwycjNpeFFJVTF0ZzF2NGtpVlB2TmJSTDIzazAyekxFc3ZwS0xfY0lqbXpQTGNNVWs0VVRGX1dYamM?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797254408000,
+    "summaryEn": "Israel's new government launches inquiry into October 7 security lapses Reuters",
+    "summaryAr": "Israel's new government launches inquiry into October 7 security lapses Reuters",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Pro-Hezbollah protesters block roads near Lebanon's central bank as rallies spread - Reuters",
+    "titleAr": "Pro-Hezbollah protesters block roads near Lebanon's central bank as rallies spread - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQ2pyWG40WFlSODFkX01kM1J5VFFoUlA1SFozMjhoTXQxMVpuMGpaUUdFVjZ6WXVtOTYtYW1iZ09VZXNkeGhwejNHSUk4M2xFQzhfSTFhZEJqQ2x1aV9sRnVNczdCNlNkTUxpQU50V1M5aktXalc2dlpUY1dDYTl1ZUJoR3RrY2g0dEtFS0NrS2ZOZE5JeVNHZ1BOMWJCdzVjWFhZYlZSdDhYMEVtZmZmdHFLZ0YxZ05YVUZBSXF5aEhzcVRWWXpxU2FKdkI?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797254357000,
+    "summaryEn": "Pro-Hezbollah protesters block roads near Lebanon's central bank as rallies spread Reuters",
+    "summaryAr": "Pro-Hezbollah protesters block roads near Lebanon's central bank as rallies spread Reuters",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+    "titleAr": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+    "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+    "source": "The Hacker News",
+    "pubDate": 1797254193000,
+    "summaryEn": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International…",
+    "summaryAr": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International…",
+    "tags": [
+      {
+        "textEn": "ZERO-DAY",
+        "textAr": "يوم-الصفر",
+        "class": "tag-purple"
+      }
+    ]
+  },
+  {
+    "titleEn": "Oil rebounds from 4-month lows on continued attacks in Middle East - AOL.com",
+    "titleAr": "Oil rebounds from 4-month lows on continued attacks in Middle East - AOL.com",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1LTEVwUEhpQmo3ZDNQVTdvVTJ0VUFDT0lCbFF1T3djMW1hUE5QMVNBLWllX3lYTnIzZk0tM0Z4V1QySGpoQWxQU290b1VTd2hGRUdVem5YdzBnc3pMYjVucW81Q2ppeUY3TkZzak1JRWRlbUJabTk3TzdOM1o?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797252028000,
+    "summaryEn": "Oil rebounds from 4-month lows on continued attacks in Middle East AOL.com",
+    "summaryAr": "Oil rebounds from 4-month lows on continued attacks in Middle East AOL.com",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "EU adopts sanctions against Iran over French supermarket cyber attack - Reuters",
+    "titleAr": "EU adopts sanctions against Iran over French supermarket cyber attack - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS19EMFVONXJNR1RDcU50bWdDRjJEMTdjbnBhU084SFEtUzFLbnNJcUhDaHkyMlViVXUyazNfa2U4TVNBTjJtMEhSOHpENldtX3VBTDNIYWlaMHdrcEViUk9WMkoxT1FOU25aR1pXelh1QUl1VEMwcl96OUVFT1k2TDB4ZUMtb3RBR1ZDQmJSc0h4NHhfMHNtdVhjTzZxaDNDb19NZS1ROGpZUk9GVGdsSkUxNzIyM1JpbEh0OGdSckI?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797250464000,
+    "summaryEn": "EU adopts sanctions against Iran over French supermarket cyber attack Reuters",
+    "summaryAr": "EU adopts sanctions against Iran over French supermarket cyber attack Reuters",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Oil rebounds 1.4% from four-month lows as Brent nears $86 on Houthi attacks - MLQ.ai",
+    "titleAr": "Oil rebounds 1.4% from four-month lows as Brent nears $86 on Houthi attacks - MLQ.ai",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOTYzRl9QdVU4bDdNeDVLR1ZrNVFBdUd5UENXb3h3R29ydklCdkk0NWNCVW5LREN1dnh2Y2k5M3c4YnJITlJSQWJEdlRsNTM5RWJseVBQX3AtZnFMaGlDLVR1LUNwVGxOQ3Y3YlFqZlBfUWoyRU9zZjh4bWg0YkpiWnFLTXR0X2FjODF5dXRQX3NvWEJMTWJCdw?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797248258000,
+    "summaryEn": "Oil rebounds 1.4% from four-month lows as Brent nears $86 on Houthi attacks MLQ.ai",
+    "summaryAr": "Oil rebounds 1.4% from four-month lows as Brent nears $86 on Houthi attacks MLQ.ai",
+    "tags": [
+      {
+        "textEn": "MARITIME",
+        "textAr": "ملاحة بحرية",
+        "class": "tag-urgent"
+      }
+    ]
+  },
+  {
+    "titleEn": "COMMENTARY: Gulf oil exports stall as Iran expands tanker strike range - Reuters",
+    "titleAr": "COMMENTARY: Gulf oil exports stall as Iran expands tanker strike range - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSTMwMmgtM3Z6cmZaUlFQVWJ0UVNkT0NhVlE4VUlZUi1seWdNcTNLb0xlLThkaklPby1NZS0yMjhkQjluU0dQLTZXeTEtU1kwdU41dC12a0Z5STdHdVFJM0dURVotVmNMekozZXJDQjhwUWVZSklJMjQ4LUFSaGZfLVlIMnh3NnhlR1ZhdldvbDV6YTBfcjBQOVlvLXJwNlJONjJ2cEFSb1RxWm93RUhDUUpZS0lsMkY3dXZHU3pZOEhnZw?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797246101000,
+    "summaryEn": "COMMENTARY: Gulf oil exports stall as Iran expands tanker strike range Reuters",
+    "summaryAr": "COMMENTARY: Gulf oil exports stall as Iran expands tanker strike range Reuters",
+    "tags": [
+      {
+        "textEn": "MARITIME",
+        "textAr": "ملاحة بحرية",
+        "class": "tag-urgent"
+      }
+    ]
+  },
+  {
+    "titleEn": "Oil prices rebound from four-month lows as Middle East attacks raise global supply concerns | Hindustan Times - Hindustan Times",
+    "titleAr": "Oil prices rebound from four-month lows as Middle East attacks raise global supply concerns | Hindustan Times - Hindustan Times",
+    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOMk0wMzROMVV1QUMzUUR2djRkcmRLenRQeWRFLUEyNUhCTlZ1eEVMOWh5d0VJMzlMeGczOFpMY3dOcVpvemxIaUtwbVFXVjVBWUh5dk1ZYUFxSkUydS1RNkJVbUJsLVdlUnVmVVNFSDh5X0tXRjZoZHRrb19mYnc5NXNVNzJCdkdDTHFpanR5c0tWWXlEUE9meWwzOWdseEhkVkdOX3p0em5UZDhlbFo1OXBkVV9EZ2prUkhRN2ZzNnJqTXV4a293dnBGcVpQQ0lTSW81VGdmbVhxYmpLTzVSSVh3akNyQ1hGT2MzTTRJV3BRZ2ZI0gH6AUFVX3lxTFB1RzZFSUFINVhSQlVTYnMxZ0lETVNzTjRXX1AxemRtcGpJVW9ZTTFwa0lNclpiSGxQRjB3d3FRYlppNTJDd0JwRmZPUkQ2eEZ0eE9yQTJuS21MY0dYb19Mc285YUxyM2VnR3NiUTdPX0VIRjVZemwtNmdWc1FzZGNNVm5jNUMweFB5Z0NkSFE2aERlbEw0V25NOEhIMzhiOWxUdXh0QzlLOUc5RHZJR0wyN0pydDlDaS1SdjA0V2FKYy1hSXoyX2l2cmZWeGFSRkt5WEJpcWVoMFhOekloTXd0Ri0xdU9wX0txWXRjVmI3cGhPVHFhcVo4WlE?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797243843000,
+    "summaryEn": "Oil prices rebound from four-month lows as Middle East attacks raise global supply concerns | Hindustan Times Hindustan Times",
+    "summaryAr": "Oil prices rebound from four-month lows as Middle East attacks raise global supply concerns | Hindustan Times Hindustan Times",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Omantel-Led Consortium Plans $1.5B AI Data Center Designed To Use Nvidia Chips: Report - Forbes Middle East",
+    "titleAr": "Omantel-Led Consortium Plans $1.5B AI Data Center Designed To Use Nvidia Chips: Report - Forbes Middle East",
+    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPN2hadzNQRkRIWDEyOGc2TGRMdDZMNjhYU1JoVHhKN2QwSWtGVkpmNDVBVUNPZ21Ta2tqSkY0ZlZIOVlaNVpRd0g1OVQyUkpLeGtuT3lEYmJ5b3pfY0JGLVNoSEFTdzE4ZU9sanNmUVNuaFgzU3o4aXRlWml4U3lzWDBfbU9tblo1ZlA4eHNpSGdEMWJVaHV3VU9QMWJiTlhMRjZDYjRLTnd5bFJmLWJvYTJ4VVhlWlJMLWxzY2lhaFdXcjkxZ2FvdmZ2eWpmVG9aNHgyMjNsNDFIb1poUlhwZHJsUXNfeC1Qdl8tN25mb1pWblFQQ0hRc2ZBSnJqUQ?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797243551000,
+    "summaryEn": "Omantel-Led Consortium Plans $1.5B AI Data Center Designed To Use Nvidia Chips: Report Forbes Middle East",
+    "summaryAr": "Omantel-Led Consortium Plans $1.5B AI Data Center Designed To Use Nvidia Chips: Report Forbes Middle East",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+    "titleAr": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+    "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+    "source": "The Hacker News",
+    "pubDate": 1797242580000,
+    "summaryEn": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Micros…",
+    "summaryAr": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Micros…",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Middle East Crude-Benchmarks mixed; ADNOC, Qatar cut Jan OSPs by $1/bbl - TradingView",
+    "titleAr": "Middle East Crude-Benchmarks mixed; ADNOC, Qatar cut Jan OSPs by $1/bbl - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMEozOEhKUnRVbWE3MzIwNWRsMjhpZExzNGpiaWVVeWEzWjQtUHl6WDJ5MmJjM0FuZmNuOVFTeHlkc1JYZzg4OE9aaG9SX3FzbklZbWhZRk92bWpjZTFYQ1JpcFBqdERTeTRrMXdfM2M3TzN4NVpxU01lTkE3QXVGNDZzcUFvaFRQRlUxYzFzU1JwaFR0eWZKeDgzLXhEbS1kQnZJOFpoQVdfLXV1dnNYSEZoMkpwUHRpdmVud3o4TjQxMHExN3N1NXQ1S1R4UG5tZVVUQQ?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797241079000,
+    "summaryEn": "Middle East Crude-Benchmarks mixed; ADNOC, Qatar cut Jan OSPs by $1/bbl TradingView",
+    "summaryAr": "Middle East Crude-Benchmarks mixed; ADNOC, Qatar cut Jan OSPs by $1/bbl TradingView",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Trump says US may go on offensive to 'finish' Iran war - Reuters",
+    "titleAr": "Trump says US may go on offensive to 'finish' Iran war - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wMWR1VzU2VmZxZ1JpUjhxMXZONXRsLWRBdzZpZmp6cjFKUGJpZUxBSHJxdnBlMTVob2N5bFg3OUFPUm8wMUtad0ZkY19tZHpLOWkxWVlFZ2wwanFaYTc5RmNYYzJFTUk?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797239384000,
+    "summaryEn": "Trump says US may go on offensive to 'finish' Iran war Reuters",
+    "summaryAr": "Trump says US may go on offensive to 'finish' Iran war Reuters",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Trump says he may veto defense spending bill if it restricts military action in Iran - Reuters",
+    "titleAr": "Trump says he may veto defense spending bill if it restricts military action in Iran - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdV9aMzRoVFdzSjJRQWtaQm5mUjd4Wm00SVJXYU1aZm1tU21JTkI3UzdVR2pHN2ZyYXgzbXI2dFhidEdoVGo4ekozd2d5Z3k1cERmN3RrQXJVNVlKX0d3QTRUejRpQk5SQ3h5X0pScHBxS1lSX000c1EzWDFBbGVsNDdXei1kNWs2U0YtclNNcmp5SG9sRDUwOGhTYXphQWdRenhXOHZRaER1X1FzQzE0VmdrcVRMNFd0SmtvUWxB?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797236276000,
+    "summaryEn": "Trump says he may veto defense spending bill if it restricts military action in Iran Reuters",
+    "summaryAr": "Trump says he may veto defense spending bill if it restricts military action in Iran Reuters",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+    "titleAr": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+    "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+    "source": "The Hacker News",
+    "pubDate": 1797235045000,
+    "summaryEn": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligen…",
+    "summaryAr": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligen…",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Iran claims drone strike on Kuwait, says it targeted US asset - The Jerusalem Post",
+    "titleAr": "Iran claims drone strike on Kuwait, says it targeted US asset - The Jerusalem Post",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04WkRnbERpQmZNazZCSkw5bi0yYkxtaXNRQ0VrcVVpYmItYzFYSWV1UjdwOVhzc2ZEMjlBa2hZWkkwUnAxdVBrNHNWUnV4aG9NVzF3RUtKNE1zTEYtRFZyc2E2eWl3NDJ0WkE?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797232344000,
+    "summaryEn": "Iran claims drone strike on Kuwait, says it targeted US asset The Jerusalem Post",
+    "summaryAr": "Iran claims drone strike on Kuwait, says it targeted US asset The Jerusalem Post",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Oil prices recover after heavy weekly losses amid Middle East supply concerns - Latest news from Azerbaijan",
+    "titleAr": "Oil prices recover after heavy weekly losses amid Middle East supply concerns - Latest news from Azerbaijan",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaDZEQlJ4b0xjTkVkT2JuZmdyd1ZpdUtFT0tDNVBUaEhVaGRaUkZ3RHJnWnZ1c2FPVWVwTUhBellHM3EzTkU0QnViNEpvVmxMYjZKdHhRdGpfeFd1Tk1HWGQtanl2bVltS1BhSl93VjJQZUpScW1zRHJoZklXSG04M3ZJcUV2ZmJVWVNLSW5raDNKeG05TllmdWI1WThBOFk?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797229567000,
+    "summaryEn": "Oil prices recover after heavy weekly losses amid Middle East supply concerns Latest news from Azerbaijan",
+    "summaryAr": "Oil prices recover after heavy weekly losses amid Middle East supply concerns Latest news from Azerbaijan",
     "tags": [
       {
         "textEn": "INTEL",
@@ -32,13 +672,13 @@
     ]
   },
   {
-    "titleEn": "Shell weighs sale of majority stake in idled Convent refinery, sources say - Oil & Gas Middle East",
-    "titleAr": "Shell weighs sale of majority stake in idled Convent refinery, sources say - Oil & Gas Middle East",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iYVZEOU42dS02RVRFdW1jWl9pUkxDRzdVRVhtbFYtY2g5azBjbUxDeHp4Q05WNjkxUXVVMmdpaXEyVXp4ejVYUkRPbThyd0lBeF9WeXV4Mm42UUxneUtVSDFYaGluVnZBNlRfUE9VUmU?oc=5",
+    "titleEn": "Oil edges higher from 4-month lows on worries about Middle East supply - TradingView",
+    "titleAr": "Oil edges higher from 4-month lows on worries about Middle East supply - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbUF5ZWtqMTd5T1ZwdDVReFdKcWVZYmZmQzJHdVFlRGVVQ2ZEYWhrQkxudzVMUGRyU1pWQmZzam1MOTBqWjdHNGhmNHJZTEdqVDNtcUUyNXJNX0VyV2ZRbFRReDR6TmhJSjJuejduUFd5NkxFa0xEU3FhNXN2ck9WREZCX0hFOF94VjdzRmNqTWhReEMzY3QxNlpzdlBYd1EzVlUzRWFMRVdSVm0zR05aZkt0LXdrWjkwQUotcWFlNkhFVUpBYkJKUWx5ZnNNVElJTTg0elR0UQ?oc=5",
     "source": "Reuters (Google News)",
-    "pubDate": 1797221072000,
-    "summaryEn": "Shell weighs sale of majority stake in idled Convent refinery, sources say Oil & Gas Middle East",
-    "summaryAr": "Shell weighs sale of majority stake in idled Convent refinery, sources say Oil & Gas Middle East",
+    "pubDate": 1797222120000,
+    "summaryEn": "Oil edges higher from 4-month lows on worries about Middle East supply TradingView",
+    "summaryAr": "Oil edges higher from 4-month lows on worries about Middle East supply TradingView",
     "tags": [
       {
         "textEn": "INTEL",
@@ -48,45 +688,13 @@
     ]
   },
   {
-    "titleEn": "Iran claims drone strike on Kuwait, says it targeted US asset - The Jerusalem Post",
-    "titleAr": "Iran claims drone strike on Kuwait, says it targeted US asset - The Jerusalem Post",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04WkRnbERpQmZNazZCSkw5bi0yYkxtaXNRQ0VrcVVpYmItYzFYSWV1UjdwOVhzc2ZEMjlBa2hZWkkwUnAxdVBrNHNWUnV4aG9NVzF3RUtKNE1zTEYtRFZyc2E2eWl3NDJ0WkE?oc=5",
+    "titleEn": "Kuwait calls Iranian drone attack ‘dangerous escalation’ - Arab News",
+    "titleAr": "Kuwait calls Iranian drone attack ‘dangerous escalation’ - Arab News",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbXBqcUl4RGNPbXFSamtPemJCc0xGWEl3WGhDNXBiRllZaUp1Q283TEl2c0Y3UERkWldLR0dqdzNrZ20tY2dMa3BUOGt2X0hnRGZOLUQ5anlOeXpKejVZZnBkNDlISzlHTmFIZG9nQUZXa2lFajBFNlhwaE9yTTgwaGNVRjBNaVZtSnFvWHhIYjFEZ1FSR2FENXB2dTlscWhy?oc=5",
     "source": "Reuters (Google News)",
-    "pubDate": 1797220377000,
-    "summaryEn": "Iran claims drone strike on Kuwait, says it targeted US asset The Jerusalem Post",
-    "summaryAr": "Iran claims drone strike on Kuwait, says it targeted US asset The Jerusalem Post",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Trump ‘not happy’ with Houthi targeting of Saudi Arabia",
-    "titleAr": "Trump ‘not happy’ with Houthi targeting of Saudi Arabia",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-not-happy-with-houthi-targeting-of-saudi-arabia?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1797220329000,
-    "summaryEn": "US President Donald Trump said he was ‘not happy’ with Houthi attacks on Saudi Arabia.",
-    "summaryAr": "US President Donald Trump said he was ‘not happy’ with Houthi attacks on Saudi Arabia.",
-    "tags": [
-      {
-        "textEn": "MARITIME",
-        "textAr": "ملاحة بحرية",
-        "class": "tag-urgent"
-      }
-    ]
-  },
-  {
-    "titleEn": "Israeli teens confronted after spitting at Armenian monastery",
-    "titleAr": "Israeli teens confronted after spitting at Armenian monastery",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israeli-teens-confronted-after-spitting-at-armenian-monastery?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1797214347000,
-    "summaryEn": "Video shows two Israeli teenagers spitting at St. James Monastery in Jerusalem.",
-    "summaryAr": "Video shows two Israeli teenagers spitting at St. James Monastery in Jerusalem.",
+    "pubDate": 1797217554000,
+    "summaryEn": "Kuwait calls Iranian drone attack ‘dangerous escalation’ Arab News",
+    "summaryAr": "Kuwait calls Iranian drone attack ‘dangerous escalation’ Arab News",
     "tags": [
       {
         "textEn": "INTEL",
@@ -103,614 +711,6 @@
     "pubDate": 1797211892000,
     "summaryEn": "Israel's new foreign minister says relations with the Palestinians not a 'zero-sum game' Reuters",
     "summaryAr": "Israel's new foreign minister says relations with the Palestinians not a 'zero-sum game' Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit - Reuters",
-    "titleAr": "Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLVVUTDR5ckRsMlczQTJzTlY4RGItVEo5Zm5CeUdfUVViN2hzU2xjbEgxbUN6U2RmbDlUMW5FS0ZrQ2VLZ1lWTFVDeTRhUlNteF9tQmdzZ1hKZTc4b1FNM1JtQTRlTkVUUkVxaDRpTWQwV2pFdTBES3YzbGFiSS1GZ2ZfV01pOWJOMHpMZnpDYkZ1M1U1ejZ1a0VRN2EyTWdKSVFINngzc0pNdw?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797211641000,
-    "summaryEn": "Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit Reuters",
-    "summaryAr": "Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit Reuters",
-    "tags": [
-      {
-        "textEn": "MARITIME",
-        "textAr": "ملاحة بحرية",
-        "class": "tag-urgent"
-      }
-    ]
-  },
-  {
-    "titleEn": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
-    "titleAr": "Trump to host Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago next week",
-    "link": "https://www.aljazeera.com/news/2026/12/14/trump-to-host-israeli-prime-minister-gadi-eisenkot-at-mar-a-lago-next-week?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1797206757000,
-    "summaryEn": "The two leaders are expected to discuss Gaza and the war in Iran, as the US-Israeli alliance comes under scrutiny.",
-    "summaryAr": "The two leaders are expected to discuss Gaza and the war in Iran, as the US-Israeli alliance comes under scrutiny.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
-    "titleAr": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1797206400000,
-    "summaryEn": "IRGC claims attack on Kuwait airbase, says it targeted a US drone centre supporting 'oil smuggling' in Hormuz Strait.",
-    "summaryAr": "IRGC claims attack on Kuwait airbase, says it targeted a US drone centre supporting 'oil smuggling' in Hormuz Strait.",
-    "tags": [
-      {
-        "textEn": "MARITIME",
-        "textAr": "ملاحة بحرية",
-        "class": "tag-urgent"
-      }
-    ]
-  },
-  {
-    "titleEn": "Syrian security force member killed in operation against Islamic State in Aleppo, SANA news agency reports - Reuters",
-    "titleAr": "Syrian security force member killed in operation against Islamic State in Aleppo, SANA news agency reports - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbnVVZjVuVUlxNktrQ21iejRPWVZGbkphbjZYb2xhNmdBSjVYcFk0RzBUdlZic1NmSTBGYmNFcU5PNm54VU5MYlVuam1xM2EwWXc3MG9RRWV2cHBIajIyZHc5VDVNZmFkX0JyLURlaEpFZExTNWV6QzdDOG5mQUswbzU5Z2E2S3k5RHhldzc2Rmg2Q2hVQ1hOVVV3RWM0UTZiaHdhbGYwd01MTC1OM2VVRFY2bHVDRktObzY0akdhSGhoUnM3OWYw?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797193766000,
-    "summaryEn": "Syrian security force member killed in operation against Islamic State in Aleppo, SANA news agency reports Reuters",
-    "summaryAr": "Syrian security force member killed in operation against Islamic State in Aleppo, SANA news agency reports Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Eisenkot Asks EU's Von Der Leyen to Drop Planned Sanctions on Israel - Haaretz",
-    "titleAr": "Eisenkot Asks EU's Von Der Leyen to Drop Planned Sanctions on Israel - Haaretz",
-    "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPOHRpcmFEaXotQ0UyTHdwWkM1RExRbE0weVhxOXVOYU9SN1dhaEpGWXlmMVM5S1l1eHN0cVNjTEhySGpQeHVPQWtEekZYSlpxTGpQUklHdzhidlFQYlRPXy0zTkFpSWVDM2hDWlhpdWtVd3AxSHhSREU5X19iTldxMGtyREFaQ3Z4TmdNSjBWR3RFeWdfbnQ0d1NYcTZ1X1hUcGJtTjBBSXdlX0VlSnc3WXlFd2dRVkprRkVxRGVobkJXU0dWb1IzNEFscTdPU0Nvc1A3eTNYdm9WM1ZSR2pUUGVDSVotUmR1azZZemgtNWhHem5yd2tFb1ZHZmNpeENJZXkwV01hYXpsaWEzQnc2OVd3SGRXZw?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797186300000,
-    "summaryEn": "Eisenkot Asks EU's Von Der Leyen to Drop Planned Sanctions on Israel Haaretz",
-    "summaryAr": "Eisenkot Asks EU's Von Der Leyen to Drop Planned Sanctions on Israel Haaretz",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "EU's von der Leyen congratulates Israel's Eisenkot, says Europe ready to reset ties - Reuters",
-    "titleAr": "EU's von der Leyen congratulates Israel's Eisenkot, says Europe ready to reset ties - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbGNmVHpHcGlVU3JINGFZN1BueXdjZDNFUmZERTZFMXhBWFFqeWhqUnBubGNGMUNxUGwyOTZEZTlSSmUwUVJiZ19ZOFg5ZkxCZ183U0xsZFd4ZGdPVWN0OGxyaUxIZ2R1V0FXbVpWY21jaHJMR3YzNDU0bE9VaFk5WGpWWnB2QUJxRUhzYTFvWmxnNzAtLWVsbzZfZFczQndzcU1NX2h0YVZIbG9wbGhfYmowR3pEakZWUEtSMW9CbW1JVVIyOGxWdm5ycw?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797181764000,
-    "summaryEn": "EU's von der Leyen congratulates Israel's Eisenkot, says Europe ready to reset ties Reuters",
-    "summaryAr": "EU's von der Leyen congratulates Israel's Eisenkot, says Europe ready to reset ties Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "EU's von der Leyen congratulates new Israeli PM Eisenkot, says ready to reset ties - NewsBreak: Local News & Alerts",
-    "titleAr": "EU's von der Leyen congratulates new Israeli PM Eisenkot, says ready to reset ties - NewsBreak: Local News & Alerts",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPV3gwVjJoUzlzXzVEWGdUbjVOMTdzeE03TEVtWFN1TGV3aWNtalpwa2o2X3YxZDJ0QzJvQjZncjZTNVJCa3RWX0pCZFhtbGdxbmNsdzlWbHVMdDBEMGtweFZRRnlZZ21MWTdZTUdUYW05Q2FzNWpLZm9UMUdmWU1CS2xkLWtVQXNiZDZWNURadDBLWVhUakJKcWdnOUJmaG1NSWNhdEZrSUVFQlpFY3cxN3RYT2Yyc3JhNWozNHBIQk1heW1LeTBKQ09ZbXlxTV9qcFE?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797175758000,
-    "summaryEn": "EU's von der Leyen congratulates new Israeli PM Eisenkot, says ready to reset ties NewsBreak: Local News & Alerts",
-    "summaryAr": "EU's von der Leyen congratulates new Israeli PM Eisenkot, says ready to reset ties NewsBreak: Local News & Alerts",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "EU’s von der Leyen congratulates Israel’s Eisenkot, says Europe ready to reset ties - Internazionale",
-    "titleAr": "EU’s von der Leyen congratulates Israel’s Eisenkot, says Europe ready to reset ties - Internazionale",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQY2ZxNjUwUzBrU2J3dGFBLXh6WUJaMnZjSHQwQVBsT3g0VDJPZDhILWZBUnE4bTk0eXkzb1pMVUlpN3oxZ2xNT2JqVjZQN1FaZ2hhNmhfR0pIWXdFTkF0T3JnSUh0U3lIb294d2RCR0ZYR1JRM215WHU1a2Vyc0s4UHJ1bFk5Yzdzc1JxRDgyQVE5TU5LTnV4ZGNtNjhhczA2TkZOamFQVFh5cnNQTnVVX2VFaFl2UWFQYkRtd2NHTFFaMktkMXlncmFKWDhGdGcyMXdtcXpHQVZwaGhUZnc?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797173742000,
-    "summaryEn": "EU’s von der Leyen congratulates Israel’s Eisenkot, says Europe ready to reset ties Internazionale",
-    "summaryAr": "EU’s von der Leyen congratulates Israel’s Eisenkot, says Europe ready to reset ties Internazionale",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Israeli police blast water cannon at protesters blocking Tel Aviv highway - Reuters",
-    "titleAr": "Israeli police blast water cannon at protesters blocking Tel Aviv highway - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE84b1NEb1NjeU1vcHo3WFZLNzE1SDZzN09lTFA1SngySjhuX0VWYTd5ZXA5S20wTUZkUTloR203WGVPQ2VVdjRyUV85SXVpcmljaWNDR2c3VHN4eFRDd2dfS05BMXA3OW8?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797171783000,
-    "summaryEn": "Israeli police blast water cannon at protesters blocking Tel Aviv highway Reuters",
-    "summaryAr": "Israeli police blast water cannon at protesters blocking Tel Aviv highway Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Gulf bourses retreat as shipping risks, Saudi-Houthi hostilities weigh - Reuters",
-    "titleAr": "Gulf bourses retreat as shipping risks, Saudi-Houthi hostilities weigh - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZkVWVFlKNV9lMU9raXdsTDA5RjdIaGRwbllXaEpIZjJRdlpaNVhvZ2ZqVHdxNDJ5NnNraUp1bERUNXlacndCRDV5LWQySzRKdDVGbUtkdEV0RFA3TWlhVXpidXNiandtanIwdXpINkJpbGVmejhGdk04Z0x6ZmhpbVVIekwxSkJmbnl6djc1c3ZnS3pQT0ZGTzdoazB6bm8zLXMtSEJTZEFWbkQ1eEVoVWtmVWZieThWWnk5eA?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797169231000,
-    "summaryEn": "Gulf bourses retreat as shipping risks, Saudi-Houthi hostilities weigh Reuters",
-    "summaryAr": "Gulf bourses retreat as shipping risks, Saudi-Houthi hostilities weigh Reuters",
-    "tags": [
-      {
-        "textEn": "MARITIME",
-        "textAr": "ملاحة بحرية",
-        "class": "tag-urgent"
-      }
-    ]
-  },
-  {
-    "titleEn": "The week in pictures: Hezbollah supporters protest, new Israeli PM, blast rips Serbian factory - France 24",
-    "titleAr": "The week in pictures: Hezbollah supporters protest, new Israeli PM, blast rips Serbian factory - France 24",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOeUI4eDFNcmNRWDhzWkRrMEJoRWp1ZFZNODJKdHhCTzlndDJobVFJSzZ2bktwcVFhNGkyRnVqY0pJWUtVckJ0WWVhMER5U2NReUFjbzFCZ0xlLUhGdTRFaFJ1d3NyQU1ZXzE5ckRuaVp2bTJBT1lDcUV1MVA5QW1nVm5qUEFOb09sdjU2eGp2ZkFsamtuWkdDNUZKNGFVOGJCcG5EWi1tcy1vTGdhajExQzdvdGQyWnNxUXluVWpTaFh1NHZISzQ1dVo1MGNMaWtWSmRPVGJ4MA?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797160534000,
-    "summaryEn": "The week in pictures: Hezbollah supporters protest, new Israeli PM, blast rips Serbian factory France 24",
-    "summaryAr": "The week in pictures: Hezbollah supporters protest, new Israeli PM, blast rips Serbian factory France 24",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Trump To Sign Vietnam Trade Deal At Miami G20 Summit As US Advances India Talks: Report - Forbes Middle East",
-    "titleAr": "Trump To Sign Vietnam Trade Deal At Miami G20 Summit As US Advances India Talks: Report - Forbes Middle East",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPazRicnM5N3FvbGpnOFlXaHdxOE5hN0d1V1NBb2F2dUh6cWNUckZtUTRzYnZ1TDJoNFlwNUlPS1lkTHBPR0c2anRlVVlQRkQ4dk5DcWxKZy1xUHpoN084dWxaRGN6Zk9hOGtyeXFZdG0zckFrN0piZ0pLSE1OWHFIZzNhZDNFZElKVzNXTEo4TjFmblZoMmNjVm8ycGdtb3pkeHhFbjVyTG1LSGxBSzRTN3BLMXpJeEZYWDRCb3gwSHlrZjFZQkR0Zg?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797157715000,
-    "summaryEn": "Trump To Sign Vietnam Trade Deal At Miami G20 Summit As US Advances India Talks: Report Forbes Middle East",
-    "summaryAr": "Trump To Sign Vietnam Trade Deal At Miami G20 Summit As US Advances India Talks: Report Forbes Middle East",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Iran says 5 tankers hit naval mines in Strait of Hormuz - Arab News",
-    "titleAr": "Iran says 5 tankers hit naval mines in Strait of Hormuz - Arab News",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZU53c2szNHhHMC1qOU1kNDFEMFB0cFRZdUdNcF8xTGRUaWt0U1p5ZzlTMzhUQkxKR3JQSEpXTHJ6elUtc2Y4bFAzTWc1Y19KVEhkdVdfWllUbHpST24tZ1MxenpyVDMxbUE5TThveDlfTktURFBMX2c1OFdkZ21pZzM5YXByWTMycXFMWWtCVnpvY3lqQmR2N2haLXpVZHlfUlE?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797155717000,
-    "summaryEn": "Iran says 5 tankers hit naval mines in Strait of Hormuz Arab News",
-    "summaryAr": "Iran says 5 tankers hit naval mines in Strait of Hormuz Arab News",
-    "tags": [
-      {
-        "textEn": "MARITIME",
-        "textAr": "ملاحة بحرية",
-        "class": "tag-urgent"
-      }
-    ]
-  },
-  {
-    "titleEn": "Iran says three tankers hit naval mines in Strait of Hormuz - Arab News",
-    "titleAr": "Iran says three tankers hit naval mines in Strait of Hormuz - Arab News",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcEdOZzVRTFFLeVNscmJnWG1LV2w3Y2h6cXBjaThNT0tBOS1jb0hVRVUyaFVtVTU0bjdWYnNDQzRmS2R1ZFl0bm9GNEpXb2JmWWdYSGN5alR5Y0R6ckJHT0ZRVXROOGgxSEJEaGh4MHhYNUtMbUpPZ0tLemtrRzMwbjlRZnRBWDBReVFjN290WnpWeU5GS09VMlNNbHN6OEhtTUptVkJTYw?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797155717000,
-    "summaryEn": "Iran says three tankers hit naval mines in Strait of Hormuz Arab News",
-    "summaryAr": "Iran says three tankers hit naval mines in Strait of Hormuz Arab News",
-    "tags": [
-      {
-        "textEn": "MARITIME",
-        "textAr": "ملاحة بحرية",
-        "class": "tag-urgent"
-      }
-    ]
-  },
-  {
-    "titleEn": "Middle East latest: Houthi drones fired towards Saudi Arabia intercepted - The National",
-    "titleAr": "Middle East latest: Houthi drones fired towards Saudi Arabia intercepted - The National",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbDlXaGlPdnNhamxmQmNsM0VNNV9lVjFaeG80dEN6ZzVQZ2lvYkVtTTVVSkh6TEVKQVZ3bzdJdVdNUGNFcC0xa25XVVhGVy15Tl9rS0MxanBYM0ZzQWJVUDJHcGVrVUF2NlFnSl9LWTBhTlE4UHZUQmlhX1phLVUzYkVEbkxDcHc3SktoRHlHZXNQNVNXUGpn?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797135328000,
-    "summaryEn": "Middle East latest: Houthi drones fired towards Saudi Arabia intercepted The National",
-    "summaryAr": "Middle East latest: Houthi drones fired towards Saudi Arabia intercepted The National",
-    "tags": [
-      {
-        "textEn": "MARITIME",
-        "textAr": "ملاحة بحرية",
-        "class": "tag-urgent"
-      }
-    ]
-  },
-  {
-    "titleEn": "Middle East war: 5 things UAE residents need to know today - Gulf News",
-    "titleAr": "Middle East war: 5 things UAE residents need to know today - Gulf News",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQmI4RU90WkF3YTNZTmxybHJwZG53TUQ1OGZzZjRDaUFmZkhubG5NeHlmMTJjRElWb2ZCR041N05CdWZPclpyRkdSdkNiOXU4TjJYVmdPN2RUckVYM19DWkstQ2RnZnNUU3Y2azNhd3dscVN4dFl0WmY3R2VGdnQxbWNob3lIMjJzbjMwaUxNTjM3YkpXazJjYUVKV2LSAawBQVVfeXFMT1VFbGp3Ql9Dak9MSFA1ZnJMYThmbUZscGFuejh1ekVKZnFPZkUxVlFDOUg5Tm42cWFxWmpUcW1pV0tnU2gxRWp1WU9QclV6QU9tY1M5aVgzYUlENmFVRHByUTYyakllMWJ0cDFhaFlHcXpIU0VGLTg2QVRoQnMxY0MxRlg4VE92ZVFSejhFTEp2WXR1MW5pajdtYkxieGNHeVdKUEhhd1oycmZrZQ?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797133285000,
-    "summaryEn": "Middle East war: 5 things UAE residents need to know today Gulf News",
-    "summaryAr": "Middle East war: 5 things UAE residents need to know today Gulf News",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Yemen's Houthis claim attacks on Jeddah port, Saudi oil pipeline - Reuters",
-    "titleAr": "Yemen's Houthis claim attacks on Jeddah port, Saudi oil pipeline - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEg1YVNyOFJfMjJSbEZFaHZtb2JLV0txOFUxVFFHOGNKR1cwemt4ZjBCWWt5d1hTaEtkcHlUZUxzQTZMc3FzOWE1b0FGaTBSS1RHSXplSzU0VGhCTkxmd1lFTzBmZGpEanlVbXlFQkhxRWZTWjNRdEJSY0t0QndnMUNtckY5d0haUGptVnV3cWdCYTBWQ2FZb0E0M3Myb2NOaXFiTFdobC01Mm1nNThQeFBQNA?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797108859000,
-    "summaryEn": "Yemen's Houthis claim attacks on Jeddah port, Saudi oil pipeline Reuters",
-    "summaryAr": "Yemen's Houthis claim attacks on Jeddah port, Saudi oil pipeline Reuters",
-    "tags": [
-      {
-        "textEn": "MARITIME",
-        "textAr": "ملاحة بحرية",
-        "class": "tag-urgent"
-      }
-    ]
-  },
-  {
-    "titleEn": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says - Reuters",
-    "titleAr": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeXhENGNzdFZ6dDI0X0VRdk5fNTdFRS12Xzd3a3RUMmpLc2NBOThfWUpqWmVNRzBBa0g1cVBGa2JjcEdnM1BMa25HeW5IVE03UVRGRmMzN3NKZksxUW1UaFZkV2ZzUVVjTEtfZVV6QXVYZnRQcHBzNnRralIzb19zbE9TMDNTT21wY3dCVzgzN002M0E2TnRfUTRNQVBCMUN6ckh4bWxjOE9Mdk5hdG5ONVFn?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797100460000,
-    "summaryEn": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says Reuters",
-    "summaryAr": "Dozens killed in Saudi strike on detention facility in Yemen, Houthi-run agency says Reuters",
-    "tags": [
-      {
-        "textEn": "MARITIME",
-        "textAr": "ملاحة بحرية",
-        "class": "tag-urgent"
-      }
-    ]
-  },
-  {
-    "titleEn": "Iran's Khamenei rejects calls to act as top Shi'ite Muslim authority - Reuters",
-    "titleAr": "Iran's Khamenei rejects calls to act as top Shi'ite Muslim authority - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUlhzZzN0aHF2dmJJMDVtWElUQ1NnTXQzd3oxLXlNSVlKNEh2bVNQRGw1VFVOY1V3cGNseUpvM0VvYTFyYlZOZ1ZoT1EtLU1NV2xGVUxqUmVzSWo2SmZDVUI0RlNsa0ljMXZEMHA0RThNQ0tMWXhrQUFYN2h2am9aalFVM3Q0ZEd1aC1NVlJzX0MxN0FYdU9OanFERV9IVUxYSFc5U0tBNHpVYWZfdHdDekNtSVpSTjJwR2ZlMGp6ZzhpcFRRcXpubDNUSVU5WjA?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797094249000,
-    "summaryEn": "Iran's Khamenei rejects calls to act as top Shi'ite Muslim authority Reuters",
-    "summaryAr": "Iran's Khamenei rejects calls to act as top Shi'ite Muslim authority Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "No final Saudi nuclear power deal until Riyadh recognizes Israel, US says - Reuters",
-    "titleAr": "No final Saudi nuclear power deal until Riyadh recognizes Israel, US says - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa2dMMmNTcTAwNXlSQUNVaU9Kdk9ZQl85d3NSWGF0dEdNSnUwSzV2eTh0c2RlcXVwcDR1ZEFFNjd5SU5ZQ3lTWnQ2VUVzczUzX3A2a1lvNzh6NTVuMGgtTVR2MVA5S0hyalhTUGNxeHNrYk91WlJwS2RmbEl1Y19zN0FFMUZkVzFPbHVVMVJzdkhCVzk3dG80TFREZ0QtZXVDc2FIVWxRc0dYc3d6MVpBWFlNVjRfYzVrWnRmSWtHZlgwUGJm?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797093871000,
-    "summaryEn": "No final Saudi nuclear power deal until Riyadh recognizes Israel, US says Reuters",
-    "summaryAr": "No final Saudi nuclear power deal until Riyadh recognizes Israel, US says Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Japan deepens Middle East oil ties amid Iran war risks | Gulf Times - Gulf Times",
-    "titleAr": "Japan deepens Middle East oil ties amid Iran war risks | Gulf Times - Gulf Times",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVFNNdTVSdXZmcUljaE9mVkRkUWRDX09HTG5KUzFwOEF0M1A3OHhsVkFxd0s2Xzh2RXhobXkxbS1Rc0pkLWtNZnZpOVZOdnA3T0ZqZ3ZWYXpXa1NGa1NPZEpUZzNKM0J3X1h0cXB0eml5dnlvN0YxT2xNRDNvR0UyQnl4X2dRTlBXYkVMUmFJR2JaV2xsVDhvVllpN2hiX1dBMUZrR0VHOTXSAa4BQVVfeXFMTVFEUWlkdkduRkxjRmF3eURGdjFOZ1RtWGxEOUpjdlg2MTEweWczdkwzUm1qWFkxMjFMbW40cmxzcnc0UWM4T29NcTAyYzBhaTA1Zjc2NFhwSzhWUlcwS01tQVNqNEZxY01oRnY4eFZQc0tFcGEwOTBtUjZYTzE5dG0wejNQaDJDb2MtRFpTNVZnaGVCNWNRUWRZLTlTYzdEMEtocmY2UmtpWFdpbTJB?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797089340000,
-    "summaryEn": "Japan deepens Middle East oil ties amid Iran war risks | Gulf Times Gulf Times",
-    "summaryAr": "Japan deepens Middle East oil ties amid Iran war risks | Gulf Times Gulf Times",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Gazan infant delivered by C-section after Israeli strike kills mother, medics say - Reuters",
-    "titleAr": "Gazan infant delivered by C-section after Israeli strike kills mother, medics say - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOLVU5MXNHdzhzajhENFlvWENDa1hYaHVDeXZBYzAxT0hnaTZOdlNNc1pmX0tCRDJzazRNeXhqZ0dJc1hpdVVzR3VqdUs3bFlLN1MxWWFtbUR4LUE1QnB0dVV3bF90LS1MVTJYSGdZMXBQSEo3ODlKeFNHRmZUaVZfV3lsSmk0ZXowMW5uNDhjbF9KSTNVaEhyWGpXZnNLZ0JYMzY1dEMwMndwamJHeFd6dlFtUE0xZUVKQTlVeDZNN0cwV1pTNWFfaG5JRnRSSTg?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797087694000,
-    "summaryEn": "Gazan infant delivered by C-section after Israeli strike kills mother, medics say Reuters",
-    "summaryAr": "Gazan infant delivered by C-section after Israeli strike kills mother, medics say Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-    "titleAr": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-    "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Middle East",
-    "pubDate": 1797079479000,
-    "summaryEn": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
-    "summaryAr": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "WTO sees resilient goods trade as AI demand offsets Middle East conflict - The Star",
-    "titleAr": "WTO sees resilient goods trade as AI demand offsets Middle East conflict - The Star",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPM2k0SnJSMlNyd2lISktTWUFRUzBSMVNRS3h5Wkc1MGpNZWdxYUhBTS1nOW4yYjRBUU1hSGFMeVJxWlRSY3g1WWhmdTh4M2pDWnJSaEpmU1o4V1pBTjAtZDQzT1NyVzdaY0U4ZmpjNE01cGpHcV9ibnhIa21ROEJOQW9CcjBvTmJCdVVBZjV0d2tSVFltczFqQ1NEOGU4R1RrMHMzZWN5SmtxZ2w1ZnVMRzl6OEFVTHN6QUVLNnBYa01QU0NHZjgtSG5CMlZuRkVD?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797077520000,
-    "summaryEn": "WTO sees resilient goods trade as AI demand offsets Middle East conflict The Star",
-    "summaryAr": "WTO sees resilient goods trade as AI demand offsets Middle East conflict The Star",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza - Reuters",
-    "titleAr": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPejM5ZXEweEVCZTQtQXhlZ2o0ZmpjeUhSUlZWeGh6aGtjLVJKTldZeWdWZE9yTGE3T0lVOE54UC00WlkwbThzRFhyNENnb29kODFuT1NraXJUZzkyRGtxZGNTbHZlWmdhZ3djN1dmWkxKQ2pod0M0d0tuWUZoYVB1NndPck1nNlctQWpPcGtNU2hMLUZSNDE1NTE1Rmdnb0Mwb29lb0cxU1hwb2xjZWRwTXF0RkY0Y0J3LTVORw?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797075188000,
-    "summaryEn": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza Reuters",
-    "summaryAr": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Oil Touches Two-Week High After Drone Attack on UAE Nuclear Power Plant - EnergyNow.com",
-    "titleAr": "Oil Touches Two-Week High After Drone Attack on UAE Nuclear Power Plant - EnergyNow.com",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOFR4cExqSkJkMUFiVmlJTTFvN3lQeUZKT1ZYRWlGTldSQ19Zc3pjU2pSeXZUZGQwb3JfaFZyWXFteU03aTRtaUY5aVhkLXBiTXdLMU9EaWpZU1Z4ekRLck1QTVRvdE95Ml9ramNEVTlWUW9MVEFtR3BTakRCRzlEd2tRNXJ1LVJtSnBHT05oSUdWeVpuYm1aSFJrc2JTZTJaSUUtcQ?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797060801000,
-    "summaryEn": "Oil Touches Two-Week High After Drone Attack on UAE Nuclear Power Plant EnergyNow.com",
-    "summaryAr": "Oil Touches Two-Week High After Drone Attack on UAE Nuclear Power Plant EnergyNow.com",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "International Police Take Down Chaos Ransomware, Arrest 4",
-    "titleAr": "International Police Take Down Chaos Ransomware, Arrest 4",
-    "link": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
-    "source": "Dark Reading",
-    "pubDate": 1797023610000,
-    "summaryEn": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.",
-    "summaryAr": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.",
-    "tags": [
-      {
-        "textEn": "RANSOMWARE",
-        "textAr": "برمجيات الفدية",
-        "class": "tag-urgent"
-      }
-    ]
-  },
-  {
-    "titleEn": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-    "titleAr": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-    "link": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-    "source": "BleepingComputer",
-    "pubDate": 1797008960000,
-    "summaryEn": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring…",
-    "summaryAr": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring…",
-    "tags": [
-      {
-        "textEn": "RANSOMWARE",
-        "textAr": "برمجيات الفدية",
-        "class": "tag-urgent"
-      }
-    ]
-  },
-  {
-    "titleEn": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-    "titleAr": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-    "source": "The Hacker News",
-    "pubDate": 1797007297000,
-    "summaryEn": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to dep…",
-    "summaryAr": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to dep…",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-    "titleAr": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-    "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-    "source": "The Hacker News",
-    "pubDate": 1796996238000,
-    "summaryEn": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detecte…",
-    "summaryAr": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detecte…",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback",
-    "titleAr": "Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback",
-    "link": "https://www.bbc.co.uk/news/articles/cxr5gjy349nmo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Middle East",
-    "pubDate": 1796995133000,
-    "summaryEn": "After decades in politics, the mantra \"we don't resign, we fight\" still defines his zeitgeist, writes BBC's chief international correspondent.",
-    "summaryAr": "After decades in politics, the mantra \"we don't resign, we fight\" still defines his zeitgeist, writes BBC's chief international correspondent.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "CISA Adds One Known Exploited Vulnerability to Catalog",
-    "titleAr": "CISA Adds One Known Exploited Vulnerability to Catalog",
-    "link": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
-    "source": "CISA Advisories",
-    "pubDate": 1796990400000,
-    "summaryEn": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-140097 Vite Improper Encoding or Esca…",
-    "summaryAr": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-140097 Vite Improper Encoding or Esca…",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-    "titleAr": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-    "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Middle East",
-    "pubDate": 1796989239000,
-    "summaryEn": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
-    "summaryAr": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-    "titleAr": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-    "source": "BleepingComputer",
-    "pubDate": 1796981657000,
-    "summaryEn": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
-    "summaryAr": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
-    "tags": [
-      {
-        "textEn": "ZERO-DAY",
-        "textAr": "يوم-الصفر",
-        "class": "tag-purple"
-      }
-    ]
-  },
-  {
-    "titleEn": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-    "titleAr": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-    "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-    "source": "The Hacker News",
-    "pubDate": 1796980777000,
-    "summaryEn": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two mont…",
-    "summaryAr": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two mont…",
-    "tags": [
-      {
-        "textEn": "ZERO-DAY",
-        "textAr": "يوم-الصفر",
-        "class": "tag-purple"
-      }
-    ]
-  },
-  {
-    "titleEn": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-    "titleAr": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-    "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-    "source": "The Hacker News",
-    "pubDate": 1796965434000,
-    "summaryEn": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerabil…",
-    "summaryAr": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerabil…",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
-    "titleAr": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
-    "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Middle East",
-    "pubDate": 1796947942000,
-    "summaryEn": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
-    "summaryAr": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
-    "titleAr": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
-    "link": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Middle East",
-    "pubDate": 1796940775000,
-    "summaryEn": "Israel's former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and vowed to \"change the course\" of the country.",
-    "summaryAr": "Israel's former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and vowed to \"change the course\" of the country.",
     "tags": [
       {
         "textEn": "INTEL",
