@@ -19,12 +19,12 @@
   },
   {
     "country": "Yemen",
-    "attacks": "5",
+    "attacks": "4",
     "previous": "0",
-    "intensity": "High",
+    "intensity": "Medium",
     "trend": "up",
     "deltaPct": null,
-    "class": "intensity-high"
+    "class": "intensity-med"
   },
   {
     "country": "Lebanon",
@@ -45,15 +45,6 @@
     "class": "intensity-med"
   },
   {
-    "country": "Saudi Arabia",
-    "attacks": "2",
-    "previous": "0",
-    "intensity": "Medium",
-    "trend": "up",
-    "deltaPct": null,
-    "class": "intensity-med"
-  },
-  {
     "country": "Jordan",
     "attacks": "0",
     "previous": "0",
@@ -64,6 +55,15 @@
   },
   {
     "country": "Egypt",
+    "attacks": "0",
+    "previous": "0",
+    "intensity": "Low",
+    "trend": "down",
+    "deltaPct": 0,
+    "class": "intensity-low"
+  },
+  {
+    "country": "Saudi Arabia",
     "attacks": "0",
     "previous": "0",
     "intensity": "Low",

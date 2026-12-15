@@ -1,58 +1,58 @@
 [
   {
-    "id": "CVE-2026-80466",
-    "system": "0751-9x01",
-    "severity": "High",
-    "cvss": 8.7,
-    "badge": "badge-high"
-  },
-  {
-    "id": "CVE-2026-128062",
-    "system": "BridgeLink",
+    "id": "CVE-2026-125160",
+    "system": "TYPO3 CMS",
     "severity": "Medium",
-    "cvss": 6.9,
+    "cvss": 6.3,
     "badge": "badge-medium"
   },
   {
-    "id": "CVE-2026-128061",
-    "system": "BridgeLink",
-    "severity": "High",
-    "cvss": 7.1,
-    "badge": "badge-high"
-  },
-  {
-    "id": "CVE-2026-128050",
-    "system": "Mirth Connect",
+    "id": "CVE-2026-61500",
+    "system": "hfs",
     "severity": "Critical",
     "cvss": 9.3,
     "badge": "badge-critical"
   },
   {
-    "id": "CVE-2026-126500",
-    "system": "OFFIS DCMTK Toolkit",
-    "severity": "Medium",
-    "cvss": 6,
-    "badge": "badge-medium"
-  },
-  {
-    "id": "CVE-2026-125130",
-    "system": "OFFIS DCMTK Toolkit",
+    "id": "CVE-2026-88850",
+    "system": "0751-9x01",
     "severity": "High",
-    "cvss": 8.8,
+    "cvss": 7.2,
     "badge": "badge-high"
   },
   {
-    "id": "CVE-2026-87887",
-    "system": "Acronis Backup plugin for cPanel & WHM",
-    "severity": "High",
-    "cvss": 7.5,
-    "badge": "badge-high"
-  },
-  {
-    "id": "CVE-2026-139934",
-    "system": "Azure API Management (APIM)",
+    "id": "CVE-2026-80326",
+    "system": "PingIDM",
     "severity": "Critical",
-    "cvss": 9.8,
+    "cvss": 9.3,
+    "badge": "badge-critical"
+  },
+  {
+    "id": "CVE-2026-80325",
+    "system": "PingIDM",
+    "severity": "Critical",
+    "cvss": 9.3,
+    "badge": "badge-critical"
+  },
+  {
+    "id": "CVE-2026-145693",
+    "system": "Microsoft Exchange Server Subscription Edition RTM",
+    "severity": "Critical",
+    "cvss": 9.3,
+    "badge": "badge-critical"
+  },
+  {
+    "id": "CVE-2026-113425",
+    "system": "NGINX Plus",
+    "severity": "Critical",
+    "cvss": 9.2,
+    "badge": "badge-critical"
+  },
+  {
+    "id": "CVE-2026-121810",
+    "system": "NGINX Plus",
+    "severity": "Critical",
+    "cvss": 9.2,
     "badge": "badge-critical"
   }
 ]
