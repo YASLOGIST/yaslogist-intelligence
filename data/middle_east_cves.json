@@ -1,58 +1,58 @@
 [
   {
-    "id": "CVE-2026-125160",
-    "system": "TYPO3 CMS",
+    "id": "CVE-2026-136858",
+    "system": "TeamCity",
+    "severity": "Critical",
+    "cvss": 9.1,
+    "badge": "badge-critical"
+  },
+  {
+    "id": "CVE-2026-130826",
+    "system": "TE5",
     "severity": "Medium",
     "cvss": 6.3,
     "badge": "badge-medium"
   },
   {
-    "id": "CVE-2026-61500",
-    "system": "hfs",
-    "severity": "Critical",
-    "cvss": 9.3,
-    "badge": "badge-critical"
-  },
-  {
-    "id": "CVE-2026-88850",
-    "system": "0751-9x01",
+    "id": "CVE-2026-130825",
+    "system": "TE5",
     "severity": "High",
-    "cvss": 7.2,
+    "cvss": 7.7,
     "badge": "badge-high"
   },
   {
-    "id": "CVE-2026-80326",
-    "system": "PingIDM",
+    "id": "CVE-2026-130827",
+    "system": "TE5",
+    "severity": "High",
+    "cvss": 7,
+    "badge": "badge-high"
+  },
+  {
+    "id": "CVE-2026-123004",
+    "system": "PowerPanel Business",
+    "severity": "Critical",
+    "cvss": 9.4,
+    "badge": "badge-critical"
+  },
+  {
+    "id": "CVE-2026-120992",
+    "system": "PowerPanel Business",
+    "severity": "High",
+    "cvss": 8.2,
+    "badge": "badge-high"
+  },
+  {
+    "id": "CVE-2026-125938",
+    "system": "Logger1000A",
+    "severity": "Critical",
+    "cvss": 9.9,
+    "badge": "badge-critical"
+  },
+  {
+    "id": "CVE-2026-125937",
+    "system": "Logger1000A",
     "severity": "Critical",
     "cvss": 9.3,
-    "badge": "badge-critical"
-  },
-  {
-    "id": "CVE-2026-80325",
-    "system": "PingIDM",
-    "severity": "Critical",
-    "cvss": 9.3,
-    "badge": "badge-critical"
-  },
-  {
-    "id": "CVE-2026-145693",
-    "system": "Microsoft Exchange Server Subscription Edition RTM",
-    "severity": "Critical",
-    "cvss": 9.3,
-    "badge": "badge-critical"
-  },
-  {
-    "id": "CVE-2026-113425",
-    "system": "NGINX Plus",
-    "severity": "Critical",
-    "cvss": 9.2,
-    "badge": "badge-critical"
-  },
-  {
-    "id": "CVE-2026-121810",
-    "system": "NGINX Plus",
-    "severity": "Critical",
-    "cvss": 9.2,
     "badge": "badge-critical"
   }
 ]
