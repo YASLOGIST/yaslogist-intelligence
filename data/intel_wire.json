@@ -1,12 +1,12 @@
 [
   {
-    "titleEn": "Genocide is Israel’s crime, not Netanyahu’s alone",
-    "titleAr": "Genocide is Israel’s crime, not Netanyahu’s alone",
-    "link": "https://www.aljazeera.com/opinions/2026/12/16/genocide-is-israels-crime-not-netanyahus-alone?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1797408115000,
-    "summaryEn": "By embracing Eisenkot’s government, world leaders are helping Israel whitewash the genocide in Gaza.",
-    "summaryAr": "By embracing Eisenkot’s government, world leaders are helping Israel whitewash the genocide in Gaza.",
+    "titleEn": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+    "titleAr": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+    "link": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+    "source": "BleepingComputer",
+    "pubDate": 1797433210000,
+    "summaryEn": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibili…",
+    "summaryAr": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibili…",
     "tags": [
       {
         "textEn": "INTEL",
@@ -16,13 +16,285 @@
     ]
   },
   {
-    "titleEn": "How Europe’s Palestine allies have moved to normalise ties with Israel",
-    "titleAr": "How Europe’s Palestine allies have moved to normalise ties with Israel",
-    "link": "https://www.aljazeera.com/news/2026/12/16/how-europes-palestine-allies-have-moved-to-normalise-ties-with-israel?traffic_source=rss",
+    "titleEn": "Israeli military ‘inadvertently’ fires on UN facility in southern Syria",
+    "titleAr": "Israeli military ‘inadvertently’ fires on UN facility in southern Syria",
+    "link": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria?traffic_source=rss",
     "source": "Al Jazeera",
-    "pubDate": 1797407567000,
-    "summaryEn": "Israel’s diplomatic offensive could weaken European efforts to hold it accountable over Gaza.",
-    "summaryAr": "Israel’s diplomatic offensive could weaken European efforts to hold it accountable over Gaza.",
+    "pubDate": 1797432796000,
+    "summaryEn": "This is a breaking news story.",
+    "summaryAr": "This is a breaking news story.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Satellite images show Houthis digging ‘trenches’ around Bab al-Mandeb",
+    "titleAr": "Satellite images show Houthis digging ‘trenches’ around Bab al-Mandeb",
+    "link": "https://www.aljazeera.com/news/2026/12/16/satellite-images-show-houthis-digging-trenches-around-bab-al-mandeb?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1797431159000,
+    "summaryEn": "Southwest Yemen’s new fortifications suggest a strategy to dominate a key sea route and threaten vessels deep at sea.",
+    "summaryAr": "Southwest Yemen’s new fortifications suggest a strategy to dominate a key sea route and threaten vessels deep at sea.",
+    "tags": [
+      {
+        "textEn": "MARITIME",
+        "textAr": "ملاحة بحرية",
+        "class": "tag-urgent"
+      }
+    ]
+  },
+  {
+    "titleEn": "Erdogan says Turkey will see if new Israeli government abandons \"brutality\" in Gaza - Reuters",
+    "titleAr": "Erdogan says Turkey will see if new Israeli government abandons \"brutality\" in Gaza - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQnB1cUlvMGhjTFltTkRFOGdjSDlIVm0yUzdsQ09zNXhlV2x5SHNXeWp5SV95aVpWdk1aNWFHbzE2emtpUFRKOElsVndsVUhDZXluYlc3dDBpX25aSmZpS3lGOVFjLUJfOHZnZmN3YkVWRkVoYS1PU2EtT1phUUhMWTc4MHlEeFhpWTEzY3Y5RnJnVTZRRVNMX1pIS3NxOEFXdXRmdVM0WldDUThzeHZRRll6SmYyZ3JXdERScUMtcUNFV2JxSTRITHM5M2E?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797431075000,
+    "summaryEn": "Erdogan says Turkey will see if new Israeli government abandons \"brutality\" in Gaza Reuters",
+    "summaryAr": "Erdogan says Turkey will see if new Israeli government abandons \"brutality\" in Gaza Reuters",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Turkiye in talks with Indonesia over S-400 systems, says Erdogan",
+    "titleAr": "Turkiye in talks with Indonesia over S-400 systems, says Erdogan",
+    "link": "https://www.aljazeera.com/news/2026/12/16/erdogan-says-political-will-growing-for-turkiye-rejoining-f-35-programme?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1797430604000,
+    "summaryEn": "Turkish President says Ankara has held talks with Indonesia over selling its Russian-made S-400 missile defence systems.",
+    "summaryAr": "Turkish President says Ankara has held talks with Indonesia over selling its Russian-made S-400 missile defence systems.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Oil prices rise almost 3% on Middle East tanker attacks - Reuters",
+    "titleAr": "Oil prices rise almost 3% on Middle East tanker attacks - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797428735000,
+    "summaryEn": "Oil prices rise almost 3% on Middle East tanker attacks Reuters",
+    "summaryAr": "Oil prices rise almost 3% on Middle East tanker attacks Reuters",
+    "tags": [
+      {
+        "textEn": "MARITIME",
+        "textAr": "ملاحة بحرية",
+        "class": "tag-urgent"
+      }
+    ]
+  },
+  {
+    "titleEn": "What’s behind killings of state-linked Muslim leaders near Iran’s borders?",
+    "titleAr": "What’s behind killings of state-linked Muslim leaders near Iran’s borders?",
+    "link": "https://www.aljazeera.com/news/2026/12/16/whats-behind-killings-of-state-linked-muslim-leaders-near-irans-borders?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1797426587000,
+    "summaryEn": "Dozens of armed attacks have taken place over recent months in Iran's provinces bordering Pakistan and Iraq.",
+    "summaryAr": "Dozens of armed attacks have taken place over recent months in Iran's provinces bordering Pakistan and Iraq.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Gulf equities fall on hawkish Fed signals, Houthi clashes - Reuters",
+    "titleAr": "Gulf equities fall on hawkish Fed signals, Houthi clashes - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZXZmbnhvVC13MVVaMV9tekswTmM5OXBHNE8tNVZwLUo2aTBsR3Z3dy1SN2Yya2VGbS1PRjVqQjVKOWtEaThTVW1vR29SLTNWeWtqM3lab0dRT3lTT3JTRENSalhEc0MySFZpLVhnOGdYRlNqdWROaEJHcE1wS2lhN3V6OWp3dDZCSWcwbGM3VkVFeXdsM1Joem5JamZMVzNVVlZJLUMwcUFzQjA?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797426360000,
+    "summaryEn": "Gulf equities fall on hawkish Fed signals, Houthi clashes Reuters",
+    "summaryAr": "Gulf equities fall on hawkish Fed signals, Houthi clashes Reuters",
+    "tags": [
+      {
+        "textEn": "MARITIME",
+        "textAr": "ملاحة بحرية",
+        "class": "tag-urgent"
+      }
+    ]
+  },
+  {
+    "titleEn": "Iran says it has begun to break the US naval blockade: What are its options?",
+    "titleAr": "Iran says it has begun to break the US naval blockade: What are its options?",
+    "link": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1797424578000,
+    "summaryEn": "Top security official says orders issued to armed forces to challenge US blockade amid mounting economic challenges.",
+    "summaryAr": "Top security official says orders issued to armed forces to challenge US blockade amid mounting economic challenges.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+    "titleAr": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+    "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+    "source": "The Hacker News",
+    "pubDate": 1797420274000,
+    "summaryEn": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to exe…",
+    "summaryAr": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to exe…",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Israeli PM Eisenkot vows crackdown as 'racist' anti-government protests turn violent - Reuters",
+    "titleAr": "Israeli PM Eisenkot vows crackdown as 'racist' anti-government protests turn violent - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMGJnVjY2LTlIX1pURmw4amhkNWh3cjRXVjEzNVNoSWUwdkNRWnltR1N6SzdUYUJ1SDhtTVVBb2h6MjEtbV9QaWlpT2FyZEl3d1FzWkVUckl4LV8zTDh1Vkx5QmVVZDVmdGJsbExJUDdKZjRsT2VySTZZdXpIVFhINVhlYnJkb2Y2RkJrTXJmMmtPMHlETVZRcmhfSUF1OThlVnpVNVgtXzhjajhGTG5qQkxZX3lYZGNEZExrNDNEdnpjYkxnVnZSSmxwTnZlZw?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797417969000,
+    "summaryEn": "Israeli PM Eisenkot vows crackdown as 'racist' anti-government protests turn violent Reuters",
+    "summaryAr": "Israeli PM Eisenkot vows crackdown as 'racist' anti-government protests turn violent Reuters",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+    "titleAr": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+    "source": "The Hacker News",
+    "pubDate": 1797416642000,
+    "summaryEn": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability i…",
+    "summaryAr": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability i…",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Why have sanctions failed to make Iran and Russia back down?",
+    "titleAr": "Why have sanctions failed to make Iran and Russia back down?",
+    "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/16/why-have-sanctions-failed-to-make-iran-and-russia-back-down?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1797414207000,
+    "summaryEn": "Iran and Russia's adaptation to sanctions exposes the limits of US economic leverage in a changing global order.",
+    "summaryAr": "Iran and Russia's adaptation to sanctions exposes the limits of US economic leverage in a changing global order.",
+    "tags": [
+      {
+        "textEn": "APT",
+        "textAr": "مجموعات متقدمة",
+        "class": "tag-cyan"
+      }
+    ]
+  },
+  {
+    "titleEn": "Middle East Crude-Benchmarks' discounts widen ahead of SOMO tender - TradingView",
+    "titleAr": "Middle East Crude-Benchmarks' discounts widen ahead of SOMO tender - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTWNkVXZzQmQ3N0JYUktWZnZPVHl3UV8tZkVpRXVkdnVhQXViSERVczZHOVhKR1NFMTNSdnpxa3lBS2FWLU1Oak01YnFTUGlxTjhWU2dCOGV0ZE04X0sybWlQeTV4VW9IRGJNUHd2NlRiTlpibEk2MlpETEFIdm1XVUU3V3VIRGotXzVkQ3JpZlNVSWlLVUwwS0pGWHhXY3pseG9kWVl3djZhaFdEbmJPSGxxNjhIZEgyLXVacUp2QnUyVXc2MzNkMl8yMkZZRW93Z3pZYU9IVDJZMTB0Q3dxYVQwa1hzUTk5Qnc?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797413687000,
+    "summaryEn": "Middle East Crude-Benchmarks' discounts widen ahead of SOMO tender TradingView",
+    "summaryAr": "Middle East Crude-Benchmarks' discounts widen ahead of SOMO tender TradingView",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Palestinians fear for relatives lost behind Israel’s Gaza ‘Yellow Line’",
+    "titleAr": "Palestinians fear for relatives lost behind Israel’s Gaza ‘Yellow Line’",
+    "link": "https://www.aljazeera.com/features/2026/12/16/palestinians-fear-for-relatives-lost-behind-israels-gaza-yellow-line?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1797413169000,
+    "summaryEn": "Israel controls the ever-expanding 'Yellow Line' where hundreds of Palestinians have gone missing.",
+    "summaryAr": "Israel controls the ever-expanding 'Yellow Line' where hundreds of Palestinians have gone missing.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+    "titleAr": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+    "link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+    "source": "BleepingComputer",
+    "pubDate": 1797409754000,
+    "summaryEn": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+    "summaryAr": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
+    "tags": [
+      {
+        "textEn": "RANSOMWARE",
+        "textAr": "برمجيات الفدية",
+        "class": "tag-urgent"
+      }
+    ]
+  },
+  {
+    "titleEn": "Libyan oil terminals: 4 ports halt - Oil & Gas Middle East",
+    "titleAr": "Libyan oil terminals: 4 ports halt - Oil & Gas Middle East",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMLTdSTTBRTDRPZEc3UnBzZFhnTVJYOXVDekY0ZEJEOFN3eWx3VkstNnktOURxSVBjX2lnSnNkX3Jzd0lEczB5NEcxNFVRV1BUdEJ2X0xWbXF2aVhCRFA3V3BGVHY3aXhPNmI3ZXlB?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797408939000,
+    "summaryEn": "Libyan oil terminals: 4 ports halt Oil & Gas Middle East",
+    "summaryAr": "Libyan oil terminals: 4 ports halt Oil & Gas Middle East",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+    "titleAr": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+    "link": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+    "source": "The Hacker News",
+    "pubDate": 1797405249000,
+    "summaryEn": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper…",
+    "summaryAr": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper…",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Clashes erupt in Beirut amid Hezbollah crackdown threat",
+    "titleAr": "Clashes erupt in Beirut amid Hezbollah crackdown threat",
+    "link": "https://www.bbc.co.uk/news/videos/cwkgr51gxm90o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Middle East",
+    "pubDate": 1797401598000,
+    "summaryEn": "As the government in Lebanon vows to disarm Hezbollah, the militia and political party has been mobilising its supporters, sparking street protests in the capital, Beirut.",
+    "summaryAr": "As the government in Lebanon vows to disarm Hezbollah, the militia and political party has been mobilising its supporters, sparking street protests in the capital, Beirut.",
     "tags": [
       {
         "textEn": "INTEL",
@@ -80,38 +352,6 @@
     ]
   },
   {
-    "titleEn": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
-    "titleAr": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1797386962000,
-    "summaryEn": "Russian strikes on Kyiv killed at least 12 people, with three children among the 9 people seriously injured.",
-    "summaryAr": "Russian strikes on Kyiv killed at least 12 people, with three children among the 9 people seriously injured.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Iraqi PM al-Zaidi orders three Kataib Hezbollah-linked brigades to disband",
-    "titleAr": "Iraqi PM al-Zaidi orders three Kataib Hezbollah-linked brigades to disband",
-    "link": "https://www.aljazeera.com/news/2026/12/16/iraqi-pm-al-zaidi-orders-three-kataib-hezbollah-linked-brigades-to-disband?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1797386834000,
-    "summaryEn": "Kataib Hezbollah-linked fighters given 72 hours to move to designated camps and report to government security unit.",
-    "summaryAr": "Kataib Hezbollah-linked fighters given 72 hours to move to designated camps and report to government security unit.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
     "titleEn": "Middle East Oil Refineries Could Ramp Up Output in 40-60 Days From End of Crisis, Vitol Bahrain Says - EnergyNow.com",
     "titleAr": "Middle East Oil Refineries Could Ramp Up Output in 40-60 Days From End of Crisis, Vitol Bahrain Says - EnergyNow.com",
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUGVBN1EyZ0xKOURvRndfTkhLMkZWNW5seHVaNGNvWE9TV0dJa0hjQ05ZQzA3TGlpQWk0R2s1bnROQmVnamJ1YkFKM25sTGpIbmRldjRybW02YXlLMFcyNEs4VF9OYVBERUk2M3JLaEkwSGhKM244cTJ5WG5HNjRNTDU1eTQyZmd3TVhCZVczbWVreWd3WmJSS1IzRUl0VzUtYmxORER2U1pyQnJ2Z1F4UFhWRmlGWHdvZzRoRmpqeVZzdWNsaDdpTFBn?oc=5",
@@ -144,6 +384,22 @@
     ]
   },
   {
+    "titleEn": "Drone hits tanker near Iraq’s Basra oil port, officials say - Arab News",
+    "titleAr": "Drone hits tanker near Iraq’s Basra oil port, officials say - Arab News",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWjM5MTR0c1NVeUVicW9OSmE0QlU3VmRxSnhERV80YVEwR2V5RHFodUxFNVFkRlNUaFF4T1pWc3RNR2hsVi15bmVmUlFMd2pMUERiTTQ1VmJQZ05tZWRSOUJ0aWV1Vy1HWjhsWWpzUGdPc05tSHV3Tnhob1phaVhvRlNfc0NMcmdUQk1DQTAtY2hQWGxKNG41UGlyVGsyeE8xbkJWSw?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797355432000,
+    "summaryEn": "Drone hits tanker near Iraq’s Basra oil port, officials say Arab News",
+    "summaryAr": "Drone hits tanker near Iraq’s Basra oil port, officials say Arab News",
+    "tags": [
+      {
+        "textEn": "MARITIME",
+        "textAr": "ملاحة بحرية",
+        "class": "tag-urgent"
+      }
+    ]
+  },
+  {
     "titleEn": "In a Besieged Yemeni City, a Dental Student Fills in for Shuttered Schools - U.S. News & World Report",
     "titleAr": "In a Besieged Yemeni City, a Dental Student Fills in for Shuttered Schools - U.S. News & World Report",
     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQc3dQZXJGRFlkS2N2cGEyWXl6RlU1QTczbWI3OGJldVZJdGVLSWFSWVJDdzFWUGpZdlR5czZlQ2NvbzZLSF9qSE1SNEd3c0VmYlMwS0NTUUg3YmNrRXc2eVREVnFzUlk0dVhDUkx0bkhmSVRkeW9hQXZUMW91dVRNaHdZTEY1LXlya2g0TUx4SWhCOGp0WThpNldyXzZ0MVJRcXhhZGpOUjJySUhjRlVyNm5LUFJOS3NzNVQweFgtT01ULU9oYmc?oc=5",
@@ -156,22 +412,6 @@
         "textEn": "INTEL",
         "textAr": "استخبارات",
         "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Drone hits tanker near Iraq's Basra oil port, officials say - Reuters",
-    "titleAr": "Drone hits tanker near Iraq's Basra oil port, officials say - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQU9IclBSbzVhaXFNaHlzNGhWWm0yUGNfY3gtdTJOZkY1U21ENTQ0VjhuQ1hKWG53SVlsUjBoTjEwU0JXT01WUGFDb1hXOUVYM1Q2RVVCY25LNlRpWUQ4Y2pEdFNMNGtud0swWFdUQXJqa1JIWFBHb1ZPSEk2TjBxWmIzak8tRlMxYnpjVWtRZ3E2RU12LUE1alo2VFJhRVVfWHFuMkI1U3VoX0R3bjZNWDhQaHNnUlhaTE53?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797353245000,
-    "summaryEn": "Drone hits tanker near Iraq's Basra oil port, officials say Reuters",
-    "summaryAr": "Drone hits tanker near Iraq's Basra oil port, officials say Reuters",
-    "tags": [
-      {
-        "textEn": "MARITIME",
-        "textAr": "ملاحة بحرية",
-        "class": "tag-urgent"
       }
     ]
   },
@@ -204,6 +444,22 @@
         "textEn": "INTEL",
         "textAr": "استخبارات",
         "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Cutting Off Red Sea Oil Route May Be One Crisis Too Many: Bousso - EnergyNow.com",
+    "titleAr": "Cutting Off Red Sea Oil Route May Be One Crisis Too Many: Bousso - EnergyNow.com",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaldKM1dTcGlCQzhyeHg3eXJlMUlqS1FacUpUbWx3QUwwZHRUNlVtWFdFemNTVkpIdHg0OGh0TWdQWkFTSEx0cVR1VGxBOTF4NWE3ZHBNVV9QLWtjVjVmenJIMEpqVGh3Um15OV9JMUZ6N293V045RWt5R0VxVFpleU5OQlRYU1QxWnlEY254YlBscVVQMFFoQ0JR?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797350679000,
+    "summaryEn": "Cutting Off Red Sea Oil Route May Be One Crisis Too Many: Bousso EnergyNow.com",
+    "summaryAr": "Cutting Off Red Sea Oil Route May Be One Crisis Too Many: Bousso EnergyNow.com",
+    "tags": [
+      {
+        "textEn": "MARITIME",
+        "textAr": "ملاحة بحرية",
+        "class": "tag-urgent"
       }
     ]
   },
@@ -284,22 +540,6 @@
         "textEn": "INTEL",
         "textAr": "استخبارات",
         "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Tanker hit by unknown projectile in Strait of Hormuz, UKMTO says - アラブニュース",
-    "titleAr": "Tanker hit by unknown projectile in Strait of Hormuz, UKMTO says - アラブニュース",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeVN3cFhIWWdZdFBDY0EzM0RNczBJVFB4LWVWaUFHQ3VZRGdpM1Q4c1hCeUpOUWlOcWh6OUNQd0tESzQ0QVRmcnZnMFlBNjF5b0xpNGJ0dnhRamZ2TmhFUFpBV201YkJxQ2s2UC1kdzhESTFyUGI4UDNMMFlLa1RhUE83TDRtMlFMLVNZclpFd2F4UE9wQkRNd1lLQjY0cnlZbVI1eU1TbU1EZVd3SGtB?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797337441000,
-    "summaryEn": "Tanker hit by unknown projectile in Strait of Hormuz, UKMTO says アラブニュース",
-    "summaryAr": "Tanker hit by unknown projectile in Strait of Hormuz, UKMTO says アラブニュース",
-    "tags": [
-      {
-        "textEn": "MARITIME",
-        "textAr": "ملاحة بحرية",
-        "class": "tag-urgent"
       }
     ]
   },
@@ -476,246 +716,6 @@
         "textEn": "INTEL",
         "textAr": "استخبارات",
         "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Siemens Tecnomatix Plant Simulation",
-    "titleAr": "Siemens Tecnomatix Plant Simulation",
-    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
-    "source": "CISA Advisories",
-    "pubDate": 1797336000000,
-    "summaryEn": "View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a use…",
-    "summaryAr": "View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a use…",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Siemens Building X Access for Android/iOS",
-    "titleAr": "Siemens Building X Access for Android/iOS",
-    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
-    "source": "CISA Advisories",
-    "pubDate": 1797336000000,
-    "summaryEn": "View CSAF Summary Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access t…",
-    "summaryAr": "View CSAF Summary Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access t…",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Advance Care IP Nurse Call System",
-    "titleAr": "Advance Care IP Nurse Call System",
-    "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
-    "source": "CISA Advisories",
-    "pubDate": 1797336000000,
-    "summaryEn": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated remote attacker to modify the device settings. The following versions of Advance Care…",
-    "summaryAr": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated remote attacker to modify the device settings. The following versions of Advance Care…",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Siemens Private Mendix Platform",
-    "titleAr": "Siemens Private Mendix Platform",
-    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
-    "source": "CISA Advisories",
-    "pubDate": 1797336000000,
-    "summaryEn": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK …",
-    "summaryAr": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK …",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Siemens SIMATIC S7-1500",
-    "titleAr": "Siemens SIMATIC S7-1500",
-    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
-    "source": "CISA Advisories",
-    "pubDate": 1797336000000,
-    "summaryEn": "View CSAF Summary SIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory cont…",
-    "summaryAr": "View CSAF Summary SIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory cont…",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Siemens SICAM FCM Configurator",
-    "titleAr": "Siemens SICAM FCM Configurator",
-    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
-    "source": "CISA Advisories",
-    "pubDate": 1797336000000,
-    "summaryEn": "View CSAF Summary SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execut…",
-    "summaryAr": "View CSAF Summary SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execut…",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "CISA Malcolm",
-    "titleAr": "CISA Malcolm",
-    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01",
-    "source": "CISA Advisories",
-    "pubDate": 1797336000000,
-    "summaryEn": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to access unauthorized information, obtain credentials, and cause a denial-of-service con…",
-    "summaryAr": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to access unauthorized information, obtain credentials, and cause a denial-of-service con…",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Mitsubishi Electric GX Works3",
-    "titleAr": "Mitsubishi Electric GX Works3",
-    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
-    "source": "CISA Advisories",
-    "pubDate": 1797336000000,
-    "summaryEn": "View CSAF Summary A security bypass vulnerability exists in the Block Password function of GX Works3. Successful exploitation of this vulnerability could allow a local attacker to …",
-    "summaryAr": "View CSAF Summary A security bypass vulnerability exists in the Block Password function of GX Works3. Successful exploitation of this vulnerability could allow a local attacker to …",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "EU foreign policy chief visits Israel, sees a chance to improve relations - Reuters",
-    "titleAr": "EU foreign policy chief visits Israel, sees a chance to improve relations - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORTU5UXJoRGtJRTktdkpEclJOTUdtXzJuVk5TRDNVQVJlOEdBcGhLSy1CZXBTUGJKWDNsazh0cGhqejBVcXN4OGZiN0l2OGRaeVJsTXd0aGdETVlkSnBSRnBWb3h2NUZzOVkwR1NEZFp6a0dFN3pwejNBZ3EyZlphWjZPZXBXUWhBU2ROMXB0XzRqNW55TUVDYkZVek1RV2dxaENNN2tLZ1RpSDNRQ0lBZkF4QzVsZTlGUVhub3VB?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797334334000,
-    "summaryEn": "EU foreign policy chief visits Israel, sees a chance to improve relations Reuters",
-    "summaryAr": "EU foreign policy chief visits Israel, sees a chance to improve relations Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Oil prices drop despite Saudi output cuts and Middle East tensions - The New Voice of Ukraine",
-    "titleAr": "Oil prices drop despite Saudi output cuts and Middle East tensions - The New Voice of Ukraine",
-    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbk9zNkRRY2hVM1lmbkVjY3gteGRGamNCRnBQRkpRTGxnVmpRSWlhQTNJcTBDQVYyRGI5TXY3UzNrNHZqZ1AyQ2ZrOVYxdjlTcGpwb1duRXFGRDRWdWVwNzBGVjQ2WTNTN2xFMS1fV3NNV3kwS3pid0ExdkJqRmxSenZOYUNDZEZjSVB3aHVRa1VkSkREblhOOUJfRERaU21xbWJDb1ppdnpFR1BQQkt2WlVUT1NrTGhkT0hpUTY4N3YwQWJneGNQVEpPZVgwMlVrV2fSAcsBQVVfeXFMT2EzaTdyS3hSVVZzZzczR1ljeGdteTRfbUNwOTVyZlIzcEJRcWh3REFqLTJ0a2MwQl9Tak9IZDlOTDd5N1k1T0FEb1pQNktEd21GQXJuRFYxRjM4dTQ4TFc0ZGdJZmtzMFhpN092SDFRUW5vU24xM016blhFT19fMmpDOHV4d09UcGRtSnNYZE50aE45WkY3ckI4aHl1ay1vTGNMQjYyS0N0OUIzNHU0RXo2YTF4bFd1cUlOdEVYbmZVNVNsRXVzS0pNY0U?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797328500000,
-    "summaryEn": "Oil prices drop despite Saudi output cuts and Middle East tensions The New Voice of Ukraine",
-    "summaryAr": "Oil prices drop despite Saudi output cuts and Middle East tensions The New Voice of Ukraine",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-    "titleAr": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-    "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
-    "source": "The Hacker News",
-    "pubDate": 1797326850000,
-    "summaryEn": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, ac…",
-    "summaryAr": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, ac…",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Hackers automate NemesIIS exploitation with self-spreading malware",
-    "titleAr": "Hackers automate NemesIIS exploitation with self-spreading malware",
-    "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
-    "source": "BleepingComputer",
-    "pubDate": 1797324930000,
-    "summaryEn": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748.…",
-    "summaryAr": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748.…",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Boom heard in Riyadh as Saudi coalition says it intercepted Houthi ballistic missile - L'Orient-Le Jour",
-    "titleAr": "Boom heard in Riyadh as Saudi coalition says it intercepted Houthi ballistic missile - L'Orient-Le Jour",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPODFNUm1aMzdWbVlHdlotZjhvUEE3QUN4WTdLX0c0WlJOUmhFRFpZUXlVcjhHYUZILS1zc2hoc1MyU3hHRmNnT0k2dXVJTmpIeFBzOXRlZUJ6Ti1ETlJUTzRCcDZaWFRPaExDY2VzcGJlSFJUczNrakpjZzdLZE5rT3NPSEhrVXA1TWtRd3dTUnpDaXpOTlRxVWNmdGJFUmZFaksyYm9peHhEeklONjZPRnpzdDhQelg3MTBpaERhejg1bDJpUDdzQndLU0l6MVFLUWNv?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797319936000,
-    "summaryEn": "Boom heard in Riyadh as Saudi coalition says it intercepted Houthi ballistic missile L'Orient-Le Jour",
-    "summaryAr": "Boom heard in Riyadh as Saudi coalition says it intercepted Houthi ballistic missile L'Orient-Le Jour",
-    "tags": [
-      {
-        "textEn": "MARITIME",
-        "textAr": "ملاحة بحرية",
-        "class": "tag-urgent"
-      }
-    ]
-  },
-  {
-    "titleEn": "Reuters: Iran Orders Strikes On US Ships To Break Blockade - Kurdistan24",
-    "titleAr": "Reuters: Iran Orders Strikes On US Ships To Break Blockade - Kurdistan24",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOVlEZUI2WnVGWnFzOUZCVncyR0E0QTRrejl4cWtSbVlKV0V6d3pxSmFtNngzWWw2YW9naHoteUJ2MHdGTDN6NjZqVGt5WDFuTmhjb1BQMENHd0ktRXVlNlRleWhmcThJVUNQN2EwRGNRTVdIblBybVAwenVrbEstc0k4Q0pYVmZIRnJXeFplZUVpUDlBOEZFU2s2UUxTNnhJRWh3?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797310340000,
-    "summaryEn": "Reuters: Iran Orders Strikes On US Ships To Break Blockade Kurdistan24",
-    "summaryAr": "Reuters: Iran Orders Strikes On US Ships To Break Blockade Kurdistan24",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Middle East latest: Drone hits oil tanker in Iraqi waters - The National",
-    "titleAr": "Middle East latest: Drone hits oil tanker in Iraqi waters - The National",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRkN0ZVdOVDhsR3RJSWxiVGRjaE0yM1poTzdVbXVBcnRMM010dFRXU25xMjJzWjJWdkRQbXdzMkk5dVp1bkNVWXZzb0k4blRzOENvZjYyVWN2bHl4bUdvMUJlYnR1S2FwM0o1Z09iMW1nR08yZzF6ZGdSVnRpZlBSSDhwWVFkZEZyOTFheGRETFpCUQ?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797295199000,
-    "summaryEn": "Middle East latest: Drone hits oil tanker in Iraqi waters The National",
-    "summaryAr": "Middle East latest: Drone hits oil tanker in Iraqi waters The National",
-    "tags": [
-      {
-        "textEn": "MARITIME",
-        "textAr": "ملاحة بحرية",
-        "class": "tag-urgent"
       }
     ]
   }
