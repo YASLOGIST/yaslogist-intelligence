@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T17:00:45.979Z",
+  "generatedAt": "2026-12-16T02:23:40.247Z",
   "source": "pipeline",
   "counts": {
     "wire": 45,
     "cves": 8,
     "countries": 8
   },
-  "wireNewestAt": "2026-12-15T16:18:43.000Z",
+  "wireNewestAt": "2026-12-16T00:55:37.000Z",
   "feeds": [
     {
       "source": "BBC Middle East",
