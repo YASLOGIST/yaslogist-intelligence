@@ -1,58 +1,58 @@
 [
   {
-    "id": "CVE-2026-121005",
-    "system": "Tecnomatix Plant Simulation V2504",
-    "severity": "High",
-    "cvss": 7.3,
-    "badge": "badge-high"
-  },
-  {
-    "id": "CVE-2026-121004",
-    "system": "Tecnomatix Plant Simulation V2504",
-    "severity": "High",
-    "cvss": 7.3,
-    "badge": "badge-high"
-  },
-  {
-    "id": "CVE-2026-101199",
-    "system": "Building X Access for Android",
+    "id": "CVE-2026-101198",
+    "system": "SCALANCE LPE9403 (6GK5998-3GS00-2AC2)",
     "severity": "Medium",
-    "cvss": 6.8,
+    "cvss": 6,
     "badge": "badge-medium"
   },
   {
-    "id": "CVE-2026-101194",
-    "system": "Building X Access for Android",
-    "severity": "High",
-    "cvss": 7.1,
-    "badge": "badge-high"
-  },
-  {
-    "id": "CVE-2026-33861",
-    "system": "Polarion V2506",
+    "id": "CVE-2026-101197",
+    "system": "SCALANCE LPE9403 (6GK5998-3GS00-2AC2)",
     "severity": "Medium",
-    "cvss": 5.3,
+    "cvss": 6,
     "badge": "badge-medium"
   },
   {
-    "id": "CVE-2026-33859",
-    "system": "Polarion V2506",
+    "id": "CVE-2026-111497",
+    "system": "Brotli",
+    "severity": "Critical",
+    "cvss": 9.2,
+    "badge": "badge-critical"
+  },
+  {
+    "id": "CVE-2026-127148",
+    "system": "Control RTE (SL)",
+    "severity": "Critical",
+    "cvss": 9.3,
+    "badge": "badge-critical"
+  },
+  {
+    "id": "CVE-2026-136204",
+    "system": "SIMATIC Drive Controller CPU 1504D TF (6ES7615-4DF10-0AB0)",
+    "severity": "Low",
+    "cvss": 2.3,
+    "badge": "badge-low"
+  },
+  {
+    "id": "CVE-2026-135681",
+    "system": "SIMATIC Drive Controller CPU 1504D TF (6ES7615-4DF10-0AB0)",
     "severity": "High",
-    "cvss": 8.7,
+    "cvss": 8.5,
     "badge": "badge-high"
   },
   {
-    "id": "CVE-2026-103862",
-    "system": "Polarion V2506",
+    "id": "CVE-2026-133110",
+    "system": "SIMATIC Drive Controller CPU 1504D TF (6ES7615-4DF10-0AB0)",
     "severity": "High",
-    "cvss": 8.7,
+    "cvss": 8.9,
     "badge": "badge-high"
   },
   {
-    "id": "CVE-2026-103861",
-    "system": "Polarion V2506",
-    "severity": "High",
-    "cvss": 7.1,
-    "badge": "badge-high"
+    "id": "CVE-2026-146700",
+    "system": "Advance Care IP Nurse Call System (web management interface)",
+    "severity": "Medium",
+    "cvss": 6.9,
+    "badge": "badge-medium"
   }
 ]
