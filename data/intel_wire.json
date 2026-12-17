@@ -1,17 +1,321 @@
 [
   {
-    "titleEn": "Why are the Houthis targeting Yemen’s coastguard?",
-    "titleAr": "Why are the Houthis targeting Yemen’s coastguard?",
-    "link": "https://www.aljazeera.com/news/2026/12/17/why-are-the-houthis-targeting-yemens-coastguard?traffic_source=rss",
+    "titleEn": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
+    "titleAr": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
+    "link": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
     "source": "Al Jazeera",
-    "pubDate": 1797486054000,
-    "summaryEn": "Over a decade of embargoes, blockades and naval raids have not been enough to cut the armed group's weapons supplies.",
-    "summaryAr": "Over a decade of embargoes, blockades and naval raids have not been enough to cut the armed group's weapons supplies.",
+    "pubDate": 1797510624000,
+    "summaryEn": "Russian forces target Kharkiv and Zaporizhia regions, killing one child and injuring two others, authorities say.",
+    "summaryAr": "Russian forces target Kharkiv and Zaporizhia regions, killing one child and injuring two others, authorities say.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "‘Streets on fire’: Political violence grips Israel for another night",
+    "titleAr": "‘Streets on fire’: Political violence grips Israel for another night",
+    "link": "https://www.aljazeera.com/news/2026/12/17/streets-on-fire-political-violence-grips-israel-for-another-night?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1797510436000,
+    "summaryEn": "Critics claim Israel's history of racial policies fuels the ongoing protests and tensions within its society.",
+    "summaryAr": "Critics claim Israel's history of racial policies fuels the ongoing protests and tensions within its society.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "COMMENTARY: Has the oil industry cracked the Hormuz chokepoint? - Reuters",
+    "titleAr": "COMMENTARY: Has the oil industry cracked the Hormuz chokepoint? - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWnE1S2RpY2ljVjdpRXVldEtLRDVDYmhjNmRSY0ZUQW1adk44WXZHcnV0Wi1uOG9MSVFpQ1RtaTItLWIyV0NOZ3pRYVRtZnV5aS1ZRkNPVXBLcGxxU0YzeEc4YWl3OHgtN0VzRnQxM1lNeWgzMVV4UGlNYzVWUEtnUmFXdFBKZkQ5WVpCNkJpbU5GYjFMMjVPUHpuamhXeEpCb3lXaHNCUHNhSjVsQ1hMaQ?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797509149000,
+    "summaryEn": "COMMENTARY: Has the oil industry cracked the Hormuz chokepoint? Reuters",
+    "summaryAr": "COMMENTARY: Has the oil industry cracked the Hormuz chokepoint? Reuters",
     "tags": [
       {
         "textEn": "MARITIME",
         "textAr": "ملاحة بحرية",
         "class": "tag-urgent"
+      }
+    ]
+  },
+  {
+    "titleEn": "Oil Price Jumps 3% After New Tanker Attacks in the Gulf - Gotrade",
+    "titleAr": "Oil Price Jumps 3% After New Tanker Attacks in the Gulf - Gotrade",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVTdkdThKUmp4TXllbzNuTWF6MVVYR2thWUcyTkhxaFBfcFY4cnNfTjFvTTQ2WmdmWHNoWXkwMUlLT1JLN09odXJ5MDFKbWRlbFVRSFI1UzRkTnVsUkJxUTlVcUxuRFZsYmdqZEJFQzA2aXdOeUhJMEhCZlZkU194N2JwbWx4WnM?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797508800000,
+    "summaryEn": "Oil Price Jumps 3% After New Tanker Attacks in the Gulf Gotrade",
+    "summaryAr": "Oil Price Jumps 3% After New Tanker Attacks in the Gulf Gotrade",
+    "tags": [
+      {
+        "textEn": "MARITIME",
+        "textAr": "ملاحة بحرية",
+        "class": "tag-urgent"
+      }
+    ]
+  },
+  {
+    "titleEn": "How did an alleged ‘conman’ become a go-between in US-Iran talks?",
+    "titleAr": "How did an alleged ‘conman’ become a go-between in US-Iran talks?",
+    "link": "https://www.aljazeera.com/news/2026/12/17/how-did-an-alleged-conman-become-a-go-between-in-us-iran-talks?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1797507897000,
+    "summaryEn": "Gaurav Srivastava is accused of impersonating a CIA operative.",
+    "summaryAr": "Gaurav Srivastava is accused of impersonating a CIA operative.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Oscars shortlists film ‘tribute’ to Hind Rajab, all Gaza’s children",
+    "titleAr": "Oscars shortlists film ‘tribute’ to Hind Rajab, all Gaza’s children",
+    "link": "https://www.aljazeera.com/news/2026/12/17/oscars-shortlists-film-tribute-to-hind-rajab-all-gazas-children?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1797507745000,
+    "summaryEn": "Al Jazeera, which co-produced Close Your Eyes Hind, lauds short film commended by Academy Awards.",
+    "summaryAr": "Al Jazeera, which co-produced Close Your Eyes Hind, lauds short film commended by Academy Awards.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Seven missing after fire breaks out on Saudi-linked tanker off Djibouti's coast",
+    "titleAr": "Seven missing after fire breaks out on Saudi-linked tanker off Djibouti's coast",
+    "link": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Middle East",
+    "pubDate": 1797506577000,
+    "summaryEn": "Djibouti says the cause of the fire on the tanker Lilac is unknown, but a British maritime agency reports that it was hit by a projectile.",
+    "summaryAr": "Djibouti says the cause of the fire on the tanker Lilac is unknown, but a British maritime agency reports that it was hit by a projectile.",
+    "tags": [
+      {
+        "textEn": "MARITIME",
+        "textAr": "ملاحة بحرية",
+        "class": "tag-urgent"
+      }
+    ]
+  },
+  {
+    "titleEn": "Oil prices extend gains as Middle East tanker attacks fan supply concerns - Reuters",
+    "titleAr": "Oil prices extend gains as Middle East tanker attacks fan supply concerns - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797506317000,
+    "summaryEn": "Oil prices extend gains as Middle East tanker attacks fan supply concerns Reuters",
+    "summaryAr": "Oil prices extend gains as Middle East tanker attacks fan supply concerns Reuters",
+    "tags": [
+      {
+        "textEn": "MARITIME",
+        "textAr": "ملاحة بحرية",
+        "class": "tag-urgent"
+      }
+    ]
+  },
+  {
+    "titleEn": "Middle East conflict to drive global coal demand to new record high this year, IEA says - Reuters",
+    "titleAr": "Middle East conflict to drive global coal demand to new record high this year, IEA says - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeHdPUnFJeHZjU1NXaHpoYm1BVUZxYkNtR28tQUFXWDVCRHAtOTlTQXZFSXNMWEJwVmY1Z1NTS29wSEtJcThHeDRnRHl5Sm1iQjNQU09Idm15SlgybWZDNXpTNldBdWlYbWxqRS1seTNldHJNWlBIMkw3LUttYlJubzd5alNkdDIxQ213V2lYeTF3cll1YzJ5d0F5VzJNQUJ5NUJNT2VHRl85U0hWdTNjUklVRDR3RG16dTNvX3kwalNfQkpya3RxNHZHNjU?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797503309000,
+    "summaryEn": "Middle East conflict to drive global coal demand to new record high this year, IEA says Reuters",
+    "summaryAr": "Middle East conflict to drive global coal demand to new record high this year, IEA says Reuters",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Gaza girl, 8, finally got a bionic hand. Israel seized its battery",
+    "titleAr": "Gaza girl, 8, finally got a bionic hand. Israel seized its battery",
+    "link": "https://www.aljazeera.com/news/2026/12/17/gaza-girl-8-finally-got-a-bionic-hand-israel-seized-its-battery?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1797502974000,
+    "summaryEn": "Eight-year-old Sidra waited eight months to receive treatment in Jordan but she returned without the battery or charger.",
+    "summaryAr": "Eight-year-old Sidra waited eight months to receive treatment in Jordan but she returned without the battery or charger.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia",
+    "titleAr": "Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia",
+    "link": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1797502838000,
+    "summaryEn": "Civilians have been the most impacted from the escalating violence near Taiz, especially young children.",
+    "summaryAr": "Civilians have been the most impacted from the escalating violence near Taiz, especially young children.",
+    "tags": [
+      {
+        "textEn": "MARITIME",
+        "textAr": "ملاحة بحرية",
+        "class": "tag-urgent"
+      }
+    ]
+  },
+  {
+    "titleEn": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+    "titleAr": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+    "link": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1797502049000,
+    "summaryEn": "UNDOF has monitored a buffer zone in Syria since 1974, but Israeli troops now hold positions inside it.",
+    "summaryAr": "UNDOF has monitored a buffer zone in Syria since 1974, but Israeli troops now hold positions inside it.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "‘No innocent people in Gaza’: Israel’s new ministers, in their own words",
+    "titleAr": "‘No innocent people in Gaza’: Israel’s new ministers, in their own words",
+    "link": "https://www.aljazeera.com/news/2026/12/17/israels-new-cabinet-promises-change-what-have-members-said-on-palestine?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1797498441000,
+    "summaryEn": "From calls to starve Gaza to rejecting Palestinian statehood, what Israel’s new ministers have said.",
+    "summaryAr": "From calls to starve Gaza to rejecting Palestinian statehood, what Israel’s new ministers have said.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Israeli strike kills at least four Nepalese UN peacekeepers in Syria - Reuters",
+    "titleAr": "Israeli strike kills at least four Nepalese UN peacekeepers in Syria - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52Z3dYUmNxd09sZmM5aU5LaDNIb3ZvazA3T0lNVFlHSDBtVU5XY2xCWGFJNWE0UzVsWTFidVdqVG5RYmh1QXRvbnd1aEZDZTlOQXpPclE5Q1NuOGdnOXhkZVhKM0ptaDQ?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797498171000,
+    "summaryEn": "Israeli strike kills at least four Nepalese UN peacekeepers in Syria Reuters",
+    "summaryAr": "Israeli strike kills at least four Nepalese UN peacekeepers in Syria Reuters",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Middle East Crude Premiums Surge, Asian Refiners Seeking Alternatives - EnergyNow.com",
+    "titleAr": "Middle East Crude Premiums Surge, Asian Refiners Seeking Alternatives - EnergyNow.com",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZjlEMy1kcTFPQkRmLUp6cmlpdjV6YlhoMHF5cVBQRXdJUkVmdGVPMVQzM2xMQk5vY1ZsLWJPMlZmeHZBRTZFaHZvS2pTQXZCTlliSGltUGhHVEM3VTJFczFkdUcwM29RQWtwZnlOd3Uyc2FJR1RjMlBuUDJnZmg5Y3IyWjNmS0RmTGZKbHNRbHYxRVVuam9aNjIyZ0t0N2R6?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797497358000,
+    "summaryEn": "Middle East Crude Premiums Surge, Asian Refiners Seeking Alternatives EnergyNow.com",
+    "summaryAr": "Middle East Crude Premiums Surge, Asian Refiners Seeking Alternatives EnergyNow.com",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Most Gulf markets gain as investors weigh Fed signals, maritime risks - Reuters",
+    "titleAr": "Most Gulf markets gain as investors weigh Fed signals, maritime risks - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcDhtWlFlZm1UTVB5Vy1PNDFyZzlFZkdBbmNsc3ZpNzd1dzdZNmtOZEZrcUEya0ZPX2tEd2hETVJZbGx5XzQ3cHNIOUZ5cWdkc2JUTG14eG1xZjlBS0F0MmdsZ1lySUF2S3NIS0FHaHR5RUJGYnlPTzU3Ul9xeFdKaTJ4TEs5TmRiRWI2Zk5yMzBkcnVyRVNlYVZ2ME1GYzZJUmhhY2pfNHBVcUJZSmxjRG81SkdCMWliaU1F?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797497076000,
+    "summaryEn": "Most Gulf markets gain as investors weigh Fed signals, maritime risks Reuters",
+    "summaryAr": "Most Gulf markets gain as investors weigh Fed signals, maritime risks Reuters",
+    "tags": [
+      {
+        "textEn": "MARITIME",
+        "textAr": "ملاحة بحرية",
+        "class": "tag-urgent"
+      }
+    ]
+  },
+  {
+    "titleEn": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria - Reuters",
+    "titleAr": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWTk3SGdvU2NzQjVCTXJzbkJoVTRGbWlQOFJKenV2NUpHWUpDeVNmRFU5Nkd5ZEJGTTlCUjJ2RlJwUlI3QTBvSWlsbDdwTEFfWmpfNWN5WU5RRm1PZVlEMlVDX3RIZnIwN1ZqTEYxUHNQUFV3d0E2emZ2cW1aV1lXN2F0OFEzaDlXMW5LWmJNLW9STHVsOS1ORGpEeHdfN095SWI0MWZOVjBzQVNzOEhSdEViOHR5VElLUng2RmwtRlFHUlFJanpuUw?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797496572000,
+    "summaryEn": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria Reuters",
+    "summaryAr": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria Reuters",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria",
+    "titleAr": "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria",
+    "link": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1797496506000,
+    "summaryEn": "Israeli strike that killed four peacekeepers raises new questions about the role of UN troops.",
+    "summaryAr": "Israeli strike that killed four peacekeepers raises new questions about the role of UN troops.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "South Africa's MTN finds Iranian associate got unauthorised US tech - Reuters",
+    "titleAr": "South Africa's MTN finds Iranian associate got unauthorised US tech - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbHVWaGdRZnlPdUZYMXR4R3N1YzJTRG02bnhlWnNIUTVOUXhLbE9mVGY0TFMwdHdwTFg0MHhLRVJ4SE9WcEVyeVJ6YmJ4Y3FqRHI2ZTVwTTJJMFlkUlJxZXF5ZzFYTjlDbUNPZVptX0JMY2pQUGE0cV9id0RFMTIwRVpUaUZRRUhjS19ndTU0VGNRQ2xsLXJVckxhTEYyb254Zjl3azlXVlFlOS1JUGpleGViR3FZVDJNZTVOMw?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797489210000,
+    "summaryEn": "South Africa's MTN finds Iranian associate got unauthorised US tech Reuters",
+    "summaryAr": "South Africa's MTN finds Iranian associate got unauthorised US tech Reuters",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+    "titleAr": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+    "source": "The Hacker News",
+    "pubDate": 1797484582000,
+    "summaryEn": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), …",
+    "summaryAr": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), …",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
       }
     ]
   },
@@ -23,22 +327,6 @@
     "pubDate": 1797482582000,
     "summaryEn": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
     "summaryAr": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Arabs bear the brunt of anti-govt protests in Israel",
-    "titleAr": "Arabs bear the brunt of anti-govt protests in Israel",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/arabs-bear-the-brunt-of-anti-govt-protests-in-israel?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1797481038000,
-    "summaryEn": "Arab citizens in Israel are facing attacks and racist abuse amid ongoing right-wing demonstrations against Gadi Eisenkot",
-    "summaryAr": "Arab citizens in Israel are facing attacks and racist abuse amid ongoing right-wing demonstrations against Gadi Eisenkot",
     "tags": [
       {
         "textEn": "INTEL",
@@ -64,13 +352,13 @@
     ]
   },
   {
-    "titleEn": "Oil prices extend gains as Middle East tanker attacks fan supply concerns - Reuters",
-    "titleAr": "Oil prices extend gains as Middle East tanker attacks fan supply concerns - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
+    "titleEn": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say - Reuters",
+    "titleAr": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTRKeWxZenBHZDVzMmVqeVBXYlVfcllqUkJOVnF4bDBRcFY3Vy1yQ1BPSjlXN1lSVmp6OGU4cTNtVGtaN0hnZGswczU3UEtnTmlDLWV2MzdoS1c2OUJFc3F0bTNCLVJzdGlNOFRiYURrWVRLbFhXRjdkOUJPLVpKSU9nZC01VjZ6VUtIeElHbmlBc01yWTVyNjFvcVZERV8yNGZ1V3h3MUJaRDdVQm5STmU1OVUwbmZxUjJpN0h0SQ?oc=5",
     "source": "Reuters (Google News)",
-    "pubDate": 1797479810000,
-    "summaryEn": "Oil prices extend gains as Middle East tanker attacks fan supply concerns Reuters",
-    "summaryAr": "Oil prices extend gains as Middle East tanker attacks fan supply concerns Reuters",
+    "pubDate": 1797480437000,
+    "summaryEn": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say Reuters",
+    "summaryAr": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say Reuters",
     "tags": [
       {
         "textEn": "MARITIME",
@@ -80,66 +368,18 @@
     ]
   },
   {
-    "titleEn": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
-    "titleAr": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
-    "link": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1797469368000,
-    "summaryEn": "Baghdad is strengthening economic ties with the US while seeking to curb the influence of Iran-backed armed groups.",
-    "summaryAr": "Baghdad is strengthening economic ties with the US while seeking to curb the influence of Iran-backed armed groups.",
+    "titleEn": "Oil prices rise as Middle East tanker attacks revive supply concerns - Yahoo Finance",
+    "titleAr": "Oil prices rise as Middle East tanker attacks revive supply concerns - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOM2llZjV4VFNiMFBPOUxrSDFHemVPM1lpZlBVTGpHaUFYTzNmSHBEaGZOTUFndDZiV2hIRmZIMEVaQUVPcXVSWkxGM1ZDRDdxR3AwLWdSYWZ5TWtERFBvS2dKZGhmZUhzajN0anUyLUtzN0VYV2JxSWU5bm9PRjJXWm9oX0MzM20yVFJRag?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797470880000,
+    "summaryEn": "Oil prices rise as Middle East tanker attacks revive supply concerns Yahoo Finance",
+    "summaryAr": "Oil prices rise as Middle East tanker attacks revive supply concerns Yahoo Finance",
     "tags": [
       {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Israeli attack on UN troops raises questions over Syria mission",
-    "titleAr": "Israeli attack on UN troops raises questions over Syria mission",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/israeli-attack-on-un-troops-raises-questions-over-syria-mission?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1797467067000,
-    "summaryEn": "A deadly Israeli attack on UN peacekeepers in southern Syria has raised questions about the future of their mission.",
-    "summaryAr": "A deadly Israeli attack on UN peacekeepers in southern Syria has raised questions about the future of their mission.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Outrage after Israeli strike on UN facility in Syria kills four",
-    "titleAr": "Outrage after Israeli strike on UN facility in Syria kills four",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/outrage-after-israeli-strike-on-un-facility-in-syria-kills-four?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1797466868000,
-    "summaryEn": "An Israeli artillery strike on a UN facility in southern Syria has killed four Nepalese peacekeepers.",
-    "summaryAr": "An Israeli artillery strike on a UN facility in southern Syria has killed four Nepalese peacekeepers.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Another miserable night in Gaza",
-    "titleAr": "Another miserable night in Gaza",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/another-miserable-night-in-gaza?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1797466072000,
-    "summaryEn": "Thunder, lightning and heavy rain has swept through Gaza, making a miserable winter’s night even worse.",
-    "summaryAr": "Thunder, lightning and heavy rain has swept through Gaza, making a miserable winter’s night even worse.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
+        "textEn": "MARITIME",
+        "textAr": "ملاحة بحرية",
+        "class": "tag-urgent"
       }
     ]
   },
@@ -160,43 +400,11 @@
     ]
   },
   {
-    "titleEn": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
-    "titleAr": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1797465600000,
-    "summaryEn": "A Houthi attack on a power plant in southern Saudi Arabia sparks a limited outage with no casualties reported.",
-    "summaryAr": "A Houthi attack on a power plant in southern Saudi Arabia sparks a limited outage with no casualties reported.",
-    "tags": [
-      {
-        "textEn": "MARITIME",
-        "textAr": "ملاحة بحرية",
-        "class": "tag-urgent"
-      }
-    ]
-  },
-  {
-    "titleEn": "Oil tanker sunk, four crew missing after attack off Djibouti",
-    "titleAr": "Oil tanker sunk, four crew missing after attack off Djibouti",
-    "link": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1797465452000,
-    "summaryEn": "UK maritime agency reports 'multiple casualties' but does not say who was behind the attack in the key waterway.",
-    "summaryAr": "UK maritime agency reports 'multiple casualties' but does not say who was behind the attack in the key waterway.",
-    "tags": [
-      {
-        "textEn": "MARITIME",
-        "textAr": "ملاحة بحرية",
-        "class": "tag-urgent"
-      }
-    ]
-  },
-  {
     "titleEn": "Middle East Oil Price War Heralds Post-Conflict Glut: Bousso - EnergyNow.com",
     "titleAr": "Middle East Oil Price War Heralds Post-Conflict Glut: Bousso - EnergyNow.com",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdDAtNEN2TjAzSWowV2NvODJVTC1rZS1WYUVXU3NvVXpOb2F6T3oxTW14TDFJeG9sakNkSkNHR0FUdXVyM3FTZzQ3VU1SVXJhbHNOOF82V012Qk9XYUF3MS1CREdtWnZVNjU5MUszdTN1WXhpUGkyVk14QUtsZlAxc2RBSVlPQVVfUURWRzFFaWhYcHAy?oc=5",
     "source": "Reuters (Google News)",
-    "pubDate": 1797460158000,
+    "pubDate": 1797461125000,
     "summaryEn": "Middle East Oil Price War Heralds Post-Conflict Glut: Bousso EnergyNow.com",
     "summaryAr": "Middle East Oil Price War Heralds Post-Conflict Glut: Bousso EnergyNow.com",
     "tags": [
@@ -224,29 +432,29 @@
     ]
   },
   {
-    "titleEn": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria - Reuters",
-    "titleAr": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWTk3SGdvU2NzQjVCTXJzbkJoVTRGbWlQOFJKenV2NUpHWUpDeVNmRFU5Nkd5ZEJGTTlCUjJ2RlJwUlI3QTBvSWlsbDdwTEFfWmpfNWN5WU5RRm1PZVlEMlVDX3RIZnIwN1ZqTEYxUHNQUFV3d0E2emZ2cW1aV1lXN2F0OFEzaDlXMW5LWmJNLW9STHVsOS1ORGpEeHdfN095SWI0MWZOVjBzQVNzOEhSdEViOHR5VElLUng2RmwtRlFHUlFJanpuUw?oc=5",
+    "titleEn": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks - The Lufkin Daily News",
+    "titleAr": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks - The Lufkin Daily News",
+    "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOeEtmUTZ2aWdlZWJRb2RDdjgxcWRnQnhQUFlTY2dYcnFaeEpYdzIzRnJNR3Q4TUlWcXlYMHBqdmdtdlpBajNqQXU3cTVTWHdCNjJSOUxRTktVOFNVRTJNZnpQZllqc01NckxrYl8tVzJ3Y2pURXRsX0dTNFd3azdEOWZHc29nVHlZTG0yeERuV2xkTUZKbUtaaHJ1RlpWdDRIWm5wRUZRLW5ZcVdIVzBNOWJvQ2RGX25EaXRqS2pGWHc2cVFIOHkyUUNJb1RJUVB0LWpJckl3UVJQZUs2cFFsTFhuMjc0eG1FbXk2NExqTkhxTEdfcXpqTTEtblZTOWMxTW04?oc=5",
     "source": "Reuters (Google News)",
-    "pubDate": 1797453256000,
-    "summaryEn": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria Reuters",
-    "summaryAr": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria Reuters",
+    "pubDate": 1797453145000,
+    "summaryEn": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks The Lufkin Daily News",
+    "summaryAr": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks The Lufkin Daily News",
     "tags": [
       {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
+        "textEn": "MARITIME",
+        "textAr": "ملاحة بحرية",
+        "class": "tag-urgent"
       }
     ]
   },
   {
-    "titleEn": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say - Reuters",
-    "titleAr": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLTRKeWxZenBHZDVzMmVqeVBXYlVfcllqUkJOVnF4bDBRcFY3Vy1yQ1BPSjlXN1lSVmp6OGU4cTNtVGtaN0hnZGswczU3UEtnTmlDLWV2MzdoS1c2OUJFc3F0bTNCLVJzdGlNOFRiYURrWVRLbFhXRjdkOUJPLVpKSU9nZC01VjZ6VUtIeElHbmlBc01yWTVyNjFvcVZERV8yNGZ1V3h3MUJaRDdVQm5STmU1OVUwbmZxUjJpN0h0SQ?oc=5",
+    "titleEn": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks - Euronext Markets: Real-time Stock Market Data | live",
+    "titleAr": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks - Euronext Markets: Real-time Stock Market Data | live",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMEJuTXozUms4RUwzSzJHOVFpVHZpb2lqUXdQaFk1SVR1bWZLQjdPZzdfVzlseTdjNnByTnVBRHM3MDNKd1hFNmo4dFkyanhNa3VqZklwV1ZPOGdZa3Noc294VVlfWDlwZERweGgyRTVYN212UERubndaSVVkbUQ4Um1JR2VTa3pHd3RuYmlpN0lGdHpDb1VXRTBULU1qMEtBTnd1Qlc3VkJmVEFxamxrTVp5VEU?oc=5",
     "source": "Reuters (Google News)",
-    "pubDate": 1797452242000,
-    "summaryEn": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say Reuters",
-    "summaryAr": "Two oil tankers hit by drones near Iraq's Basra port, third targeted further offshore, sources say Reuters",
+    "pubDate": 1797452099000,
+    "summaryEn": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks Euronext Markets: Real-time Stock Market Data | live",
+    "summaryAr": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks Euronext Markets: Real-time Stock Market Data | live",
     "tags": [
       {
         "textEn": "MARITIME",
@@ -311,22 +519,6 @@
     "pubDate": 1797445718000,
     "summaryEn": "Oil climbs over 3% on surprise US crude draw, Middle East tanker attacks Yahoo Finance",
     "summaryAr": "Oil climbs over 3% on surprise US crude draw, Middle East tanker attacks Yahoo Finance",
-    "tags": [
-      {
-        "textEn": "MARITIME",
-        "textAr": "ملاحة بحرية",
-        "class": "tag-urgent"
-      }
-    ]
-  },
-  {
-    "titleEn": "Oil climbs over 3% on surprise US crude draw, Middle East tanker attacks - Euronext Markets: Real-time Stock Market Data | live",
-    "titleAr": "Oil climbs over 3% on surprise US crude draw, Middle East tanker attacks - Euronext Markets: Real-time Stock Market Data | live",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUkduRjkyOXlhSE1fQTRBbVF2TzRkRHF3ZTlOYm5hWFRuQ0VTQ3l1TDJCZlFjMVBSUmxkYXBvZkJKSmtWNlBPLTFCaTAtOUxsRnpwSHBVNFZWOUNLR054Y0pNWlBLUnJTaTFhVXpKU25wT01xbE56Z0tHYUh4LUtHaWRtMUQtNk5QV2pOVlA4NUQydmo4Ni1OcjA1cTd5S1BhUUV3UzJCX0tZdmNkNGN4OA?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797445718000,
-    "summaryEn": "Oil climbs over 3% on surprise US crude draw, Middle East tanker attacks Euronext Markets: Real-time Stock Market Data | live",
-    "summaryAr": "Oil climbs over 3% on surprise US crude draw, Middle East tanker attacks Euronext Markets: Real-time Stock Market Data | live",
     "tags": [
       {
         "textEn": "MARITIME",
@@ -519,198 +711,6 @@
     "pubDate": 1797416642000,
     "summaryEn": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability i…",
     "summaryAr": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability i…",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Middle East Crude-Benchmarks' discounts widen ahead of SOMO tender - TradingView",
-    "titleAr": "Middle East Crude-Benchmarks' discounts widen ahead of SOMO tender - TradingView",
-    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTWNkVXZzQmQ3N0JYUktWZnZPVHl3UV8tZkVpRXVkdnVhQXViSERVczZHOVhKR1NFMTNSdnpxa3lBS2FWLU1Oak01YnFTUGlxTjhWU2dCOGV0ZE04X0sybWlQeTV4VW9IRGJNUHd2NlRiTlpibEk2MlpETEFIdm1XVUU3V3VIRGotXzVkQ3JpZlNVSWlLVUwwS0pGWHhXY3pseG9kWVl3djZhaFdEbmJPSGxxNjhIZEgyLXVacUp2QnUyVXc2MzNkMl8yMkZZRW93Z3pZYU9IVDJZMTB0Q3dxYVQwa1hzUTk5Qnc?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797413687000,
-    "summaryEn": "Middle East Crude-Benchmarks' discounts widen ahead of SOMO tender TradingView",
-    "summaryAr": "Middle East Crude-Benchmarks' discounts widen ahead of SOMO tender TradingView",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-    "titleAr": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-    "link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-    "source": "BleepingComputer",
-    "pubDate": 1797409754000,
-    "summaryEn": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
-    "summaryAr": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
-    "tags": [
-      {
-        "textEn": "RANSOMWARE",
-        "textAr": "برمجيات الفدية",
-        "class": "tag-urgent"
-      }
-    ]
-  },
-  {
-    "titleEn": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
-    "titleAr": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
-    "link": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
-    "source": "The Hacker News",
-    "pubDate": 1797405249000,
-    "summaryEn": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper…",
-    "summaryAr": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper…",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Clashes erupt in Beirut amid Hezbollah crackdown threat",
-    "titleAr": "Clashes erupt in Beirut amid Hezbollah crackdown threat",
-    "link": "https://www.bbc.co.uk/news/videos/cwkgr51gxm90o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Middle East",
-    "pubDate": 1797401598000,
-    "summaryEn": "As the government in Lebanon vows to disarm Hezbollah, the militia and political party has been mobilising its supporters, sparking street protests in the capital, Beirut.",
-    "summaryAr": "As the government in Lebanon vows to disarm Hezbollah, the militia and political party has been mobilising its supporters, sparking street protests in the capital, Beirut.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
-    "titleAr": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
-    "link": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Middle East",
-    "pubDate": 1797401353000,
-    "summaryEn": "At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.",
-    "summaryAr": "At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-    "titleAr": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-    "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-    "source": "The Hacker News",
-    "pubDate": 1797400008000,
-    "summaryEn": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploit…",
-    "summaryAr": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploit…",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Japan's November oil import price in yen hits record as Iran war drags on - Reuters",
-    "titleAr": "Japan's November oil import price in yen hits record as Iran war drags on - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMDMtczZTVlgxSmVUWXdHejJjdEFuNnBaNDZjeXM4OUc0NmtHX1lhWDRaOUVSNXNQNFRLNkY0Y25tS2lrQlB2VTlUZklvTTdTMDZmS05NNGpXTng3SFlKODhkcExBRzdORGdDWlpXTDgwc3pyRmF1ZXFONXlrbHU5SWJlYXk2TG04MXR0eVlzc1lmbW5QZk56a0EyY2ZoNHotNlN2SVBKNVI4MWVaQXBJWU55ODlndw?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797395409000,
-    "summaryEn": "Japan's November oil import price in yen hits record as Iran war drags on Reuters",
-    "summaryAr": "Japan's November oil import price in yen hits record as Iran war drags on Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks - Reuters",
-    "titleAr": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797386640000,
-    "summaryEn": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks Reuters",
-    "summaryAr": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks Reuters",
-    "tags": [
-      {
-        "textEn": "MARITIME",
-        "textAr": "ملاحة بحرية",
-        "class": "tag-urgent"
-      }
-    ]
-  },
-  {
-    "titleEn": "Middle East Oil Refineries Could Ramp Up Output in 40-60 Days From End of Crisis, Vitol Bahrain Says - EnergyNow.com",
-    "titleAr": "Middle East Oil Refineries Could Ramp Up Output in 40-60 Days From End of Crisis, Vitol Bahrain Says - EnergyNow.com",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUGVBN1EyZ0xKOURvRndfTkhLMkZWNW5seHVaNGNvWE9TV0dJa0hjQ05ZQzA3TGlpQWk0R2s1bnROQmVnamJ1YkFKM25sTGpIbmRldjRybW02YXlLMFcyNEs4VF9OYVBERUk2M3JLaEkwSGhKM244cTJ5WG5HNjRNTDU1eTQyZmd3TVhCZVczbWVreWd3WmJSS1IzRUl0VzUtYmxORER2U1pyQnJ2Z1F4UFhWRmlGWHdvZzRoRmpqeVZzdWNsaDdpTFBn?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797377070000,
-    "summaryEn": "Middle East Oil Refineries Could Ramp Up Output in 40-60 Days From End of Crisis, Vitol Bahrain Says EnergyNow.com",
-    "summaryAr": "Middle East Oil Refineries Could Ramp Up Output in 40-60 Days From End of Crisis, Vitol Bahrain Says EnergyNow.com",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
-    "titleAr": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
-    "link": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
-    "source": "Dark Reading",
-    "pubDate": 1797373640000,
-    "summaryEn": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.",
-    "summaryAr": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.",
-    "tags": [
-      {
-        "textEn": "RANSOMWARE",
-        "textAr": "برمجيات الفدية",
-        "class": "tag-urgent"
-      }
-    ]
-  },
-  {
-    "titleEn": "Iraq PM escalates crackdown on powerful Iran-backed militia - Reuters",
-    "titleAr": "Iraq PM escalates crackdown on powerful Iran-backed militia - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNT0ktSE5vWEtJNFFxN1dwTUFpZXVPLXZBMkkwRnQ3YzBGeTNOQ2tLLVMyeENONms0YUlBSVNyTnpjUWNZWG5XSWRrZG44MGVjUi1tZ2xITUxBd2ZPaC1TbVpmbE9wRWxvRjdXbFdybEZqWlVDNVFPZEZiTE9HQWNGMWJwSC1DM2NDX1lrbGFaTE8wRGd0RmpPLVJPV0VxSFJOd054NUdzU1VpNUpyaTJCcmg1VlB5NkY3NGg0?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797372806000,
-    "summaryEn": "Iraq PM escalates crackdown on powerful Iran-backed militia Reuters",
-    "summaryAr": "Iraq PM escalates crackdown on powerful Iran-backed militia Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Iran gas shortage hits industrial users as winter demand rises - Arab News",
-    "titleAr": "Iran gas shortage hits industrial users as winter demand rises - Arab News",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcTlsWmVRbWRZZm0xTEFCazRxSURYZG52LWFjY29RMlVka1ZHYVNmNjFQc2VZZWxGYkllTDg1YXJBRlVMRGwxUUdXcnd1TTRBdS1xSVFfX3ZLbUdQdndPTkJ4cFpncnltTkdxUVRBM1hTVVJoQnV1bURuNWNJcWlmTFVLYkM5TEFsSzlOdGtCTlBwRWktMm1yNEpFT25zUlFGQ2U3anFkTXhXRjg?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797366444000,
-    "summaryEn": "Iran gas shortage hits industrial users as winter demand rises Arab News",
-    "summaryAr": "Iran gas shortage hits industrial users as winter demand rises Arab News",
     "tags": [
       {
         "textEn": "INTEL",
