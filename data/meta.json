@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T21:39:28.570Z",
+  "generatedAt": "2026-12-19T23:05:24.537Z",
   "source": "pipeline",
   "counts": {
     "wire": 45,
@@ -24,7 +24,7 @@
     {
       "source": "Reuters (Google News)",
       "ok": true,
-      "items": 38,
+      "items": 40,
       "error": null
     },
     {
