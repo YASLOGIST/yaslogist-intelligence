@@ -2,10 +2,10 @@
   {
     "country": "Israel",
     "attacks": "22",
-    "previous": "3",
+    "previous": "4",
     "intensity": "Critical",
     "trend": "up",
-    "deltaPct": 633.3,
+    "deltaPct": 450,
     "class": "intensity-high"
   },
   {
@@ -19,7 +19,7 @@
   },
   {
     "country": "Lebanon",
-    "attacks": "6",
+    "attacks": "8",
     "previous": "0",
     "intensity": "High",
     "trend": "up",
@@ -28,11 +28,11 @@
   },
   {
     "country": "Syria",
-    "attacks": "2",
+    "attacks": "3",
     "previous": "1",
     "intensity": "Medium",
     "trend": "up",
-    "deltaPct": 100,
+    "deltaPct": 200,
     "class": "intensity-med"
   },
   {
