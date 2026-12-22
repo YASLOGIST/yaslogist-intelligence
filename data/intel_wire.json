@@ -1,5 +1,165 @@
 [
   {
+    "titleEn": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+    "titleAr": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+    "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+    "source": "The Hacker News",
+    "pubDate": 1797907180000,
+    "summaryEn": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE…",
+    "summaryAr": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE…",
+    "tags": [
+      {
+        "textEn": "ZERO-DAY",
+        "textAr": "يوم-الصفر",
+        "class": "tag-purple"
+      }
+    ]
+  },
+  {
+    "titleEn": "Oil holds steady as Middle East risks offset rising supply - Reuters",
+    "titleAr": "Oil holds steady as Middle East risks offset rising supply - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797906809000,
+    "summaryEn": "Oil holds steady as Middle East risks offset rising supply Reuters",
+    "summaryAr": "Oil holds steady as Middle East risks offset rising supply Reuters",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Eisenkot leaves for first meeting with President Trump",
+    "titleAr": "Eisenkot leaves for first meeting with President Trump",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1797906380000,
+    "summaryEn": "Israeli Prime Minister Gadi Eisenkot praised US President Donald Trump before departing for their first meeting.",
+    "summaryAr": "Israeli Prime Minister Gadi Eisenkot praised US President Donald Trump before departing for their first meeting.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Oil holds steady as Middle East risks offset rising supply - AOL.co.uk",
+    "titleAr": "Oil holds steady as Middle East risks offset rising supply - AOL.co.uk",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56eU5XbVV4ZGtxUEJSZkRsTTVRYURBMURnelpFUzZtbndfLWlWU0pTTWJ5OFo2NnppNm94bGZnb19ZM3ZVd3ZKeWNzREVGM2lOOGp3RFZVZUZybjZFODZFU3RJck1jN3h1ZEtiZFVhRXZXODEzWlZjZ3ktTElDZ2c?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797902820000,
+    "summaryEn": "Oil holds steady as Middle East risks offset rising supply AOL.co.uk",
+    "summaryAr": "Oil holds steady as Middle East risks offset rising supply AOL.co.uk",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Oil holds steady as Middle East risks offset rising supply - TradingView",
+    "titleAr": "Oil holds steady as Middle East risks offset rising supply - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUWpWMVpoVUVqaUtTREtDZFBNRnVtVC1sMkpFUHJlX3FvNktxN040VzcyU0xHc0tYd1VaQ1AtbV9TMzB4MVJFal8tc1Q0dmhpQnZIalBlRTZyLUhvdURUQkJSQlUwcTZNcy1Fd0Q4WjgxZ2s3bk92RUhEQXFMNFIwRkUzTEtGVWN4UkNrcE1ZOWNGdHlWS2xPNzZpMkdlYTNIZUpHZ1ltZ2xVN0VyYm5CV0tHUThXQW51c2J4ckhRSlcyVHZYc0hn?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797902580000,
+    "summaryEn": "Oil holds steady as Middle East risks offset rising supply TradingView",
+    "summaryAr": "Oil holds steady as Middle East risks offset rising supply TradingView",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Sirens sound as Kuwait comes under Iranian attack",
+    "titleAr": "Sirens sound as Kuwait comes under Iranian attack",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1797898807000,
+    "summaryEn": "Sirens sounded across Kuwait City as the military responded to missile and drone threats.",
+    "summaryAr": "Sirens sounded across Kuwait City as the military responded to missile and drone threats.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Israeli settlers burn car, destroy Palestinian home in West Bank - Reuters",
+    "titleAr": "Israeli settlers burn car, destroy Palestinian home in West Bank - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mQjFqeG1oWlFFMGxESzVGVUh0cUc1MF93U3VvYzJ4SnpKSFhTY0VsR2gzSjR5a2tnS242dW5YbzZYcWZ1Ui1uYWxqdzNDdFRyM2ZKb28zT0FmNEVzcy1PZ3V4Zy1MQTg?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797898782000,
+    "summaryEn": "Israeli settlers burn car, destroy Palestinian home in West Bank Reuters",
+    "summaryAr": "Israeli settlers burn car, destroy Palestinian home in West Bank Reuters",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+    "titleAr": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1797897600000,
+    "summaryEn": "IRGC says it targeted Patriot missiles at Kuwait air base as Iraq condemns deadly drone strike south of Baghdad.",
+    "summaryAr": "IRGC says it targeted Patriot missiles at Kuwait air base as Iraq condemns deadly drone strike south of Baghdad.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Iraq condemns drone strike amid suspicion of assassination",
+    "titleAr": "Iraq condemns drone strike amid suspicion of assassination",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1797896281000,
+    "summaryEn": "Kataib Hezbollah has blamed the ‘Zionist-American enemy’ for a drone strike on a vehicle in southern Iraq.",
+    "summaryAr": "Kataib Hezbollah has blamed the ‘Zionist-American enemy’ for a drone strike on a vehicle in southern Iraq.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Iraq orders probe after ‘flagrant violation’ drone strike kills four",
+    "titleAr": "Iraq orders probe after ‘flagrant violation’ drone strike kills four",
+    "link": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1797896131000,
+    "summaryEn": "Iraq's PM al-Zaidi called the attack a 'flagrant violation' of international law and ordered an immediate investigation.",
+    "summaryAr": "Iraq's PM al-Zaidi called the attack a 'flagrant violation' of international law and ordered an immediate investigation.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
     "titleEn": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
     "titleAr": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
     "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
@@ -64,22 +224,6 @@
     ]
   },
   {
-    "titleEn": "US issues travel restrictions on four members of UK-based Palestine Action",
-    "titleAr": "US issues travel restrictions on four members of UK-based Palestine Action",
-    "link": "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1797883250000,
-    "summaryEn": "Cofounder accuses US government of seeking to influence UK appeal of members of pro-Palestine group.",
-    "summaryAr": "Cofounder accuses US government of seeking to influence UK appeal of members of pro-Palestine group.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
     "titleEn": "UN official says Lebanon needs international support as UNIFIL mandate set to end - Reuters",
     "titleAr": "UN official says Lebanon needs international support as UNIFIL mandate set to end - Reuters",
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWWhieF80Tm1yaWtqYzFuYmhSTzBIU0s0dF83QTd1SkN2SkFnN0JOUFhXTE9sQU14Wlc2bGVCWHVoT0JXZllsVWVMaVhvS3RPdW8tX0Y0Q0NEY0tCNm1VZ1hCb3laQ1FCZzd1R3BZU19hZjFuaVBRVV8wTWtkVkQ0dHZCN29TQXJXVjdJb2stY2pkU191cG50VFlydHcxSDFZUXRlV29XNW5zZXJ1VEtrRF8zNk1XZWczQ2dhYTk3TVZNVG0wanpBSg?oc=5",
@@ -128,22 +272,6 @@
     ]
   },
   {
-    "titleEn": "Will Benjamin Netanyahu be able to make a comeback?",
-    "titleAr": "Will Benjamin Netanyahu be able to make a comeback?",
-    "link": "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1797878477000,
-    "summaryEn": "Israel’s former prime minister calls on supporters to demonstrate.",
-    "summaryAr": "Israel’s former prime minister calls on supporters to demonstrate.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
     "titleEn": "Board of Peace says Gaza demilitarisation has chance to succeed after Eisenkot meeting - Reuters",
     "titleAr": "Board of Peace says Gaza demilitarisation has chance to succeed after Eisenkot meeting - Reuters",
     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYnczV2Vla1hhdXlaNzQ3X0E4X2FoSV9pd180NVhvVDJfeEg4MG9jU19RVVlnZ1hBUE53X2w4SFBYNXk3RTVPY0lzZ0ZTUWI2eXVEZE14MHhfM3ZXY01QZjVaZTJkUzV5MHNYTzRnWGtURUJqSDBNX0FrUkQ3VWh0MHNmSnMyRUdnX1VCNnE3ZUZURnQ0MmRLUjRtdGxEMHZxRkR6ZUx1cFJwRWVHVEx0RlJaYy13Q25qYlRCcnNKYXAxbHBISDVacXg5N2FrN2c?oc=5",
@@ -151,22 +279,6 @@
     "pubDate": 1797878062000,
     "summaryEn": "Board of Peace says Gaza demilitarisation has chance to succeed after Eisenkot meeting Reuters",
     "summaryAr": "Board of Peace says Gaza demilitarisation has chance to succeed after Eisenkot meeting Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
-    "titleAr": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
-    "link": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1797877581000,
-    "summaryEn": "US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran.",
-    "summaryAr": "US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran.",
     "tags": [
       {
         "textEn": "INTEL",
@@ -224,38 +336,6 @@
     ]
   },
   {
-    "titleEn": "Jerusalem Daily: Israeli teens chant ‘Death to Arabs’ outside pharmacy",
-    "titleAr": "Jerusalem Daily: Israeli teens chant ‘Death to Arabs’ outside pharmacy",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/jerusalem-daily-israeli-teens-chant-death-to-arabs-outside-pharmacy?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1797871869000,
-    "summaryEn": "Pro-Netanyahu protests target Palestinian citizens of Israel, while Israeli forces continue raids in the West Bank.",
-    "summaryAr": "Pro-Netanyahu protests target Palestinian citizens of Israel, while Israeli forces continue raids in the West Bank.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "France’s foreign minister briefly visits Gaza",
-    "titleAr": "France’s foreign minister briefly visits Gaza",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1797871673000,
-    "summaryEn": "The French foreign minister visited Gaza alongside a convoy of seven trucks delivering aid to Palestinian families.",
-    "summaryAr": "The French foreign minister visited Gaza alongside a convoy of seven trucks delivering aid to Palestinian families.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
     "titleEn": "Israeli shells hit UN warehouse in Gaza killing three, Gaza civil defence says - Reuters",
     "titleAr": "Israeli shells hit UN warehouse in Gaza killing three, Gaza civil defence says - Reuters",
     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeGhqTHZucTU5V2RLX0dxSU1IXzdHZWwtVGJsX1ptbDFKMWVrOG1UZXg2b2ZEdUNjQmE5Vk42LTZ3QllHZmQ1dzg4bkUxU3VwSjJUWUZlM0JkaXQ2VFpWeWdNcGwwbm0tRDNOeWRCREtYai1iMDJzenBZaW1aUG52UlZCSzFMZzBUaWQ1bXFXX0JuMXE1Wl93d0UtUnlrWHBuZTVKOVRRR1RkdTBIa2Uxei1TSGdMVTJwUm9WQjV0NkV4cnBDd0JF?oc=5",
@@ -263,54 +343,6 @@
     "pubDate": 1797871199000,
     "summaryEn": "Israeli shells hit UN warehouse in Gaza killing three, Gaza civil defence says Reuters",
     "summaryAr": "Israeli shells hit UN warehouse in Gaza killing three, Gaza civil defence says Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Netanyahu says Israel must strike Iran ‘with or without the US’",
-    "titleAr": "Netanyahu says Israel must strike Iran ‘with or without the US’",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1797869283000,
-    "summaryEn": "Former Israeli PM Benjamin Netanyahu is urging a strike on Iran ‘with or without US support’.",
-    "summaryAr": "Former Israeli PM Benjamin Netanyahu is urging a strike on Iran ‘with or without US support’.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "At least three killed after Israel shells UNRWA building in Gaza",
-    "titleAr": "At least three killed after Israel shells UNRWA building in Gaza",
-    "link": "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1797868881000,
-    "summaryEn": "A child was among those killed in the attack on the warehouse, which was being used to shelter displaced Palestinians.",
-    "summaryAr": "A child was among those killed in the attack on the warehouse, which was being used to shelter displaced Palestinians.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Sudan drone attack kills more than 40 civilians, says MSF",
-    "titleAr": "Sudan drone attack kills more than 40 civilians, says MSF",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/sudan-drone-attack-kills-more-than-40-civilians-says-msf?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1797868092000,
-    "summaryEn": "Sudan drone attack kills more than 40 civilians, says MSF",
-    "summaryAr": "Sudan drone attack kills more than 40 civilians, says MSF",
     "tags": [
       {
         "textEn": "INTEL",
@@ -336,6 +368,22 @@
     ]
   },
   {
+    "titleEn": "Oil prices stable as caution remains over Middle East backdrop - The Lufkin Daily News",
+    "titleAr": "Oil prices stable as caution remains over Middle East backdrop - The Lufkin Daily News",
+    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQdnlmalRqbnZYaEFXSTFJUEhXcVZrRVhCRGJKdm5DWXRVZnNGRU5HOGxSTXhOckgyWVZCdUpDbThUZkNIX1FQTzdGNVh6cXZRMFJBSV9HWk55RHF2WkVLVVB2OEVXVE5QUHo1NXV1c2RfMER4akFLUnB4eGF2NEJJQmVIa3d6amdiUVZfWUxfUTJLUldzY29QeWVuRTk2SE10RHBTR1NkaGtzTEF1V3RFbWk3eGdmblBoREh0V1R1OXcwMm1vT28xbTJYYmxEZVFxQnNjU3hZN2lFSFNSclZkUjk3Y2RlTG1jLUpHQnVXYnR5NWtX?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797856950000,
+    "summaryEn": "Oil prices stable as caution remains over Middle East backdrop The Lufkin Daily News",
+    "summaryAr": "Oil prices stable as caution remains over Middle East backdrop The Lufkin Daily News",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
     "titleEn": "Middle East Oil Price War Heralds Post-Conflict Glut: Bousso - EnergyNow.com",
     "titleAr": "Middle East Oil Price War Heralds Post-Conflict Glut: Bousso - EnergyNow.com",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdDAtNEN2TjAzSWowV2NvODJVTC1rZS1WYUVXU3NvVXpOb2F6T3oxTW14TDFJeG9sakNkSkNHR0FUdXVyM3FTZzQ3VU1SVXJhbHNOOF82V012Qk9XYUF3MS1CREdtWnZVNjU5MUszdTN1WXhpUGkyVk14QUtsZlAxc2RBSVlPQVVfUURWRzFFaWhYcHAy?oc=5",
@@ -348,6 +396,22 @@
         "textEn": "INTEL",
         "textAr": "استخبارات",
         "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "UKMTO says tanker struck by projectile north of Oman's Sohar - Middle East Eye",
+    "titleAr": "UKMTO says tanker struck by projectile north of Oman's Sohar - Middle East Eye",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSHc2Vm54LXlLUUhzV0RZSlJMRU5OSUdfMmpueGxEWjNSWFFab3d4SWdhaDI3UGlUclpQSm84RDRCQjJiMHlEeHZKNlRpbndPNEhHQUM1VVFKR2J0Y0wya1NqOG43SEJqTElTeEVfMTJkbDMyTk9tMy0wVlJrdktrLVhVTGFzVkd3YnJJbFRvZERzMGpoU2NWN0FCbDBDU29ha2t5OERhNjRuVmJaOUJn?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797855420000,
+    "summaryEn": "UKMTO says tanker struck by projectile north of Oman's Sohar Middle East Eye",
+    "summaryAr": "UKMTO says tanker struck by projectile north of Oman's Sohar Middle East Eye",
+    "tags": [
+      {
+        "textEn": "MARITIME",
+        "textAr": "ملاحة بحرية",
+        "class": "tag-urgent"
       }
     ]
   },
@@ -512,13 +576,13 @@
     ]
   },
   {
-    "titleEn": "Oil stable as caution remains over Middle East backdrop - WTVB",
-    "titleAr": "Oil stable as caution remains over Middle East backdrop - WTVB",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSjVFX2dPUWlKTGx5WEd0VGcxT1RudjNORUN1anBGV29jQk1zYWx4emQ0bzFGNGk2cl9Eb0tpV2dCYVZjcnhieHlEWFlnTm1PbF84Y1l4NjR2RWQ0Yk1adTh0Tnp0WFBXWVBZWExBSmVUcnU2T0NDYkRQSHg3UFpBZzdnT2xQdmplSmZienNlM1VmeXVzVFl1Sk5R?oc=5",
+    "titleEn": "Oil prices up as Middle East attacks stoke supply uncertainty - The Straits Times",
+    "titleAr": "Oil prices up as Middle East attacks stoke supply uncertainty - The Straits Times",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVjFab3Y3aC04ejRFekwzcDhhUTVPY2dPRU4xWEEzRXFWT3VVUUxIeWxSa2tHanNlSW8tVF9mRW5IdGdnb2pBd2RQYXpBRVB4ZmxsMXM4Snl6aXc2SEQyVklmeThhTjZlY2ctcDBubUNtQ1NqdTVtT25XTnRZRkZHUzZOVElKVmZOZ1kxTFpwVFNlMldxSmc5RDgtVEFsZkFk?oc=5",
     "source": "Reuters (Google News)",
-    "pubDate": 1797834411000,
-    "summaryEn": "Oil stable as caution remains over Middle East backdrop WTVB",
-    "summaryAr": "Oil stable as caution remains over Middle East backdrop WTVB",
+    "pubDate": 1797831600000,
+    "summaryEn": "Oil prices up as Middle East attacks stoke supply uncertainty The Straits Times",
+    "summaryAr": "Oil prices up as Middle East attacks stoke supply uncertainty The Straits Times",
     "tags": [
       {
         "textEn": "INTEL",
@@ -576,22 +640,6 @@
     ]
   },
   {
-    "titleEn": "Oil prices rise as Middle East attacks fuel supply disruption concerns - NST Online",
-    "titleAr": "Oil prices rise as Middle East attacks fuel supply disruption concerns - NST Online",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORkdsS1JJLUI2bGh4NFZPS0FxRWNfdWU1M01ySGx2eUtUT1lXQ1Q3UFp5SXRHbWx6Y0NxZEMxYW1zd2lpY05iVzZ0aUNmU0wxQXJxTkg4UkI5SV82RXQ5cFo2WW5TdFlXb094YmFzNVVMYVFuM21URnRLX2NNRU5VWVJyaW44cTNtbTIzWF9VZEE5QmRQVWcwVXBXVlNCSUhGX3dHcENrYVE5X1N3ckJxM0kzRUpTOE3SAbwBQVVfeXFMT243MFNxQXcydGIwWGJBNUIwVDMybWRZVlFUanJHakJJbjhpeGoybFJSX3pBblI3ZG9pM1RMR1pJSFgyNlV3QVNjQ3R1ZTVXSUNTZ3lUTXBnRXdnM3hqUEVLczcwWF9SdXlEcW1BWkJiNnYzU1dpQkk1cWx3R2w2UGZRTlpMbFVWOF9rRGhrQWZ5bGZDb3lYMlRsNWJqekpUaWJ1OWdpVnFLdlNnZEJBTk1QMDgwdE5USk53N0U?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797818186000,
-    "summaryEn": "Oil prices rise as Middle East attacks fuel supply disruption concerns NST Online",
-    "summaryAr": "Oil prices rise as Middle East attacks fuel supply disruption concerns NST Online",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
     "titleEn": "Oil prices rise on supply worries stoked by Middle East attacks - Durham Herald Sun",
     "titleAr": "Oil prices rise on supply worries stoked by Middle East attacks - Durham Herald Sun",
     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94VFBFeTRkWUhrTzk2Q3ROZHpGVVlZS0lkRG1nVHpyQ0M0SkNpWG9XVGQ4UTc5RTBaTEFpZlpVQ0RvUmxWRnFkN3NWNi1yVy1oa00zZmwtb09IeXB3ZHl3MmtQWlhiRzE1UjhrazVn?oc=5",
@@ -608,13 +656,13 @@
     ]
   },
   {
-    "titleEn": "Oil settles higher as Middle East attacks outweigh concerns about oversupply By Reuters - Investing.com",
-    "titleAr": "Oil settles higher as Middle East attacks outweigh concerns about oversupply By Reuters - Investing.com",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNR190TU5NNmYzQzgxNUhqaUpHQkUxa2RiWkNtM0VENi10UEF1aHUyUk1NaUtHX3lyOHpGQzZiTzNMaDlLRVZrdm1RQWJqaEppSlFqMDZOWnRxclV0cDNEcjB4WEgzcEN6aDZLUno2LVZvMGtKcVRQcHRVUkw4X0VWbnoxbVc5Z3VsaUo5dWNySlNrS3NoTFRBZnlqSWNPY3lvdVhmcU5IbjBWRTlIWWY5anRDaEFodUxJbFpN?oc=5",
+    "titleEn": "Oil prices up as Middle East attacks stoke supply uncertainty - Fresno Bee",
+    "titleAr": "Oil prices up as Middle East attacks stoke supply uncertainty - Fresno Bee",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0ya3ZfQUxmR1hFRXdma2tTa0NXOEFSR2NWRmhjUTc2dDFId2xiMVRPcEpFYVliWUtLcXdCd3hnMWNZeGRSTEhrQmcydEt2VEF5THdJMWhuOW9pekpPVlFEdU1nNlJEV0ZWMXUza0xNNDVvc3BzSXVsSjVubW40WEU?oc=5",
     "source": "Reuters (Google News)",
-    "pubDate": 1797816928000,
-    "summaryEn": "Oil settles higher as Middle East attacks outweigh concerns about oversupply By Reuters Investing.com",
-    "summaryAr": "Oil settles higher as Middle East attacks outweigh concerns about oversupply By Reuters Investing.com",
+    "pubDate": 1797816660000,
+    "summaryEn": "Oil prices up as Middle East attacks stoke supply uncertainty Fresno Bee",
+    "summaryAr": "Oil prices up as Middle East attacks stoke supply uncertainty Fresno Bee",
     "tags": [
       {
         "textEn": "INTEL",
@@ -624,13 +672,13 @@
     ]
   },
   {
-    "titleEn": "Oil prices up as Middle East attacks stoke supply uncertainty - Fresno Bee",
-    "titleAr": "Oil prices up as Middle East attacks stoke supply uncertainty - Fresno Bee",
-    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0ya3ZfQUxmR1hFRXdma2tTa0NXOEFSR2NWRmhjUTc2dDFId2xiMVRPcEpFYVliWUtLcXdCd3hnMWNZeGRSTEhrQmcydEt2VEF5THdJMWhuOW9pekpPVlFEdU1nNlJEV0ZWMXUza0xNNDVvc3BzSXVsSjVubW40WEU?oc=5",
+    "titleEn": "Oil prices up as Middle East attacks stoke supply uncertainty - Charlotte Observer",
+    "titleAr": "Oil prices up as Middle East attacks stoke supply uncertainty - Charlotte Observer",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdl9oSXNTeUJjR1pTcnNxWl91Y2YtNXJJNGxlUnpjUFZFenNMdmJZVUJpdWRtVUdOUGpoMG95TnNYb3d1ZkNUbzAtbmZ2N3VmS2QwRXNncThPNlJtN2w3NnYyczI0cVVkOGFSd053WnJKX3lvY2ZSZm9XYXRtRncwaTZkYmI4b2xGZnc?oc=5",
     "source": "Reuters (Google News)",
     "pubDate": 1797816660000,
-    "summaryEn": "Oil prices up as Middle East attacks stoke supply uncertainty Fresno Bee",
-    "summaryAr": "Oil prices up as Middle East attacks stoke supply uncertainty Fresno Bee",
+    "summaryEn": "Oil prices up as Middle East attacks stoke supply uncertainty Charlotte Observer",
+    "summaryAr": "Oil prices up as Middle East attacks stoke supply uncertainty Charlotte Observer",
     "tags": [
       {
         "textEn": "INTEL",
@@ -668,54 +716,6 @@
         "textEn": "MARITIME",
         "textAr": "ملاحة بحرية",
         "class": "tag-urgent"
-      }
-    ]
-  },
-  {
-    "titleEn": "Iraqi, Kurdish authorities strike international borders deal after tensions - Reuters",
-    "titleAr": "Iraqi, Kurdish authorities strike international borders deal after tensions - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaUMzOXhEdVE3RE1jWERHZWNTRGFoM3VXZ0tYbkNPX3dKUmU2OXU4WjdfN0lTSUQtam1FNks3c1h4N1piU1FFQXpYNTJxMFZSQnBpNDk2eEhaUUtzWUJ1SkVOVDlEZ3lNZmRUZFh4aUVMdmFvOG0tTFQ4ODhhMmp5ZWVBR0xBTTUzUlJ6MmhfMVNpVHJtaGQzd0lRanVjRHZWbUNWQVItdktjSXJJdkNPdlhJVDBfNm84LTktbGpFb3VzNXFN?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797787812000,
-    "summaryEn": "Iraqi, Kurdish authorities strike international borders deal after tensions Reuters",
-    "summaryAr": "Iraqi, Kurdish authorities strike international borders deal after tensions Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Hezbollah mounts largest anti-government rally yet in Beirut - Reuters",
-    "titleAr": "Hezbollah mounts largest anti-government rally yet in Beirut - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBueVJwT0FqcDZ6aUlybGhYamVyb09QclpBdkV1WlhpT3FDNUJHbm5MN2pJMVdPeFNGYVNGOXBCMGhmMlpvVlpZWmpCWWdiRWRab3NEcDJSNng3VFZhcXBjbG5ObFViakU?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797786747000,
-    "summaryEn": "Hezbollah mounts largest anti-government rally yet in Beirut Reuters",
-    "summaryAr": "Hezbollah mounts largest anti-government rally yet in Beirut Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-    "titleAr": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-    "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Middle East",
-    "pubDate": 1797783807000,
-    "summaryEn": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
-    "summaryAr": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
       }
     ]
   }
