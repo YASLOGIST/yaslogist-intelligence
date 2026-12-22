@@ -1,11 +1,11 @@
 [
   {
     "country": "Israel",
-    "attacks": "26",
+    "attacks": "25",
     "previous": "3",
     "intensity": "Critical",
     "trend": "up",
-    "deltaPct": 766.7,
+    "deltaPct": 733.3,
     "class": "intensity-high"
   },
   {
