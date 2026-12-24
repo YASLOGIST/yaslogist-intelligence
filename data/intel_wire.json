@@ -1,5 +1,101 @@
 [
   {
+    "titleEn": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
+    "titleAr": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798144239000,
+    "summaryEn": "Palestinians mark a muted Christmas Eve under occupation.",
+    "summaryAr": "Palestinians mark a muted Christmas Eve under occupation.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Oil steady as Iran fears ease; crude set for 40% annual gain - Reuters",
+    "titleAr": "Oil steady as Iran fears ease; crude set for 40% annual gain - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1798142513000,
+    "summaryEn": "Oil steady as Iran fears ease; crude set for 40% annual gain Reuters",
+    "summaryAr": "Oil steady as Iran fears ease; crude set for 40% annual gain Reuters",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq",
+    "titleAr": "Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq",
+    "link": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798140979000,
+    "summaryEn": "Iraqi army reports 'explosion' in Jurf al-Sakhar while security sources say Kataib Hezbollah members killed.",
+    "summaryAr": "Iraqi army reports 'explosion' in Jurf al-Sakhar while security sources say Kataib Hezbollah members killed.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
+    "titleAr": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
+    "link": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798137482000,
+    "summaryEn": "Prime Minister Nawaf Salam calls for stricter action against violent protesters after Christmas tree torched.",
+    "summaryAr": "Prime Minister Nawaf Salam calls for stricter action against violent protesters after Christmas tree torched.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
+    "titleAr": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
+    "link": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798135312000,
+    "summaryEn": "Sudan’s army says drones have attacked from Ethiopian territory, stoking fears of a wider regional conflict.",
+    "summaryAr": "Sudan’s army says drones have attacked from Ethiopian territory, stoking fears of a wider regional conflict.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Yemen’s children take on the burden of feeding families as war rages",
+    "titleAr": "Yemen’s children take on the burden of feeding families as war rages",
+    "link": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798133884000,
+    "summaryEn": "Yemen's war and economic struggles drive children into labour markets, becoming lifelines for their families.",
+    "summaryAr": "Yemen's war and economic struggles drive children into labour markets, becoming lifelines for their families.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
     "titleEn": "Two Indian crew missing after tankers struck off Oman coast",
     "titleAr": "Two Indian crew missing after tankers struck off Oman coast",
     "link": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
@@ -12,6 +108,22 @@
         "textEn": "MARITIME",
         "textAr": "ملاحة بحرية",
         "class": "tag-urgent"
+      }
+    ]
+  },
+  {
+    "titleEn": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+    "titleAr": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+    "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+    "source": "The Hacker News",
+    "pubDate": 1798128150000,
+    "summaryEn": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it…",
+    "summaryAr": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it…",
+    "tags": [
+      {
+        "textEn": "ZERO-DAY",
+        "textAr": "يوم-الصفر",
+        "class": "tag-purple"
       }
     ]
   },
@@ -64,22 +176,6 @@
     ]
   },
   {
-    "titleEn": "Hundreds of Palestinians gather in Bethlehem for Christmas Eve celebrations",
-    "titleAr": "Hundreds of Palestinians gather in Bethlehem for Christmas Eve celebrations",
-    "link": "https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798119354000,
-    "summaryEn": "Scouts march in city centre before arrival of Cardinal Pierbattista Pizzaballa, who is due to lead Midnight Mass.",
-    "summaryAr": "Scouts march in city centre before arrival of Cardinal Pierbattista Pizzaballa, who is due to lead Midnight Mass.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
     "titleEn": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
     "titleAr": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
     "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
@@ -96,54 +192,6 @@
     ]
   },
   {
-    "titleEn": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot",
-    "titleAr": "‘New wine in old bottles’: EU, Israel agree to reset ties under Eisenkot",
-    "link": "https://www.aljazeera.com/news/2026/12/24/eu-israel-reset-roadmap-what-to-know?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798117219000,
-    "summaryEn": "Relations between the European Union and Israel had deteriorated sharply under Netanyahu.",
-    "summaryAr": "Relations between the European Union and Israel had deteriorated sharply under Netanyahu.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Oil steadies as Trump eases Iran fears amid tanker attacks - Reuters",
-    "titleAr": "Oil steadies as Trump eases Iran fears amid tanker attacks - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1798114280000,
-    "summaryEn": "Oil steadies as Trump eases Iran fears amid tanker attacks Reuters",
-    "summaryAr": "Oil steadies as Trump eases Iran fears amid tanker attacks Reuters",
-    "tags": [
-      {
-        "textEn": "MARITIME",
-        "textAr": "ملاحة بحرية",
-        "class": "tag-urgent"
-      }
-    ]
-  },
-  {
-    "titleEn": "Turkiye begins transfer of Russian S-400 missile systems",
-    "titleAr": "Turkiye begins transfer of Russian S-400 missile systems",
-    "link": "https://www.aljazeera.com/news/2026/12/24/turkiye-begins-transfer-of-russian-s-400-missile-systems?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798112624000,
-    "summaryEn": "Ankara says the process of lifting US sanctions can take place once the transfer is completed.",
-    "summaryAr": "Ankara says the process of lifting US sanctions can take place once the transfer is completed.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
     "titleEn": "Oil market adapts to end 2026 in bearish mood as Middle East tensions ease - Reuters",
     "titleAr": "Oil market adapts to end 2026 in bearish mood as Middle East tensions ease - Reuters",
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCbmZRYWw0MmFuOUtoeXJvNGpWdnRRZEF3RjhscVMzZzE1UmthWlNDXzIwV0hwN2dEVjBRem5sd1ZjRHhzdHFYRHRTUTdNckQ5Mi1qZ1VibXprTC1fdFpPOFpFU2c4MkE?oc=5",
@@ -156,38 +204,6 @@
         "textEn": "APT",
         "textAr": "مجموعات متقدمة",
         "class": "tag-cyan"
-      }
-    ]
-  },
-  {
-    "titleEn": "Israeli strike kills two in Gaza as children’s hospital generator fails",
-    "titleAr": "Israeli strike kills two in Gaza as children’s hospital generator fails",
-    "link": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798109202000,
-    "summaryEn": "A Palestinian man and his wife were killed and their children injured in an Israeli strike, medical sources say.",
-    "summaryAr": "A Palestinian man and his wife were killed and their children injured in an Israeli strike, medical sources say.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "International Stabilisation Force to deploy in Gaza by February",
-    "titleAr": "International Stabilisation Force to deploy in Gaza by February",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/international-stabilisation-force-to-deploy-in-gaza-by-february?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798109062000,
-    "summaryEn": "International Stabilisation Force to deploy in Gaza by February",
-    "summaryAr": "International Stabilisation Force to deploy in Gaza by February",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
       }
     ]
   },
@@ -327,6 +343,22 @@
     "pubDate": 1798059831000,
     "summaryEn": "Iranian consul says Iraq drone attack victims targeted for their nationality Reuters",
     "summaryAr": "Iranian consul says Iraq drone attack victims targeted for their nationality Reuters",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran - Reuters",
+    "titleAr": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1798057257000,
+    "summaryEn": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran Reuters",
+    "summaryAr": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran Reuters",
     "tags": [
       {
         "textEn": "INTEL",
@@ -592,22 +624,6 @@
     ]
   },
   {
-    "titleEn": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran - Reuters",
-    "titleAr": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797991020000,
-    "summaryEn": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran Reuters",
-    "summaryAr": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
     "titleEn": "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters",
     "titleAr": "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa2RzdTZDWG50MlRZNURSSUQ1UlNuWWI4aEhjV0FJbFdnZ1pqSldJa3BxRHk0cGtuUV96WFY5T3pMOXFlTE1oYWxZMUFXRlBJZS1vNWpNUlJxOG13QXBWb2QxUzF6TEVrbldCN0N3VzRfSDJwb29jNmN0VlhHVjFWalBod0VDY3RJaE8tR21GMDNHNHZzRWdQM2g2RGJBOFlaNFRtUzRlUklqMW1KQlE?oc=5",
@@ -624,13 +640,13 @@
     ]
   },
   {
-    "titleEn": "Oil prices up more than 3% on escalating Middle East attacks, Money News - AsiaOne.com",
-    "titleAr": "Oil prices up more than 3% on escalating Middle East attacks, Money News - AsiaOne.com",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdFY1QW9CWHNuSi1WLVhFaHNTT0pFR2pHQVN0Rm9XTm9KRS1wdVBOdENkRVlUMktOVlVwbjNuUDdQNnh3cy1lRUZZa0U1OWxkV2xhMHhKMkg2eUFqcEw3M3pNZ21CUllrT2Z5SC0xTW9DNEx1U19vZXlMbWhLTElGbmFXVzI?oc=5",
+    "titleEn": "Trump greets Israel's Eisenkot before first face-to-face talks - Reuters",
+    "titleAr": "Trump greets Israel's Eisenkot before first face-to-face talks - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE90c20xZGNEdmhSRGYwOFlNOTVqWlRDLTh5QUN4cGZyWlUzakI3YUVSRGZ6bDNOb25wb2Z1b3cySXBseVM1bTBDaEhMaVRldXMyaDJFYjJaRGJKUEFWd1ZvS182V0NuRDVSZ3FMSDFTMERUSW5jaXBnNw?oc=5",
     "source": "Reuters (Google News)",
-    "pubDate": 1797985164000,
-    "summaryEn": "Oil prices up more than 3% on escalating Middle East attacks, Money News AsiaOne.com",
-    "summaryAr": "Oil prices up more than 3% on escalating Middle East attacks, Money News AsiaOne.com",
+    "pubDate": 1797982612000,
+    "summaryEn": "Trump greets Israel's Eisenkot before first face-to-face talks Reuters",
+    "summaryAr": "Trump greets Israel's Eisenkot before first face-to-face talks Reuters",
     "tags": [
       {
         "textEn": "INTEL",
@@ -640,13 +656,13 @@
     ]
   },
   {
-    "titleEn": "Trump greets Israel's Eisenkot before first face-to-face talks - Reuters",
-    "titleAr": "Trump greets Israel's Eisenkot before first face-to-face talks - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE90c20xZGNEdmhSRGYwOFlNOTVqWlRDLTh5QUN4cGZyWlUzakI3YUVSRGZ6bDNOb25wb2Z1b3cySXBseVM1bTBDaEhMaVRldXMyaDJFYjJaRGJKUEFWd1ZvS182V0NuRDVSZ3FMSDFTMERUSW5jaXBnNw?oc=5",
+    "titleEn": "Oil prices up more than 3% on escalating Middle East attacks - Virginia Business",
+    "titleAr": "Oil prices up more than 3% on escalating Middle East attacks - Virginia Business",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOX0RDZnIwcmN4X0R6Q2lWa3FZaUNMczRUeDNINzNFWEZvUHFPSGFTajNMLVoxZkZQd3hWUm5TUEprVVNKS01JR1lnM29ZOWdDS21xSEp1ck9kaUtIRVFrUFctN2NZQ01fNDJaa1ktZnBPTFpjV0g2dUNROVZ0eDQyc0M5QUpZMkViV2E4ekkzUWtPVU0?oc=5",
     "source": "Reuters (Google News)",
-    "pubDate": 1797982612000,
-    "summaryEn": "Trump greets Israel's Eisenkot before first face-to-face talks Reuters",
-    "summaryAr": "Trump greets Israel's Eisenkot before first face-to-face talks Reuters",
+    "pubDate": 1797980402000,
+    "summaryEn": "Oil prices up more than 3% on escalating Middle East attacks Virginia Business",
+    "summaryAr": "Oil prices up more than 3% on escalating Middle East attacks Virginia Business",
     "tags": [
       {
         "textEn": "INTEL",
@@ -695,22 +711,6 @@
     "pubDate": 1797975710000,
     "summaryEn": "US issues fresh security alert for Middle East, warns of possible attacks, flight cancellations Geo News",
     "summaryAr": "US issues fresh security alert for Middle East, warns of possible attacks, flight cancellations Geo News",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Oil prices up more than 3% on escalating Middle East attacks - AOL.com",
-    "titleAr": "Oil prices up more than 3% on escalating Middle East attacks - AOL.com",
-    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE02Qm40b3dOSjdic21JRWZ4cXpGRWx5MVZCazJ2bndscEEzUGhja1otay1pNXVBcWlIaEtqZDA1VzNlYm85WXJfRk1CYnRoWGV1Y2tIdmh5MC1sZFkwTm9hTEUtTlQ0amU1YjRiSEFFUVpPZzBsVHBvV3M2d1M?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797972802000,
-    "summaryEn": "Oil prices up more than 3% on escalating Middle East attacks AOL.com",
-    "summaryAr": "Oil prices up more than 3% on escalating Middle East attacks AOL.com",
     "tags": [
       {
         "textEn": "INTEL",
