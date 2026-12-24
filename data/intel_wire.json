@@ -1,5 +1,21 @@
 [
   {
+    "titleEn": "Two Indian crew missing after tankers struck off Oman coast",
+    "titleAr": "Two Indian crew missing after tankers struck off Oman coast",
+    "link": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798128251000,
+    "summaryEn": "Iran's military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday.",
+    "summaryAr": "Iran's military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday.",
+    "tags": [
+      {
+        "textEn": "MARITIME",
+        "textAr": "ملاحة بحرية",
+        "class": "tag-urgent"
+      }
+    ]
+  },
+  {
     "titleEn": "Three killed, seven injured in car explosion in Syria’s Damascus",
     "titleAr": "Three killed, seven injured in car explosion in Syria’s Damascus",
     "link": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
@@ -199,38 +215,6 @@
     "pubDate": 1798101936000,
     "summaryEn": "Hezbollah suspends Lebanon protests for Christmas holiday Reuters",
     "summaryAr": "Hezbollah suspends Lebanon protests for Christmas holiday Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "What’s an FP-7, Ukraine’s first locally produced ballistic missile?",
-    "titleAr": "What’s an FP-7, Ukraine’s first locally produced ballistic missile?",
-    "link": "https://www.aljazeera.com/news/2026/12/24/whats-an-fp-7-ukraines-first-indigenously-produced-ballistic-missile?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798100713000,
-    "summaryEn": "President Zelenskyy lauds Ukraine's FP-7 missile success as a pivotal advancement in the nation's defence capabilities.",
-    "summaryAr": "President Zelenskyy lauds Ukraine's FP-7 missile success as a pivotal advancement in the nation's defence capabilities.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Church vandalised ahead of Christmas in Syria",
-    "titleAr": "Church vandalised ahead of Christmas in Syria",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/church-vandalised-ahead-of-christmas-in-syria?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798100579000,
-    "summaryEn": "Church vandalised ahead of Christmas in Syria",
-    "summaryAr": "Church vandalised ahead of Christmas in Syria",
     "tags": [
       {
         "textEn": "INTEL",
@@ -631,6 +615,22 @@
     "pubDate": 1797987128000,
     "summaryEn": "Iran says attack that killed Iranians in Iraq will not go unanswered Reuters",
     "summaryAr": "Iran says attack that killed Iranians in Iraq will not go unanswered Reuters",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Oil prices up more than 3% on escalating Middle East attacks, Money News - AsiaOne.com",
+    "titleAr": "Oil prices up more than 3% on escalating Middle East attacks, Money News - AsiaOne.com",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdFY1QW9CWHNuSi1WLVhFaHNTT0pFR2pHQVN0Rm9XTm9KRS1wdVBOdENkRVlUMktOVlVwbjNuUDdQNnh3cy1lRUZZa0U1OWxkV2xhMHhKMkg2eUFqcEw3M3pNZ21CUllrT2Z5SC0xTW9DNEx1U19vZXlMbWhLTElGbmFXVzI?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797985164000,
+    "summaryEn": "Oil prices up more than 3% on escalating Middle East attacks, Money News AsiaOne.com",
+    "summaryAr": "Oil prices up more than 3% on escalating Middle East attacks, Money News AsiaOne.com",
     "tags": [
       {
         "textEn": "INTEL",
