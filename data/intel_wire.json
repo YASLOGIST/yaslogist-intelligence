@@ -1,12 +1,108 @@
 [
   {
-    "titleEn": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
-    "titleAr": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+    "titleEn": "‘He wants to tell stories again’: How reading sessions help Gaza children",
+    "titleAr": "‘He wants to tell stories again’: How reading sessions help Gaza children",
+    "link": "https://www.aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798093792000,
+    "summaryEn": "Gaza reading campaing gives children space to express themselves, reconnect with learning and find moments of joy.",
+    "summaryAr": "Gaza reading campaing gives children space to express themselves, reconnect with learning and find moments of joy.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+    "titleAr": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+    "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+    "source": "The Hacker News",
+    "pubDate": 1798091308000,
+    "summaryEn": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Expl…",
+    "summaryAr": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Expl…",
+    "tags": [
+      {
+        "textEn": "ZERO-DAY",
+        "textAr": "يوم-الصفر",
+        "class": "tag-purple"
+      }
+    ]
+  },
+  {
+    "titleEn": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+    "titleAr": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+    "link": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798091104000,
+    "summaryEn": "Trump calls the 48-hour truce a step towards peace and urges both sides to 'fully honour their commitments'.",
+    "summaryAr": "Trump calls the 48-hour truce a step towards peace and urges both sides to 'fully honour their commitments'.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+    "titleAr": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+    "link": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798087000000,
+    "summaryEn": "Houthis claim attacks on 3 energy sites in Saudi Arabia after strikes hit Sanaa, al-Jawf, Taiz, Saada, Ibb, Dhale, Lahj.",
+    "summaryAr": "Houthis claim attacks on 3 energy sites in Saudi Arabia after strikes hit Sanaa, al-Jawf, Taiz, Saada, Ibb, Dhale, Lahj.",
+    "tags": [
+      {
+        "textEn": "MARITIME",
+        "textAr": "ملاحة بحرية",
+        "class": "tag-urgent"
+      }
+    ]
+  },
+  {
+    "titleEn": "Finland shoots down flying object, probes suspected airspace violation",
+    "titleAr": "Finland shoots down flying object, probes suspected airspace violation",
+    "link": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798084017000,
+    "summaryEn": "Authorities launch probe into suspected territorial violation after shooting down a possible drone or missile.",
+    "summaryAr": "Authorities launch probe into suspected territorial violation after shooting down a possible drone or missile.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
+    "titleAr": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
+    "link": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798078217000,
+    "summaryEn": "Elon Musk's company says Ukraine violated contractual terms, but Kyiv says it was never told it misused the service.",
+    "summaryAr": "Elon Musk's company says Ukraine violated contractual terms, but Kyiv says it was never told it misused the service.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Iran war live: Saudi-led coalition says it downed Houthi missile, drones",
+    "titleAr": "Iran war live: Saudi-led coalition says it downed Houthi missile, drones",
     "link": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
     "source": "Al Jazeera",
     "pubDate": 1798070400000,
-    "summaryEn": "Saudi-led coalition downs four Houthi drones launched at Riyadh as Iran says four oil tankers hit sea mines in Hormuz.",
-    "summaryAr": "Saudi-led coalition downs four Houthi drones launched at Riyadh as Iran says four oil tankers hit sea mines in Hormuz.",
+    "summaryEn": "Saudi-led coalition says its forces down a Houthi missile and drones as the group claims attacks on three energy sites.",
+    "summaryAr": "Saudi-led coalition says its forces down a Houthi missile and drones as the group claims attacks on three energy sites.",
     "tags": [
       {
         "textEn": "MARITIME",
@@ -64,13 +160,13 @@
     ]
   },
   {
-    "titleEn": "International force to deploy to Gaza by February: Board of Peace official",
-    "titleAr": "International force to deploy to Gaza by February: Board of Peace official",
-    "link": "https://www.aljazeera.com/news/2026/12/23/international-force-to-deploy-to-gaza-by-february-board-of-peace-official?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798062193000,
-    "summaryEn": "Board of Peace senior adviser Gruenbaum says Hamas must demilitarise, diplomatic pathway has 'concrete timeline'.",
-    "summaryAr": "Board of Peace senior adviser Gruenbaum says Hamas must demilitarise, diplomatic pathway has 'concrete timeline'.",
+    "titleEn": "US “Ideas” on Iran’s Nuclear Work are at Odds With Tehran’s Demands, Senior Iranian Official Tells Reuters - EnergyNow",
+    "titleAr": "US “Ideas” on Iran’s Nuclear Work are at Odds With Tehran’s Demands, Senior Iranian Official Tells Reuters - EnergyNow",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSThkbmFUcGl0cWpUVEtvekJFUEJic0tGZEFxclc4SjRaVXhWOWRWZExEV1pTcHNDbGFhRzR1RnJxUlg5aDlFS2haYmxfbGlyQmxUX2o0SFJDQzg5TzRFb25FdDdkRU9MeTV1ejdlNFMxYXgteEtaWHpaTEk0d2tfVkQybG5vTG10WTlmZGRjaElYZW9LY29aYm5NVFgyckU5TXFRRlZ3d09fS3VCNTJRdXV6aG82TG5tRjlfeEFHZHl0RlhRemFZZDAwNA?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1798063448000,
+    "summaryEn": "US “Ideas” on Iran’s Nuclear Work are at Odds With Tehran’s Demands, Senior Iranian Official Tells Reuters EnergyNow",
+    "summaryAr": "US “Ideas” on Iran’s Nuclear Work are at Odds With Tehran’s Demands, Senior Iranian Official Tells Reuters EnergyNow",
     "tags": [
       {
         "textEn": "INTEL",
@@ -80,13 +176,13 @@
     ]
   },
   {
-    "titleEn": "Borrowing to eat: How Yemeni families are surviving on credit",
-    "titleAr": "Borrowing to eat: How Yemeni families are surviving on credit",
-    "link": "https://www.aljazeera.com/news/2026/12/23/borrowing-to-eat-how-yemeni-families-are-surviving-on-credit?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798061685000,
-    "summaryEn": "Grocery shop owners in Yemen grapple with unpaid debts, forcing tough choices between helping others and staying afloat.",
-    "summaryAr": "Grocery shop owners in Yemen grapple with unpaid debts, forcing tough choices between helping others and staying afloat.",
+    "titleEn": "Middle East Oil Refineries Could Ramp Up Output in 40-60 Days From End of Crisis, Vitol Bahrain Says - EnergyNow.com",
+    "titleAr": "Middle East Oil Refineries Could Ramp Up Output in 40-60 Days From End of Crisis, Vitol Bahrain Says - EnergyNow.com",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUGVBN1EyZ0xKOURvRndfTkhLMkZWNW5seHVaNGNvWE9TV0dJa0hjQ05ZQzA3TGlpQWk0R2s1bnROQmVnamJ1YkFKM25sTGpIbmRldjRybW02YXlLMFcyNEs4VF9OYVBERUk2M3JLaEkwSGhKM244cTJ5WG5HNjRNTDU1eTQyZmd3TVhCZVczbWVreWd3WmJSS1IzRUl0VzUtYmxORER2U1pyQnJ2Z1F4UFhWRmlGWHdvZzRoRmpqeVZzdWNsaDdpTFBn?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1798061554000,
+    "summaryEn": "Middle East Oil Refineries Could Ramp Up Output in 40-60 Days From End of Crisis, Vitol Bahrain Says EnergyNow.com",
+    "summaryAr": "Middle East Oil Refineries Could Ramp Up Output in 40-60 Days From End of Crisis, Vitol Bahrain Says EnergyNow.com",
     "tags": [
       {
         "textEn": "INTEL",
@@ -112,54 +208,6 @@
     ]
   },
   {
-    "titleEn": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
-    "titleAr": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798058707000,
-    "summaryEn": "Russia launched a series of ballistic missiles into Ukraine ahead of the 48-hour Christmas ceasefire",
-    "summaryAr": "Russia launched a series of ballistic missiles into Ukraine ahead of the 48-hour Christmas ceasefire",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
-    "titleAr": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
-    "link": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798058569000,
-    "summaryEn": "Canada summons Moscow's ambassador after a Russian drone hit a Canadian diplomatic residential building in Kyiv.",
-    "summaryAr": "Canada summons Moscow's ambassador after a Russian drone hit a Canadian diplomatic residential building in Kyiv.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Is Iran’s influence in the Middle East waning?",
-    "titleAr": "Is Iran’s influence in the Middle East waning?",
-    "link": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798057775000,
-    "summaryEn": "Drone strike near Baghdad kills commander of an Iran-aligned Iraqi armed group.",
-    "summaryAr": "Drone strike near Baghdad kills commander of an Iran-aligned Iraqi armed group.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
     "titleEn": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran - Reuters",
     "titleAr": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran - Reuters",
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
@@ -176,38 +224,6 @@
     ]
   },
   {
-    "titleEn": "‘Toyflation’ hits Christmas gift prices in US",
-    "titleAr": "‘Toyflation’ hits Christmas gift prices in US",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/toyflation-hits-christmas-gift-prices-in-us?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798056067000,
-    "summaryEn": "Toy prices in the US have risen 13% since the war on Iran began, driven by tariffs and higher shipping costs.",
-    "summaryAr": "Toy prices in the US have risen 13% since the war on Iran began, driven by tariffs and higher shipping costs.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
-    "titleAr": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
-    "link": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798055440000,
-    "summaryEn": "A security official tells Al Jazeera Iraq is unable to export oil as drone attacks escalate near the port of Basra.",
-    "summaryAr": "A security official tells Al Jazeera Iraq is unable to export oil as drone attacks escalate near the port of Basra.",
-    "tags": [
-      {
-        "textEn": "MARITIME",
-        "textAr": "ملاحة بحرية",
-        "class": "tag-urgent"
-      }
-    ]
-  },
-  {
     "titleEn": "Hezbollah condemns burning of Beirut Christmas tree - Reuters",
     "titleAr": "Hezbollah condemns burning of Beirut Christmas tree - Reuters",
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yNlgzMHBHbkNFNEhnU1ZqMl9pVmVMdXZFUUxXZjlWT2JIUWhaclRtSmFETVNzaUQ1VFFpWXE0VERjdU9FUFlfX3VPbHljM3BaaDc4enhjV2pwYmk0RHFWemp1eEpMSE0?oc=5",
@@ -215,38 +231,6 @@
     "pubDate": 1798054045000,
     "summaryEn": "Hezbollah condemns burning of Beirut Christmas tree Reuters",
     "summaryAr": "Hezbollah condemns burning of Beirut Christmas tree Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Six killed in South Africa by lightning strike during football match",
-    "titleAr": "Six killed in South Africa by lightning strike during football match",
-    "link": "https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798053588000,
-    "summaryEn": "The tragedy occurred at a sports ground in Raphahlelo village, in Limpopo province, northeast of Johannesburg.",
-    "summaryAr": "The tragedy occurred at a sports ground in Raphahlelo village, in Limpopo province, northeast of Johannesburg.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "The ‘Arab Hunt’: Palestinians targeted amid pro-Netanyahu protests",
-    "titleAr": "The ‘Arab Hunt’: Palestinians targeted amid pro-Netanyahu protests",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798053014000,
-    "summaryEn": "Palestinian citizens of Israel face racist attacks, threats and intimidation by pro-Netanyahu protesters.",
-    "summaryAr": "Palestinian citizens of Israel face racist attacks, threats and intimidation by pro-Netanyahu protesters.",
     "tags": [
       {
         "textEn": "INTEL",
@@ -320,22 +304,6 @@
     ]
   },
   {
-    "titleEn": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump - Reuters",
-    "titleAr": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORGZoQmR6cWJmVlZPaFZzaWFOa1VRREZYU2NVOGVSWHJpbGdLSFpzallGWmFpR2NkSWtoWUl0c20tckdOcEJIMC1KM0MzOXY5aEpHd0NUWXduQUI3cjdHdk5haXp1SXFBQ1hPWlEyU0JtbDhST25fM0N6NHVZNHIyZDM3RV83ZG5IWFBFelBNQ0FVVWdXYW4tWDRLbHVabGlmSEZId1J1NUpvMFplRUFubVBlVzhrQkk?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1798041257000,
-    "summaryEn": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump Reuters",
-    "summaryAr": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
     "titleEn": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
     "titleAr": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
     "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
@@ -396,6 +364,22 @@
         "textEn": "INTEL",
         "textAr": "استخبارات",
         "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Two oil tankers attacked off Iraq's Basra port - Middle East Eye",
+    "titleAr": "Two oil tankers attacked off Iraq's Basra port - Middle East Eye",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZnZrYXMzOU9jM2RTc3lBS3dfcGhib2JCTjdwaFhUOFR4X3RsYng2azZvMFM2a3FQd01fNzE4V3hNSXJTODFkQnF2NS1WWVJ1UjZ0ZTdZTXk5cU42ekF4VGYxdjduOTMzOVlTSTVlSW5JNUVaNkNUMm80ZnF5N055TV81WXQxZlVWbzFXNktldURVamlGdWtSYUQ0OGpGcUU?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1798034040000,
+    "summaryEn": "Two oil tankers attacked off Iraq's Basra port Middle East Eye",
+    "summaryAr": "Two oil tankers attacked off Iraq's Basra port Middle East Eye",
+    "tags": [
+      {
+        "textEn": "MARITIME",
+        "textAr": "ملاحة بحرية",
+        "class": "tag-urgent"
       }
     ]
   },
@@ -496,6 +480,22 @@
     ]
   },
   {
+    "titleEn": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump - Reuters",
+    "titleAr": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORGZoQmR6cWJmVlZPaFZzaWFOa1VRREZYU2NVOGVSWHJpbGdLSFpzallGWmFpR2NkSWtoWUl0c20tckdOcEJIMC1KM0MzOXY5aEpHd0NUWXduQUI3cjdHdk5haXp1SXFBQ1hPWlEyU0JtbDhST25fM0N6NHVZNHIyZDM3RV83ZG5IWFBFelBNQ0FVVWdXYW4tWDRLbHVabGlmSEZId1J1NUpvMFplRUFubVBlVzhrQkk?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1798005120000,
+    "summaryEn": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump Reuters",
+    "summaryAr": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump Reuters",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
     "titleEn": "Trump backs Israel against Hamas, expects Israeli pullback from Syria - Reuters",
     "titleAr": "Trump backs Israel against Hamas, expects Israeli pullback from Syria - Reuters",
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yVkFGc1hwNUNNR196SEtQdElfRnJlVmFlY0t6amdHVm5oLTVhLVg4VU4wQkZDT1FUZGF0UnFGQ0VvdXd3dkZOWkdGWXZBc3c0RzZoN1RUNTNDaHBueHNQeGNNTXhvVjA?oc=5",
@@ -503,6 +503,22 @@
     "pubDate": 1797999886000,
     "summaryEn": "Trump backs Israel against Hamas, expects Israeli pullback from Syria Reuters",
     "summaryAr": "Trump backs Israel against Hamas, expects Israeli pullback from Syria Reuters",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters",
+    "titleAr": "Iran says attack that killed Iranians in Iraq will not go unanswered - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa2RzdTZDWG50MlRZNURSSUQ1UlNuWWI4aEhjV0FJbFdnZ1pqSldJa3BxRHk0cGtuUV96WFY5T3pMOXFlTE1oYWxZMUFXRlBJZS1vNWpNUlJxOG13QXBWb2QxUzF6TEVrbldCN0N3VzRfSDJwb29jNmN0VlhHVjFWalBod0VDY3RJaE8tR21GMDNHNHZzRWdQM2g2RGJBOFlaNFRtUzRlUklqMW1KQlE?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797987128000,
+    "summaryEn": "Iran says attack that killed Iranians in Iraq will not go unanswered Reuters",
+    "summaryAr": "Iran says attack that killed Iranians in Iraq will not go unanswered Reuters",
     "tags": [
       {
         "textEn": "INTEL",
@@ -528,13 +544,13 @@
     ]
   },
   {
-    "titleEn": "Wall Street lower on AI worries, Middle East attacks push up oil prices - The Lufkin Daily News",
-    "titleAr": "Wall Street lower on AI worries, Middle East attacks push up oil prices - The Lufkin Daily News",
-    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTERpUEk4SHJ6aHZka0VDR2tDQ2d6cjViWkdwUUpMM1M0SVRDLTYtU3dzblZzQmNTNHpSbktNRmFKZUdGX1Y3Yl9kSlRBSWlNSUstQlNxYk5DQ2RmNzZBWVJLcFVDcjJvZU9HVmV1bnExWnZxd3F6cS13ZUd4di10THNiRXYyTFAyUktHRGdPRVhwaFRwSGlYZDIzcFpydUNDa05GV0k5a0lBTElPU2ctOWxPQzdnTTFMQTlhTEVBUnpWTVJWZkpwX0NGX2pBVlB5RGhDZzF1VHREbnhZSDlJbF9oUHZ0N1c2ZmxWWnE0NE1NMzlZekJCWE9HcFlpSTg?oc=5",
+    "titleEn": "Wall Street lower on AI worries, Middle East attacks push up oil prices - Reuters",
+    "titleAr": "Wall Street lower on AI worries, Middle East attacks push up oil prices - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5",
     "source": "Reuters (Google News)",
-    "pubDate": 1797977592000,
-    "summaryEn": "Wall Street lower on AI worries, Middle East attacks push up oil prices The Lufkin Daily News",
-    "summaryAr": "Wall Street lower on AI worries, Middle East attacks push up oil prices The Lufkin Daily News",
+    "pubDate": 1797978380000,
+    "summaryEn": "Wall Street lower on AI worries, Middle East attacks push up oil prices Reuters",
+    "summaryAr": "Wall Street lower on AI worries, Middle East attacks push up oil prices Reuters",
     "tags": [
       {
         "textEn": "INTEL",
@@ -544,13 +560,13 @@
     ]
   },
   {
-    "titleEn": "Wall Street lower on AI worries, Middle East attacks push up oil prices - Reuters",
-    "titleAr": "Wall Street lower on AI worries, Middle East attacks push up oil prices - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcVM3V3BVbUxUZ3VzVW1Pdm9lN2d1QTNScGdsVTFZajg0OHQ1R0lJWkJWTTNPZHptbGhkYXZnZzJXQjVmcVJsODNzRTVyUVpYNEZvUmotVk95VGI1dGxJUE52WWNwZ1NzbG1sM1hpQnNnMjl3amNMMnJ3VTQ2TXZrbXVjVQ?oc=5",
+    "titleEn": "Wall Street lower on AI worries, Middle East attacks push up oil prices - Yahoo Finance",
+    "titleAr": "Wall Street lower on AI worries, Middle East attacks push up oil prices - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQVgzLVF1VHV6Z1VJemJzbi0yVnVaWF91U0w3ME5ONjNLcE5WZHhSaC1hakY1NDJ2Zi1XdE9xall3NzNOX0I5cUxadEhpNFAzZ0tyTk84a2Exd2l4eVdPYUdEV1N0d1JpeE5vTFRJUWFpXzlobFB3T05uaUQzSVJBYW5qSW9tNDUyendqcHV6OVRCQTVfVkww?oc=5",
     "source": "Reuters (Google News)",
-    "pubDate": 1797976507000,
-    "summaryEn": "Wall Street lower on AI worries, Middle East attacks push up oil prices Reuters",
-    "summaryAr": "Wall Street lower on AI worries, Middle East attacks push up oil prices Reuters",
+    "pubDate": 1797976015000,
+    "summaryEn": "Wall Street lower on AI worries, Middle East attacks push up oil prices Yahoo Finance",
+    "summaryAr": "Wall Street lower on AI worries, Middle East attacks push up oil prices Yahoo Finance",
     "tags": [
       {
         "textEn": "INTEL",
@@ -576,45 +592,13 @@
     ]
   },
   {
-    "titleEn": "Oil prices up more than 3% on escalating Middle East attacks - Reuters",
-    "titleAr": "Oil prices up more than 3% on escalating Middle East attacks - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797972860000,
-    "summaryEn": "Oil prices up more than 3% on escalating Middle East attacks Reuters",
-    "summaryAr": "Oil prices up more than 3% on escalating Middle East attacks Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Oil prices up more than 3% on escalating Middle East attacks - Euronext Markets: Real-time Stock Market Data | live",
-    "titleAr": "Oil prices up more than 3% on escalating Middle East attacks - Euronext Markets: Real-time Stock Market Data | live",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbkMwdW1KbENFSUJBY2lvOFc5NkE2WURiLTFOU0VsZm1OZWN1WS1VZjYta1RvZ19fZHVLMi0wYzl3MTRhRGE5NlBvSWh1N190OEZkN2xBSWg0Z0ZZbGFxQUtpdkdickZFejhicHE4aTR4N1QtOWFRUVpyY0JudWxuWXVTcUdKYUp0NEVhbHVOVjNlZ1FxNHVV?oc=5",
+    "titleEn": "Oil prices up more than 3% on escalating Middle East attacks - AOL.com",
+    "titleAr": "Oil prices up more than 3% on escalating Middle East attacks - AOL.com",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE02Qm40b3dOSjdic21JRWZ4cXpGRWx5MVZCazJ2bndscEEzUGhja1otay1pNXVBcWlIaEtqZDA1VzNlYm85WXJfRk1CYnRoWGV1Y2tIdmh5MC1sZFkwTm9hTEUtTlQ0amU1YjRiSEFFUVpPZzBsVHBvV3M2d1M?oc=5",
     "source": "Reuters (Google News)",
     "pubDate": 1797972802000,
-    "summaryEn": "Oil prices up more than 3% on escalating Middle East attacks Euronext Markets: Real-time Stock Market Data | live",
-    "summaryAr": "Oil prices up more than 3% on escalating Middle East attacks Euronext Markets: Real-time Stock Market Data | live",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Stocks slide as AI sentiment falters again, Middle East attacks push up oil prices - The Lufkin Daily News",
-    "titleAr": "Stocks slide as AI sentiment falters again, Middle East attacks push up oil prices - The Lufkin Daily News",
-    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPbkU5TlJOV2dOYUdCR0F6Rm8zOGxXU2dYS2FaMmczakgtemtuMXpIcmQwd19ENXVsWU9FZ01yVlV1cmxlX1dWN3otZ1l6UDhVREhhWUNWQlpZcDNlMS1fV0NJSWhwV3NvQUp3OU0tS1RXRjZRRV9lQV9Zc3Fvel9UVkEyTVFfbzF1NXNELUJKYjlYTFVVMWFvZnBfOGdYZk01bGlnQUJ3ZnNEMGViUzVBaWZXQXV4bU14YzJ3VjV0ZzRYaGpIamJ6ZmJ6YldkR1JKQnpSa3dQR1o0RVJqQTNaN3otYkdsemVQLXRfSXQyUUdEX0gxNVFQNWpEbUUwWjF4VVpxLW40WHVXS1A0VWc?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797966450000,
-    "summaryEn": "Stocks slide as AI sentiment falters again, Middle East attacks push up oil prices The Lufkin Daily News",
-    "summaryAr": "Stocks slide as AI sentiment falters again, Middle East attacks push up oil prices The Lufkin Daily News",
+    "summaryEn": "Oil prices up more than 3% on escalating Middle East attacks AOL.com",
+    "summaryAr": "Oil prices up more than 3% on escalating Middle East attacks AOL.com",
     "tags": [
       {
         "textEn": "INTEL",
@@ -631,22 +615,6 @@
     "pubDate": 1797964901000,
     "summaryEn": "Escalation in Middle East Possible in Coming Days, Polish PM Says EnergyNow.com",
     "summaryAr": "Escalation in Middle East Possible in Coming Days, Polish PM Says EnergyNow.com",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Middle East Oil Refineries Could Ramp Up Output in 40-60 Days From End of Crisis, Vitol Bahrain Says - EnergyNow.com",
-    "titleAr": "Middle East Oil Refineries Could Ramp Up Output in 40-60 Days From End of Crisis, Vitol Bahrain Says - EnergyNow.com",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUGVBN1EyZ0xKOURvRndfTkhLMkZWNW5seHVaNGNvWE9TV0dJa0hjQ05ZQzA3TGlpQWk0R2s1bnROQmVnamJ1YkFKM25sTGpIbmRldjRybW02YXlLMFcyNEs4VF9OYVBERUk2M3JLaEkwSGhKM244cTJ5WG5HNjRNTDU1eTQyZmd3TVhCZVczbWVreWd3WmJSS1IzRUl0VzUtYmxORER2U1pyQnJ2Z1F4UFhWRmlGWHdvZzRoRmpqeVZzdWNsaDdpTFBn?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1797963487000,
-    "summaryEn": "Middle East Oil Refineries Could Ramp Up Output in 40-60 Days From End of Crisis, Vitol Bahrain Says EnergyNow.com",
-    "summaryAr": "Middle East Oil Refineries Could Ramp Up Output in 40-60 Days From End of Crisis, Vitol Bahrain Says EnergyNow.com",
     "tags": [
       {
         "textEn": "INTEL",
@@ -704,13 +672,45 @@
     ]
   },
   {
-    "titleEn": "Oil prices jump 3% on escalating Middle East attacks - CNA",
-    "titleAr": "Oil prices jump 3% on escalating Middle East attacks - CNA",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLUVweHAtOFN5cXBaTW5TYU9OamRjMU5adGhnQzNyZGFxNlZvLVUxZ2xBaEhjMDEyU1I3dmowd3ZCQ2l1MTV0RTRESndyWXlfUC1MbExpLXZLWl9lSnVPWnJ2aEJJY2hLMzlxQXZOME41ZFhBTlBmQi1FRThTWjZzRi0xN2VLV3ZPSm42Z3Z3Y0VzazJHR3ZkWndvZnZwdw?oc=5",
+    "titleEn": "Houthis and Yemen government trade blame after strike kills 17",
+    "titleAr": "Houthis and Yemen government trade blame after strike kills 17",
+    "link": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Middle East",
+    "pubDate": 1797959511000,
+    "summaryEn": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
+    "summaryAr": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
+    "tags": [
+      {
+        "textEn": "MARITIME",
+        "textAr": "ملاحة بحرية",
+        "class": "tag-urgent"
+      }
+    ]
+  },
+  {
+    "titleEn": "Oil prices jump 3% on escalating Middle East attacks - The Korea Times",
+    "titleAr": "Oil prices jump 3% on escalating Middle East attacks - The Korea Times",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVWZ0ZFRKNGM5aHN2Q3ZfeUhhU2NPMkFqbmVjTlp0WEcyZ2RHTS1ldWJYQ01kQ1ZQNmtiWlJ2cXJqU3pETU1qTllHOXZEQWcwYVpWWHhab3hDelZ1SEFOYjladm9WcUFETDFFZUFnU2V4WGp0dzhuenUwTi1mR0Judl9GaGFWdkxPSFpOTzhQNVMwbk9nWnBKNi1zWdIBoAFBVV95cUxQZzJBRHVVMmJNaXlNOFNOV2NVSVV6WU9idHBVcnIzdVJTZzBPRzJlNkZXcElNLVBzSlBYWlp2T0o0a243NkJfcXNpYkx3R0VtWmtJVXlrT3V6MWJOTFlTZ19NaVlYNl9rYkFvWUtGdVBuUzFhb3UycGhSNG1QelM4dWp1UXJFamtjY1Z4ZW5UaXZCNjhSdlRyX3RYUkRWb2tu?oc=5",
     "source": "Reuters (Google News)",
-    "pubDate": 1797959975000,
-    "summaryEn": "Oil prices jump 3% on escalating Middle East attacks CNA",
-    "summaryAr": "Oil prices jump 3% on escalating Middle East attacks CNA",
+    "pubDate": 1797957480000,
+    "summaryEn": "Oil prices jump 3% on escalating Middle East attacks The Korea Times",
+    "summaryAr": "Oil prices jump 3% on escalating Middle East attacks The Korea Times",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Oil prices up more than 3% on escalating Middle East attacks - Reuters",
+    "titleAr": "Oil prices up more than 3% on escalating Middle East attacks - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1797956178000,
+    "summaryEn": "Oil prices up more than 3% on escalating Middle East attacks Reuters",
+    "summaryAr": "Oil prices up more than 3% on escalating Middle East attacks Reuters",
     "tags": [
       {
         "textEn": "INTEL",
