@@ -1,5 +1,53 @@
 [
   {
+    "titleEn": "Peru landslide death toll climbs to 64 as rescue operations continue",
+    "titleAr": "Peru landslide death toll climbs to 64 as rescue operations continue",
+    "link": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798181702000,
+    "summaryEn": "The landslide is the second in as many weeks to strike the country, following heavy rains linked to El Nino phenomenon.",
+    "summaryAr": "The landslide is the second in as many weeks to strike the country, following heavy rains linked to El Nino phenomenon.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+    "titleAr": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+    "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+    "source": "The Hacker News",
+    "pubDate": 1798181614000,
+    "summaryEn": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, s…",
+    "summaryAr": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, s…",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
+    "titleAr": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
+    "link": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798181274000,
+    "summaryEn": "Nvidia chips have found their way into Iran despite a US ban on semiconductor sales to Tehran, the NY Times reports.",
+    "summaryAr": "Nvidia chips have found their way into Iran despite a US ban on semiconductor sales to Tehran, the NY Times reports.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
     "titleEn": "Israeli police disperse anti-government protest in Jerusalem - Reuters",
     "titleAr": "Israeli police disperse anti-government protest in Jerusalem - Reuters",
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0SVVDMEF5U1RScGZ6N005SzZqbjg5TjNjTndqdjlYNURWd09CcXBGT3Q3d2hoRUdlYklpeDQ0QkM0X2hyZmV5elNLV3BVMktCUm5PNS1UbVdDOFYwZzlFRzN3MGxRU00?oc=5",
@@ -48,70 +96,6 @@
     ]
   },
   {
-    "titleEn": "Gaza’s Christians mark fourth Christmas amid genocide",
-    "titleAr": "Gaza’s Christians mark fourth Christmas amid genocide",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798161547000,
-    "summaryEn": "Palestinian Christians gathered for Christmas Eve Mass, praying for peace as the four year long genocide continues.",
-    "summaryAr": "Palestinian Christians gathered for Christmas Eve Mass, praying for peace as the four year long genocide continues.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
-    "titleAr": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798156800000,
-    "summaryEn": "Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but the US calls the reports false.",
-    "summaryAr": "Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but the US calls the reports false.",
-    "tags": [
-      {
-        "textEn": "MARITIME",
-        "textAr": "ملاحة بحرية",
-        "class": "tag-urgent"
-      }
-    ]
-  },
-  {
-    "titleEn": "In call with Macron, Iranian president rejects cyberattack accusations",
-    "titleAr": "In call with Macron, Iranian president rejects cyberattack accusations",
-    "link": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798155420000,
-    "summaryEn": "French president urges Tehran to stop 'hostile actions' as Paris blames the IRGC for hacks on supermarket fridges.",
-    "summaryAr": "French president urges Tehran to stop 'hostile actions' as Paris blames the IRGC for hacks on supermarket fridges.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
-    "titleAr": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798144239000,
-    "summaryEn": "Palestinians mark a muted Christmas Eve under occupation.",
-    "summaryAr": "Palestinians mark a muted Christmas Eve under occupation.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
     "titleEn": "Oil steady as Iran fears ease; crude set for 40% annual gain - Reuters",
     "titleAr": "Oil steady as Iran fears ease; crude set for 40% annual gain - Reuters",
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
@@ -140,6 +124,22 @@
         "textEn": "ZERO-DAY",
         "textAr": "يوم-الصفر",
         "class": "tag-purple"
+      }
+    ]
+  },
+  {
+    "titleEn": "US Firm Powerus Wins $22.3 Million Contract to Protect Middle East Energy Infrastructure From Drones - EnergyNow.com",
+    "titleAr": "US Firm Powerus Wins $22.3 Million Contract to Protect Middle East Energy Infrastructure From Drones - EnergyNow.com",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdkEwbjNiZFB0T3dHOWluU2NNa001NzNUZ3lGS3NNbmFLWHdwejRUY2ZZdWJJU3pmVWlHd0VOUnd4NGZNOExha2RGUkJ6NzZtTlhzR1pUd1FQb0lCV2tIMlFMUkY4cnRHQmJmUXhWUHZ4YWNpRUVrQlZUcW9wNWYwYUJSdHpCMFRJeFFGMjBXY0ZPYmxfZ0R4c0FWWndtWVpoR3BlYnhCMndzNFBfQnBBcEVBRmw3M1JPLWJXNFlCTERPeU1MRlBFem1B?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1798127882000,
+    "summaryEn": "US Firm Powerus Wins $22.3 Million Contract to Protect Middle East Energy Infrastructure From Drones EnergyNow.com",
+    "summaryAr": "US Firm Powerus Wins $22.3 Million Contract to Protect Middle East Energy Infrastructure From Drones EnergyNow.com",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
       }
     ]
   },
@@ -256,6 +256,22 @@
     ]
   },
   {
+    "titleEn": "Oil Slides as Middle East Uncertainty Keeps Markets on Edge - EnergyNow.com",
+    "titleAr": "Oil Slides as Middle East Uncertainty Keeps Markets on Edge - EnergyNow.com",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYWMwWlJlWUVqWVcxYjY3eDRvdXVwdVlhbVByQWdWNnFqNDZkOEl6QXhaQTVzZUpCNlpVSmFUNzR3c09Uc3JOeVJDUXNLZWk5eVBobXB5RGtSRjJHUXlXTWpyaE55MzVNeXBPd0ZQVEFnbF9neFB1QXpsUW5ZTVMwYzhCa1NUZUs5ZXJUWFFOZi0zMFRi?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1798063378000,
+    "summaryEn": "Oil Slides as Middle East Uncertainty Keeps Markets on Edge EnergyNow.com",
+    "summaryAr": "Oil Slides as Middle East Uncertainty Keeps Markets on Edge EnergyNow.com",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
     "titleEn": "IMF Chief Georgieva Warns of ‘Much Worse Outcome’ if Middle East War Drags Into 2027 - EnergyNow.com",
     "titleAr": "IMF Chief Georgieva Warns of ‘Much Worse Outcome’ if Middle East War Drags Into 2027 - EnergyNow.com",
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZFZUQnloZ3llVFp2N0VWLUZ0OGZwQTh6dDl0dUFNbk9VQU5ZRVVhZ09xakdxMlhweTlCMlVmNGFqdEZ4SGRxclFSWHl6NDJBblFKX3VLRTQzSGlUWlNKaTA0RHkzQUd4TjlpVFhmeTUtUkU2NHMyaDM1YTBiTEt2QWU5bHQ3YmJVMl9SbmFlcmlJeXhXNm9JbllsRTZUS01ZdllfOGRyc0c3YnF0dENPS2VuRQ?oc=5",
@@ -295,22 +311,6 @@
     "pubDate": 1798059831000,
     "summaryEn": "Iranian consul says Iraq drone attack victims targeted for their nationality Reuters",
     "summaryAr": "Iranian consul says Iraq drone attack victims targeted for their nationality Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran - Reuters",
-    "titleAr": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1798057257000,
-    "summaryEn": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran Reuters",
-    "summaryAr": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran Reuters",
     "tags": [
       {
         "textEn": "INTEL",
@@ -368,22 +368,6 @@
     ]
   },
   {
-    "titleEn": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump - Reuters",
-    "titleAr": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORGZoQmR6cWJmVlZPaFZzaWFOa1VRREZYU2NVOGVSWHJpbGdLSFpzallGWmFpR2NkSWtoWUl0c20tckdOcEJIMC1KM0MzOXY5aEpHd0NUWXduQUI3cjdHdk5haXp1SXFBQ1hPWlEyU0JtbDhST25fM0N6NHVZNHIyZDM3RV83ZG5IWFBFelBNQ0FVVWdXYW4tWDRLbHVabGlmSEZId1J1NUpvMFplRUFubVBlVzhrQkk?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1798042995000,
-    "summaryEn": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump Reuters",
-    "summaryAr": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
     "titleEn": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
     "titleAr": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
     "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
@@ -416,13 +400,13 @@
     ]
   },
   {
-    "titleEn": "Israeli strikes kill five people in Gaza, health ministry says - Reuters",
-    "titleAr": "Israeli strikes kill five people in Gaza, health ministry says - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSkNiTVB6bUF0bjRXUVp2aXluREZqR2NpQ243Mk5ZRzl4aGxxOXZyWWZIQnRDV1pnQWsxZlJRTFItRFJUSzZnSHVudE9ZTFpSSWpXb1NkdV94eTBGZEgyTWZhZmFKMG4xNVdyOUVVdU1ja3M5V3FhY0tOUi1FVTV2cFo4dm5GYVVDa09vWnUxY0tSTVdTSVR3X2l0UXh3ckczeUREZHRKVlI5YWNLdFRBeHhR?oc=5",
+    "titleEn": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran - Reuters",
+    "titleAr": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
     "source": "Reuters (Google News)",
-    "pubDate": 1798036791000,
-    "summaryEn": "Israeli strikes kill five people in Gaza, health ministry says Reuters",
-    "summaryAr": "Israeli strikes kill five people in Gaza, health ministry says Reuters",
+    "pubDate": 1798039528000,
+    "summaryEn": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran Reuters",
+    "summaryAr": "Oil prices settle 3% lower after Trump rules out immediate military action against Iran Reuters",
     "tags": [
       {
         "textEn": "INTEL",
@@ -432,13 +416,13 @@
     ]
   },
   {
-    "titleEn": "Hezbollah steps up anti-government protests in Lebanon - Reuters",
-    "titleAr": "Hezbollah steps up anti-government protests in Lebanon - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZjAwMTE2MlNheDJJYmc1U0hvdU1xc2V3aHlCcURDLWJ1WXY0VGFrMkV0UjFKZFZvS2R2QTNQMEw3MlRzQ2pfR2R5cy1SdndSNUhzZU9saHRRQ3YweFAzaW1DZjVyU0IxelktNWZHeVliS2w2SkRmYVFhVE9LZ3FuNHF6d1JuX0lpYkYtVUdoSV9nM1pHZ3NGc2oxZWhmZEl4dFJKZ3JRb3I?oc=5",
+    "titleEn": "Israeli strikes kill five people in Gaza, health ministry says - Reuters",
+    "titleAr": "Israeli strikes kill five people in Gaza, health ministry says - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSkNiTVB6bUF0bjRXUVp2aXluREZqR2NpQ243Mk5ZRzl4aGxxOXZyWWZIQnRDV1pnQWsxZlJRTFItRFJUSzZnSHVudE9ZTFpSSWpXb1NkdV94eTBGZEgyTWZhZmFKMG4xNVdyOUVVdU1ja3M5V3FhY0tOUi1FVTV2cFo4dm5GYVVDa09vWnUxY0tSTVdTSVR3X2l0UXh3ckczeUREZHRKVlI5YWNLdFRBeHhR?oc=5",
     "source": "Reuters (Google News)",
-    "pubDate": 1798034646000,
-    "summaryEn": "Hezbollah steps up anti-government protests in Lebanon Reuters",
-    "summaryAr": "Hezbollah steps up anti-government protests in Lebanon Reuters",
+    "pubDate": 1798036791000,
+    "summaryEn": "Israeli strikes kill five people in Gaza, health ministry says Reuters",
+    "summaryAr": "Israeli strikes kill five people in Gaza, health ministry says Reuters",
     "tags": [
       {
         "textEn": "INTEL",
@@ -535,6 +519,22 @@
     "pubDate": 1798027200000,
     "summaryEn": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS C…",
     "summaryAr": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS C…",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Hezbollah steps up anti-government protests in Lebanon - Reuters",
+    "titleAr": "Hezbollah steps up anti-government protests in Lebanon - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZjAwMTE2MlNheDJJYmc1U0hvdU1xc2V3aHlCcURDLWJ1WXY0VGFrMkV0UjFKZFZvS2R2QTNQMEw3MlRzQ2pfR2R5cy1SdndSNUhzZU9saHRRQ3YweFAzaW1DZjVyU0IxelktNWZHeVliS2w2SkRmYVFhVE9LZ3FuNHF6d1JuX0lpYkYtVUdoSV9nM1pHZ3NGc2oxZWhmZEl4dFJKZ3JRb3I?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1798026882000,
+    "summaryEn": "Hezbollah steps up anti-government protests in Lebanon Reuters",
+    "summaryAr": "Hezbollah steps up anti-government protests in Lebanon Reuters",
     "tags": [
       {
         "textEn": "INTEL",
