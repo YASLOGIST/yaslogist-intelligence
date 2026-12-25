@@ -1,5 +1,117 @@
 [
   {
+    "titleEn": "Russia says ceasefire holding as both sides report thousands of violations",
+    "titleAr": "Russia says ceasefire holding as both sides report thousands of violations",
+    "link": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798205007000,
+    "summaryEn": "Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.",
+    "summaryAr": "Ukraine reports 4,000 kamikaze drones in 24 hours as Russia accuses Kyiv of over 3,000 Christmas truce violations.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Gaza’s widows: Between motherhood, trauma and endless responsibilities",
+    "titleAr": "Gaza’s widows: Between motherhood, trauma and endless responsibilities",
+    "link": "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798200358000,
+    "summaryEn": "Palestinian women who survived deadly Israeli attacks struggle to provide for children while also coping with trauma.",
+    "summaryAr": "Palestinian women who survived deadly Israeli attacks struggle to provide for children while also coping with trauma.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
+    "titleAr": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
+    "link": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798198377000,
+    "summaryEn": "Gaza's small Christian community prays for normal life as dozens gather at Holy Family Church amid Israeli attacks.",
+    "summaryAr": "Gaza's small Christian community prays for normal life as dozens gather at Holy Family Church amid Israeli attacks.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Anger after Israeli officers take selfie with unconscious Palestinian woman",
+    "titleAr": "Anger after Israeli officers take selfie with unconscious Palestinian woman",
+    "link": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798195044000,
+    "summaryEn": "A viral photo of Israeli border police officers with a slumped Palestinian woman renews scrutiny of abusive posts.",
+    "summaryAr": "A viral photo of Israeli border police officers with a slumped Palestinian woman renews scrutiny of abusive posts.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Israel finds its military most likely killed captive soldier in Gaza",
+    "titleAr": "Israel finds its military most likely killed captive soldier in Gaza",
+    "link": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798192446000,
+    "summaryEn": "Sergeant Tamir Nimrodi was killed on October 9, 2023, during indiscriminate bombing of Gaza by Israeli forces.",
+    "summaryAr": "Sergeant Tamir Nimrodi was killed on October 9, 2023, during indiscriminate bombing of Gaza by Israeli forces.",
+    "tags": [
+      {
+        "textEn": "APT",
+        "textAr": "مجموعات متقدمة",
+        "class": "tag-cyan"
+      }
+    ]
+  },
+  {
+    "titleEn": "The language of Jesus, on the lips of Syria’s children",
+    "titleAr": "The language of Jesus, on the lips of Syria’s children",
+    "link": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798190922000,
+    "summaryEn": "In Syria's mountains, Christians and Muslims are striving to keep their shared language alive.",
+    "summaryAr": "In Syria's mountains, Christians and Muslims are striving to keep their shared language alive.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Syrians celebrate Christmas amid instability",
+    "titleAr": "Syrians celebrate Christmas amid instability",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798189252000,
+    "summaryEn": "Christian Syrians celebrate Christmas in Damascus, hoping for peace and stability",
+    "summaryAr": "Christian Syrians celebrate Christmas in Damascus, hoping for peace and stability",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
     "titleEn": "Peru landslide death toll climbs to 64 as rescue operations continue",
     "titleAr": "Peru landslide death toll climbs to 64 as rescue operations continue",
     "link": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
@@ -64,38 +176,6 @@
     ]
   },
   {
-    "titleEn": "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
-    "titleAr": "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
-    "link": "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798168061000,
-    "summaryEn": "Eisenkot speaks separately to Democrat leadership, reiterates commitment to Trump's 20-point plan for Gaza.",
-    "summaryAr": "Eisenkot speaks separately to Democrat leadership, reiterates commitment to Trump's 20-point plan for Gaza.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Crowds block city entrances amid threat of protest at Arab lawmaker’s home",
-    "titleAr": "Crowds block city entrances amid threat of protest at Arab lawmaker’s home",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/crowds-block-city-entrances-amid-threat-of-protest-at-arab-lawmakers-home?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798166220000,
-    "summaryEn": "Crowds blocked entrances to the Israeli city of Taybeh after a protest was allegedly planned outside Ahmad Tibi's home.",
-    "summaryAr": "Crowds blocked entrances to the Israeli city of Taybeh after a protest was allegedly planned outside Ahmad Tibi's home.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
     "titleEn": "Oil steady as Iran fears ease; crude set for 40% annual gain - Reuters",
     "titleAr": "Oil steady as Iran fears ease; crude set for 40% annual gain - Reuters",
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
@@ -103,6 +183,38 @@
     "pubDate": 1798142513000,
     "summaryEn": "Oil steady as Iran fears ease; crude set for 40% annual gain Reuters",
     "summaryAr": "Oil steady as Iran fears ease; crude set for 40% annual gain Reuters",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Pentagon to Move Carrier to Middle East From Caribbean, Officials Say - EnergyNow.com",
+    "titleAr": "Pentagon to Move Carrier to Middle East From Caribbean, Officials Say - EnergyNow.com",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNUNpeEtweXR5czNHU2pBcjE2MV9GdjZaclZtdTdST2RtUnBNNUhjVGhiZFNXQUF2RkxyaE9HYTYzeVEyekw4TTVsU2NZdGVMb3NjdkNyc2pHZHFsLXFOQ1B1Mm8xTVhwMDZVWmJtVkd0V3hOUnJORF84OUhSalJoTlhFcTlPWjdidjFoUzBHWEZqejIyckcyOWxKcTJ2WEc2?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1798129172000,
+    "summaryEn": "Pentagon to Move Carrier to Middle East From Caribbean, Officials Say EnergyNow.com",
+    "summaryAr": "Pentagon to Move Carrier to Middle East From Caribbean, Officials Say EnergyNow.com",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Iran War Upends IEA’s Oil Market Outlook as Global Supply and Demand to Contract in 2026 - EnergyNow.com",
+    "titleAr": "Iran War Upends IEA’s Oil Market Outlook as Global Supply and Demand to Contract in 2026 - EnergyNow.com",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPak5XcGxWUXBlNVhTbFd3RkFvM2dzMUdvcm84a3Nzc2hxLVJYMU1zOHBsYlY0eV90Z2NlY0xDajNSdUxweFJ6WVprRjNzOHVrT0cwbXM0LUZvRHRmdF9VMEN0NUZpZ1VjYjFNeEdiSHZ1SHpyZ2otTVhyLXVsb09yVm1NUUhQM2dMMUNkQjFCalh1a2Y3bjlqX1ZNOHFVRDM5Ylh2clBwd0JmTUFtcmZUeUUyRnhsRXNjeUE?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1798129068000,
+    "summaryEn": "Iran War Upends IEA’s Oil Market Outlook as Global Supply and Demand to Contract in 2026 EnergyNow.com",
+    "summaryAr": "Iran War Upends IEA’s Oil Market Outlook as Global Supply and Demand to Contract in 2026 EnergyNow.com",
     "tags": [
       {
         "textEn": "INTEL",
@@ -156,6 +268,22 @@
         "textEn": "ZERO-DAY",
         "textAr": "يوم-الصفر",
         "class": "tag-purple"
+      }
+    ]
+  },
+  {
+    "titleEn": "Oil steadies as Trump eases Iran fears amid tanker attacks - Yahoo Finance",
+    "titleAr": "Oil steadies as Trump eases Iran fears amid tanker attacks - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUHVJWk1SZEFCMjhteE1CaWtxUXlxT2tPNFZDTWF6QWpHd2FVTzJ0QS1RUmo3eGFMU1p1VnRqVkZ3T3ZldGQ0QjlWdTJqMHJpVmI5b1ppSnBQLXh3QlpLaDQxWjVWRVhyY0wyQlQtZW9VdUw2dlVrTDI0UHd1OHFuNUxZSktmU2NadGgyaU9Dcw?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1798114226000,
+    "summaryEn": "Oil steadies as Trump eases Iran fears amid tanker attacks Yahoo Finance",
+    "summaryAr": "Oil steadies as Trump eases Iran fears amid tanker attacks Yahoo Finance",
+    "tags": [
+      {
+        "textEn": "MARITIME",
+        "textAr": "ملاحة بحرية",
+        "class": "tag-urgent"
       }
     ]
   },
@@ -352,13 +480,13 @@
     ]
   },
   {
-    "titleEn": "Iran War Upends IEA’s Oil Market Outlook as Global Supply and Demand to Contract in 2026 - EnergyNow.com",
-    "titleAr": "Iran War Upends IEA’s Oil Market Outlook as Global Supply and Demand to Contract in 2026 - EnergyNow.com",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPak5XcGxWUXBlNVhTbFd3RkFvM2dzMUdvcm84a3Nzc2hxLVJYMU1zOHBsYlY0eV90Z2NlY0xDajNSdUxweFJ6WVprRjNzOHVrT0cwbXM0LUZvRHRmdF9VMEN0NUZpZ1VjYjFNeEdiSHZ1SHpyZ2otTVhyLXVsb09yVm1NUUhQM2dMMUNkQjFCalh1a2Y3bjlqX1ZNOHFVRDM5Ylh2clBwd0JmTUFtcmZUeUUyRnhsRXNjeUE?oc=5",
+    "titleEn": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump - Reuters",
+    "titleAr": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORGZoQmR6cWJmVlZPaFZzaWFOa1VRREZYU2NVOGVSWHJpbGdLSFpzallGWmFpR2NkSWtoWUl0c20tckdOcEJIMC1KM0MzOXY5aEpHd0NUWXduQUI3cjdHdk5haXp1SXFBQ1hPWlEyU0JtbDhST25fM0N6NHVZNHIyZDM3RV83ZG5IWFBFelBNQ0FVVWdXYW4tWDRLbHVabGlmSEZId1J1NUpvMFplRUFubVBlVzhrQkk?oc=5",
     "source": "Reuters (Google News)",
-    "pubDate": 1798044259000,
-    "summaryEn": "Iran War Upends IEA’s Oil Market Outlook as Global Supply and Demand to Contract in 2026 EnergyNow.com",
-    "summaryAr": "Iran War Upends IEA’s Oil Market Outlook as Global Supply and Demand to Contract in 2026 EnergyNow.com",
+    "pubDate": 1798042995000,
+    "summaryEn": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump Reuters",
+    "summaryAr": "Israel agrees to Syria dialogue, Eisenkot says after meeting Trump Reuters",
     "tags": [
       {
         "textEn": "INTEL",
@@ -448,22 +576,6 @@
     ]
   },
   {
-    "titleEn": "Two oil tankers attacked off Iraq's Basra port - Middle East Eye",
-    "titleAr": "Two oil tankers attacked off Iraq's Basra port - Middle East Eye",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZnZrYXMzOU9jM2RTc3lBS3dfcGhib2JCTjdwaFhUOFR4X3RsYng2azZvMFM2a3FQd01fNzE4V3hNSXJTODFkQnF2NS1WWVJ1UjZ0ZTdZTXk5cU42ekF4VGYxdjduOTMzOVlTSTVlSW5JNUVaNkNUMm80ZnF5N055TV81WXQxZlVWbzFXNktldURVamlGdWtSYUQ0OGpGcUU?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1798034040000,
-    "summaryEn": "Two oil tankers attacked off Iraq's Basra port Middle East Eye",
-    "summaryAr": "Two oil tankers attacked off Iraq's Basra port Middle East Eye",
-    "tags": [
-      {
-        "textEn": "MARITIME",
-        "textAr": "ملاحة بحرية",
-        "class": "tag-urgent"
-      }
-    ]
-  },
-  {
     "titleEn": "What did Gadi Eisenkot and Donald Trump discuss in first meeting?",
     "titleAr": "What did Gadi Eisenkot and Donald Trump discuss in first meeting?",
     "link": "https://www.bbc.co.uk/news/videos/crjee3qwk3kyo?at_medium=RSS&at_campaign=rss",
@@ -480,38 +592,6 @@
     ]
   },
   {
-    "titleEn": "Spain boycotts 2027 Eurovision contest over Israel's presence - Reuters",
-    "titleAr": "Spain boycotts 2027 Eurovision contest over Israel's presence - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUVloYW9Pa2pxSU9ReDNfTTNvUHpJbUtxVFFJWE0tcWJhRlhmZmtZR2I5ZDkxUFJSbjZqUS1WNkRCMDlBU2JnOXFhRVBZeDFSbnBNaDdQYVhaSzhMQkZCV2dmT05kY2tRc3l2by1CSW41ZERienFLSGhrUU80eW44SmZtWXZKSTZhRzh6eEhrMGtmY01FYU5lOXBUdGJQTlNWbXBORFp5bHFLR1huM25vYlY1a1Q?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1798029797000,
-    "summaryEn": "Spain boycotts 2027 Eurovision contest over Israel's presence Reuters",
-    "summaryAr": "Spain boycotts 2027 Eurovision contest over Israel's presence Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Trump backs Israel against Hamas, expects Israeli pullback from Syria - Reuters",
-    "titleAr": "Trump backs Israel against Hamas, expects Israeli pullback from Syria - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2dqRmlUbzh4NGtxTjllM1ZWSV9xc2ZTN0FBVEJCb21BWWo5OGhsNFlRY1BYUjRnb0I4WlQtTEhSQ0hiNkUtZUc3S3hsaE0wbnNoTnRncXQySkt5alcwYzFwaFJpV2FWcEZ2NXBtcGtZMlRrNFdHT0FPcEhVQjZybUU5RGx2YnI0NHFNak8zNnYwVkxqUm1BSVNOeG9aTlB0aXNLdmFfZ1c2STZZVVQ0NkdpT3Q?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1798029460000,
-    "summaryEn": "Trump backs Israel against Hamas, expects Israeli pullback from Syria Reuters",
-    "summaryAr": "Trump backs Israel against Hamas, expects Israeli pullback from Syria Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
     "titleEn": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
     "titleAr": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
     "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
@@ -519,38 +599,6 @@
     "pubDate": 1798027200000,
     "summaryEn": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS C…",
     "summaryAr": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS C…",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Hezbollah steps up anti-government protests in Lebanon - Reuters",
-    "titleAr": "Hezbollah steps up anti-government protests in Lebanon - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZjAwMTE2MlNheDJJYmc1U0hvdU1xc2V3aHlCcURDLWJ1WXY0VGFrMkV0UjFKZFZvS2R2QTNQMEw3MlRzQ2pfR2R5cy1SdndSNUhzZU9saHRRQ3YweFAzaW1DZjVyU0IxelktNWZHeVliS2w2SkRmYVFhVE9LZ3FuNHF6d1JuX0lpYkYtVUdoSV9nM1pHZ3NGc2oxZWhmZEl4dFJKZ3JRb3I?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1798026882000,
-    "summaryEn": "Hezbollah steps up anti-government protests in Lebanon Reuters",
-    "summaryAr": "Hezbollah steps up anti-government protests in Lebanon Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Britain formally accuses Iran of arbitrary detention of British couple - Reuters",
-    "titleAr": "Britain formally accuses Iran of arbitrary detention of British couple - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPN09HdHVVcmgtMWRWUnNxamxoMUtBRWE3aU1zQVNJZ3VjNk1fekxBLTEwMHhvRm40S29tZGNGM2Z2SWJIMFU0dnYzNTZZZ1NYaFg0S200OU9QZWNPaVJmYlNUQkcwQWhGaHlzZUtWY0djcjZWQTMyc0pPbEM4SmhKZ092YlNtbHJ1NF9iMGtFdE5IeHVZYlMxM1VEV1I0eGFYT1p6S1B1dnJMbFRrNEQ5Mm4xanNDOWhCSWc?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1798026484000,
-    "summaryEn": "Britain formally accuses Iran of arbitrary detention of British couple Reuters",
-    "summaryAr": "Britain formally accuses Iran of arbitrary detention of British couple Reuters",
     "tags": [
       {
         "textEn": "INTEL",
@@ -668,54 +716,6 @@
         "textEn": "ZERO-DAY",
         "textAr": "يوم-الصفر",
         "class": "tag-purple"
-      }
-    ]
-  },
-  {
-    "titleEn": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-    "titleAr": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-    "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Middle East",
-    "pubDate": 1797893075000,
-    "summaryEn": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
-    "summaryAr": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Archaeologists uncover tomb linked to family of Egyptian pharaoh Ramses II",
-    "titleAr": "Archaeologists uncover tomb linked to family of Egyptian pharaoh Ramses II",
-    "link": "https://www.bbc.co.uk/news/articles/cme881ll69r7o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Middle East",
-    "pubDate": 1797875528000,
-    "summaryEn": "Egyptian Prime Minister Mostafa Madbouly says the findings are \"exceptionally important\".",
-    "summaryAr": "Egyptian Prime Minister Mostafa Madbouly says the findings are \"exceptionally important\".",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Beirut port blast judge issues new arrest warrants for former senior officials",
-    "titleAr": "Beirut port blast judge issues new arrest warrants for former senior officials",
-    "link": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Middle East",
-    "pubDate": 1797874699000,
-    "summaryEn": "Thirty people, including a former prime minister, have already been summoned to appear before a judge.",
-    "summaryAr": "Thirty people, including a former prime minister, have already been summoned to appear before a judge.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
       }
     ]
   }
