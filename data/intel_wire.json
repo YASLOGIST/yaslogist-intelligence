@@ -1,5 +1,85 @@
 [
   {
+    "titleEn": "Hezbollah supporters clash with security forces in Beirut after Christmas",
+    "titleAr": "Hezbollah supporters clash with security forces in Beirut after Christmas",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798269756000,
+    "summaryEn": "Hezbollah supporters clashed with Lebanese security forces near government headquarters in Beirut.",
+    "summaryAr": "Hezbollah supporters clashed with Lebanese security forces near government headquarters in Beirut.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "What the Middle East needs in 2027",
+    "titleAr": "What the Middle East needs in 2027",
+    "link": "https://www.aljazeera.com/opinions/2026/12/26/what-the-middle-east-needs-in-2027?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798268809000,
+    "summaryEn": "The region needs states that protect their people, not governments that prioritise their own survival.",
+    "summaryAr": "The region needs states that protect their people, not governments that prioritise their own survival.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Humiliation is a pillar of Zionism",
+    "titleAr": "Humiliation is a pillar of Zionism",
+    "link": "https://www.aljazeera.com/opinions/2026/12/26/humiliation-is-a-pillar-of-zionism?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798268434000,
+    "summaryEn": "The rewards for degrading Palestinians help sustain Israel’s colonial system and entrench its racial hierarchies.",
+    "summaryAr": "The rewards for degrading Palestinians help sustain Israel’s colonial system and entrench its racial hierarchies.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "War and inflation define uncertain future prospects for Iranians",
+    "titleAr": "War and inflation define uncertain future prospects for Iranians",
+    "link": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798266405000,
+    "summaryEn": "Job losses, energy crises, and food shortages amplify hardships for Iranians caught in a cycle of economic instability.",
+    "summaryAr": "Job losses, energy crises, and food shortages amplify hardships for Iranians caught in a cycle of economic instability.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Government versus Hezbollah: Can Lebanon’s political system change?",
+    "titleAr": "Government versus Hezbollah: Can Lebanon’s political system change?",
+    "link": "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798265351000,
+    "summaryEn": "The Lebanese political system could once again be in a period of transition, analysts say.",
+    "summaryAr": "The Lebanese political system could once again be in a period of transition, analysts say.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
     "titleEn": "US warship spotted near Cuba as military tensions escalate",
     "titleAr": "US warship spotted near Cuba as military tensions escalate",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
@@ -64,8 +144,8 @@
     ]
   },
   {
-    "titleEn": "US warship spotted off Cuban coast as fears of strike grow",
-    "titleAr": "US warship spotted off Cuban coast as fears of strike grow",
+    "titleEn": "US warship spotted off Cuban coast as fears of a strike grow",
+    "titleAr": "US warship spotted off Cuban coast as fears of a strike grow",
     "link": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
     "source": "Al Jazeera",
     "pubDate": 1798252696000,
@@ -128,22 +208,6 @@
     ]
   },
   {
-    "titleEn": "Iranians mark Christmas amid war and economic hardship",
-    "titleAr": "Iranians mark Christmas amid war and economic hardship",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798246863000,
-    "summaryEn": "Iranians mark the Christmas season in Tehran, expressing hopes for peace and a better year ahead.",
-    "summaryAr": "Iranians mark the Christmas season in Tehran, expressing hopes for peace and a better year ahead.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
     "titleEn": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
     "titleAr": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5",
@@ -151,38 +215,6 @@
     "pubDate": 1798245262000,
     "summaryEn": "Iran-backed Iraq militia says it attacked US base in Kuwait Reuters",
     "summaryAr": "Iran-backed Iraq militia says it attacked US base in Kuwait Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Iran war live: Tehran sees no serious US moves on ceasefire talks",
-    "titleAr": "Iran war live: Tehran sees no serious US moves on ceasefire talks",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798243200000,
-    "summaryEn": "Iran's Foreign Minister Abbas Araghchi says Washington has made no serious moves since the US midterm elections.",
-    "summaryAr": "Iran's Foreign Minister Abbas Araghchi says Washington has made no serious moves since the US midterm elections.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
-    "titleAr": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
-    "link": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798236819000,
-    "summaryEn": "Iran's spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.",
-    "summaryAr": "Iran's spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.",
     "tags": [
       {
         "textEn": "INTEL",
@@ -204,6 +236,22 @@
         "textEn": "MARITIME",
         "textAr": "ملاحة بحرية",
         "class": "tag-urgent"
+      }
+    ]
+  },
+  {
+    "titleEn": "Oil Slides as Middle East Uncertainty Keeps Markets on Edge - EnergyNow.com",
+    "titleAr": "Oil Slides as Middle East Uncertainty Keeps Markets on Edge - EnergyNow.com",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYWMwWlJlWUVqWVcxYjY3eDRvdXVwdVlhbVByQWdWNnFqNDZkOEl6QXhaQTVzZUpCNlpVSmFUNzR3c09Uc3JOeVJDUXNLZWk5eVBobXB5RGtSRjJHUXlXTWpyaE55MzVNeXBPd0ZQVEFnbF9neFB1QXpsUW5ZTVMwYzhCa1NUZUs5ZXJUWFFOZi0zMFRi?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1798190282000,
+    "summaryEn": "Oil Slides as Middle East Uncertainty Keeps Markets on Edge EnergyNow.com",
+    "summaryAr": "Oil Slides as Middle East Uncertainty Keeps Markets on Edge EnergyNow.com",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
       }
     ]
   },
@@ -263,6 +311,22 @@
     "pubDate": 1798181614000,
     "summaryEn": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, s…",
     "summaryAr": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, s…",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Israeli police disperse anti-government protest in Jerusalem - Reuters",
+    "titleAr": "Israeli police disperse anti-government protest in Jerusalem - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0SVVDMEF5U1RScGZ6N005SzZqbjg5TjNjTndqdjlYNURWd09CcXBGT3Q3d2hoRUdlYklpeDQ0QkM0X2hyZmV5elNLV3BVMktCUm5PNS1UbVdDOFYwZzlFRzN3MGxRU00?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1798171486000,
+    "summaryEn": "Israeli police disperse anti-government protest in Jerusalem Reuters",
+    "summaryAr": "Israeli police disperse anti-government protest in Jerusalem Reuters",
     "tags": [
       {
         "textEn": "INTEL",
@@ -391,22 +455,6 @@
     "pubDate": 1798104256000,
     "summaryEn": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity secu…",
     "summaryAr": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity secu…",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Hezbollah suspends Lebanon protests for Christmas holiday - Reuters",
-    "titleAr": "Hezbollah suspends Lebanon protests for Christmas holiday - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX0s4Z2dXc1JCTXh6aElkNlhtS2stNFpXR0ozVWpLdi1LMzRBdmIxRWEzQWN2Q1RqdVBhOEhrVGxoV1lRZlM2bVlQcUhWaXdqM3Rnc21obHZfUFRGQThSaWthTnNuUU14SDczOWc0YVN0Q3YwYlRGYVV3V2lzTkt4YkdhOXUwQldKVE9pVnc5VjMzT01WQ3kxQ3B1alpFR2hOZmF3QWJWemZUSlk?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1798101936000,
-    "summaryEn": "Hezbollah suspends Lebanon protests for Christmas holiday Reuters",
-    "summaryAr": "Hezbollah suspends Lebanon protests for Christmas holiday Reuters",
     "tags": [
       {
         "textEn": "INTEL",
@@ -668,54 +716,6 @@
         "textEn": "ZERO-DAY",
         "textAr": "يوم-الصفر",
         "class": "tag-purple"
-      }
-    ]
-  },
-  {
-    "titleEn": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-    "titleAr": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-    "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Middle East",
-    "pubDate": 1797893075000,
-    "summaryEn": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
-    "summaryAr": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Archaeologists uncover tomb linked to family of Egyptian pharaoh Ramses II",
-    "titleAr": "Archaeologists uncover tomb linked to family of Egyptian pharaoh Ramses II",
-    "link": "https://www.bbc.co.uk/news/articles/cme881ll69r7o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Middle East",
-    "pubDate": 1797875528000,
-    "summaryEn": "Egyptian Prime Minister Mostafa Madbouly says the findings are \"exceptionally important\".",
-    "summaryAr": "Egyptian Prime Minister Mostafa Madbouly says the findings are \"exceptionally important\".",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Beirut port blast judge issues new arrest warrants for former senior officials",
-    "titleAr": "Beirut port blast judge issues new arrest warrants for former senior officials",
-    "link": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Middle East",
-    "pubDate": 1797874699000,
-    "summaryEn": "Thirty people, including a former prime minister, have already been summoned to appear before a judge.",
-    "summaryAr": "Thirty people, including a former prime minister, have already been summoned to appear before a judge.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
       }
     ]
   }
