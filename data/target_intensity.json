@@ -19,16 +19,16 @@
   },
   {
     "country": "Lebanon",
-    "attacks": "3",
+    "attacks": "4",
     "previous": "1",
     "intensity": "Medium",
     "trend": "up",
-    "deltaPct": 200,
+    "deltaPct": 300,
     "class": "intensity-med"
   },
   {
-    "country": "Syria",
-    "attacks": "2",
+    "country": "Yemen",
+    "attacks": "3",
     "previous": "0",
     "intensity": "Medium",
     "trend": "up",
@@ -36,7 +36,7 @@
     "class": "intensity-med"
   },
   {
-    "country": "Yemen",
+    "country": "Syria",
     "attacks": "2",
     "previous": "0",
     "intensity": "Medium",
