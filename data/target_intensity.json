@@ -1,11 +1,11 @@
 [
   {
     "country": "Israel",
-    "attacks": "10",
+    "attacks": "16",
     "previous": "2",
-    "intensity": "High",
+    "intensity": "Critical",
     "trend": "up",
-    "deltaPct": 400,
+    "deltaPct": 700,
     "class": "intensity-high"
   },
   {
@@ -18,7 +18,16 @@
     "class": "intensity-high"
   },
   {
-    "country": "Yemen",
+    "country": "Lebanon",
+    "attacks": "3",
+    "previous": "1",
+    "intensity": "Medium",
+    "trend": "up",
+    "deltaPct": 200,
+    "class": "intensity-med"
+  },
+  {
+    "country": "Syria",
     "attacks": "2",
     "previous": "0",
     "intensity": "Medium",
@@ -27,22 +36,13 @@
     "class": "intensity-med"
   },
   {
-    "country": "Lebanon",
-    "attacks": "1",
-    "previous": "1",
-    "intensity": "Low",
-    "trend": "up",
-    "deltaPct": 0,
-    "class": "intensity-low"
-  },
-  {
-    "country": "Syria",
-    "attacks": "1",
+    "country": "Yemen",
+    "attacks": "2",
     "previous": "0",
-    "intensity": "Low",
+    "intensity": "Medium",
     "trend": "up",
     "deltaPct": null,
-    "class": "intensity-low"
+    "class": "intensity-med"
   },
   {
     "country": "Egypt",
