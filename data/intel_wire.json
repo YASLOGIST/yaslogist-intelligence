@@ -256,38 +256,6 @@
     ]
   },
   {
-    "titleEn": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
-    "titleAr": "Jerusalem Daily: Israel kills a Hezbollah leader as protests in Tel Aviv in",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/jerusalem-daily-israel-kills-a-hezbollah-leader-as-protests-in-tel-aviv-in?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798383643000,
-    "summaryEn": "Israel has killed a Hezbollah commander in Lebanon and a Hamas official in Gaza",
-    "summaryAr": "Israel has killed a Hezbollah commander in Lebanon and a Hamas official in Gaza",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "‘The first wish is to feel safe’: Gaza’s youth write their hopes for 2027",
-    "titleAr": "‘The first wish is to feel safe’: Gaza’s youth write their hopes for 2027",
-    "link": "https://www.aljazeera.com/features/longform/2026/12/27/the-first-wish-is-to-feel-safe-gazas-youth-write-their-hopes-for-2027?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798383271000,
-    "summaryEn": "After years of war and displacement, young Palestinians are slowly reclaiming routines and ambitions for the year ahead.",
-    "summaryAr": "After years of war and displacement, young Palestinians are slowly reclaiming routines and ambitions for the year ahead.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
     "titleEn": "Iran says it will continue nuclear activities 'stronger than before' - Reuters",
     "titleAr": "Iran says it will continue nuclear activities 'stronger than before' - Reuters",
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeGRtWG5YV1FyaTNFcHMxOHd6VUF2Sk51cDk5Rkcxb2ZZTVNsX2FvWmVETmRITGVudG1EMFVEQ1QtdGhjVzVhS05hNy1KdXR4bUppR0ZyVDNpT0JGa1pFdERlbWtNRlJhUFdKS01wRzJZWTFvb1ZKOG9JZWJUQng2V3Rma3FxRzFzamNhUEdsVGVOQVlucGJnRFpqT0xuYXIyc0hrTVlCSVlScHZpSUJCWDM2Q1BfazRabDFzWA?oc=5",
@@ -316,6 +284,22 @@
         "textEn": "MARITIME",
         "textAr": "ملاحة بحرية",
         "class": "tag-urgent"
+      }
+    ]
+  },
+  {
+    "titleEn": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander - Reuters",
+    "titleAr": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1798376364000,
+    "summaryEn": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander Reuters",
+    "summaryAr": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander Reuters",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
       }
     ]
   },
@@ -448,22 +432,6 @@
     ]
   },
   {
-    "titleEn": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander - Reuters",
-    "titleAr": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1798313820000,
-    "summaryEn": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander Reuters",
-    "summaryAr": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
     "titleEn": "Israeli strikes in Gaza kill nine, including child, Hamas says official killed - Reuters",
     "titleAr": "Israeli strikes in Gaza kill nine, including child, Hamas says official killed - Reuters",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU0JSb3VRSUp2cnRTSmhYWHZHOVFRLWV3MmgzdkFtdmcxNXJtRkY1N0JnVzYzVWt6RmZCUkd5Ukt2dzllQXNkZHk3WlI5bmtPN09PSUo0UGJIS1BJUGFtM2YydjBwNlFETWJ6UlV6THp0Ylp3UlVSYmpPZE1WY2NiV0dqTE5LSmxPSm12cVA5X1hrWjlFMEs4NWVxYlBIQ1RXcVlpYThMc2I0RUhkQ3BBdTlydkFIQmh6eEE?oc=5",
@@ -535,22 +503,6 @@
     "pubDate": 1798291105000,
     "summaryEn": "US warship spotted off Cuba as fears of military strike mount Reuters",
     "summaryAr": "US warship spotted off Cuba as fears of military strike mount Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Indonesia denies planning to buy S-400 air defence from Turkey - Middle East Eye",
-    "titleAr": "Indonesia denies planning to buy S-400 air defence from Turkey - Middle East Eye",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObjV1c1JGZVFYYzEzOWVsRmhGM2hOODFMcWZ2Q2d1eFVCMnB3dEF5OEQ0Vmc2T3BLS1Y3TGlvZFBuc1FWZlFqY3VPTXpsanBLYlZnZDVrUVVZUWQ1alpFZGplNE80VVZ0NTdtMGVoeEo5YTlRVEczUDQ2UnFtX01EcFJwM0hRZ3A1d2Fia1Vrc2ZPb2s4UkxLcU1IYjhxYnR6NUhCa05QdVJ4SDFrVnNweg?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1798270860000,
-    "summaryEn": "Indonesia denies planning to buy S-400 air defence from Turkey Middle East Eye",
-    "summaryAr": "Indonesia denies planning to buy S-400 air defence from Turkey Middle East Eye",
     "tags": [
       {
         "textEn": "INTEL",
@@ -716,6 +668,54 @@
         "textEn": "INTEL",
         "textAr": "استخبارات",
         "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "What did Gadi Eisenkot and Donald Trump discuss in first meeting?",
+    "titleAr": "What did Gadi Eisenkot and Donald Trump discuss in first meeting?",
+    "link": "https://www.bbc.co.uk/news/videos/crjee3qwk3kyo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Middle East",
+    "pubDate": 1798033477000,
+    "summaryEn": "US President Donald Trump has said there are no immediate plans for further military action in Iran after talks with Israel's new Prime Minister Gadi Eisenkot.",
+    "summaryAr": "US President Donald Trump has said there are no immediate plans for further military action in Iran after talks with Israel's new Prime Minister Gadi Eisenkot.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+    "titleAr": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+    "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+    "source": "CISA Advisories",
+    "pubDate": 1798027200000,
+    "summaryEn": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS C…",
+    "summaryAr": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS C…",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Houthis and Yemen government trade blame after strike kills 17",
+    "titleAr": "Houthis and Yemen government trade blame after strike kills 17",
+    "link": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Middle East",
+    "pubDate": 1797959511000,
+    "summaryEn": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
+    "summaryAr": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
+    "tags": [
+      {
+        "textEn": "MARITIME",
+        "textAr": "ملاحة بحرية",
+        "class": "tag-urgent"
       }
     ]
   }
