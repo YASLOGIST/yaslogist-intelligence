@@ -1,20 +1,20 @@
 [
   {
-    "country": "Israel",
-    "attacks": "15",
-    "previous": "2",
-    "intensity": "Critical",
-    "trend": "up",
-    "deltaPct": 650,
-    "class": "intensity-high"
-  },
-  {
     "country": "Iran",
-    "attacks": "13",
+    "attacks": "14",
     "previous": "1",
     "intensity": "High",
     "trend": "up",
-    "deltaPct": 1200,
+    "deltaPct": 1300,
+    "class": "intensity-high"
+  },
+  {
+    "country": "Israel",
+    "attacks": "13",
+    "previous": "2",
+    "intensity": "High",
+    "trend": "up",
+    "deltaPct": 550,
     "class": "intensity-high"
   },
   {
