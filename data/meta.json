@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-29T02:59:40.614Z",
+  "generatedAt": "2026-12-29T12:38:31.663Z",
   "source": "pipeline",
   "counts": {
     "wire": 45,
     "cves": 8,
     "countries": 8
   },
-  "wireNewestAt": "2026-12-29T02:30:44.000Z",
+  "wireNewestAt": "2026-12-29T11:55:33.000Z",
   "feeds": [
     {
       "source": "BBC Middle East",
@@ -24,7 +24,7 @@
     {
       "source": "Reuters (Google News)",
       "ok": true,
-      "items": 32,
+      "items": 40,
       "error": null
     },
     {

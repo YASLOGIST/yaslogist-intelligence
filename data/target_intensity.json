@@ -2,10 +2,10 @@
   {
     "country": "Iran",
     "attacks": "19",
-    "previous": "1",
+    "previous": "2",
     "intensity": "Critical",
     "trend": "up",
-    "deltaPct": 1800,
+    "deltaPct": 850,
     "class": "intensity-high"
   },
   {
@@ -28,12 +28,12 @@
   },
   {
     "country": "Lebanon",
-    "attacks": "2",
+    "attacks": "1",
     "previous": "0",
-    "intensity": "Medium",
+    "intensity": "Low",
     "trend": "up",
     "deltaPct": null,
-    "class": "intensity-med"
+    "class": "intensity-low"
   },
   {
     "country": "Syria",
