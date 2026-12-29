@@ -1,28 +1,12 @@
 [
   {
-    "titleEn": "Oil prices steady, though Hormuz tanker attacks revive some supply concerns - Reuters",
-    "titleAr": "Oil prices steady, though Hormuz tanker attacks revive some supply concerns - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1798545333000,
-    "summaryEn": "Oil prices steady, though Hormuz tanker attacks revive some supply concerns Reuters",
-    "summaryAr": "Oil prices steady, though Hormuz tanker attacks revive some supply concerns Reuters",
-    "tags": [
-      {
-        "textEn": "MARITIME",
-        "textAr": "ملاحة بحرية",
-        "class": "tag-urgent"
-      }
-    ]
-  },
-  {
-    "titleEn": "In Miami, US strikes on Cuba draw mixed emotions",
-    "titleAr": "In Miami, US strikes on Cuba draw mixed emotions",
-    "link": "https://www.aljazeera.com/news/2026/12/29/in-miami-us-strikes-on-cuba-draw-mixed-emotions?traffic_source=rss",
+    "titleEn": "Why has Trump attacked Cuba now?",
+    "titleAr": "Why has Trump attacked Cuba now?",
+    "link": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
     "source": "Al Jazeera",
-    "pubDate": 1798544198000,
-    "summaryEn": "Air attacks on Havana port site stir different reactions among Florida’s Cuban American community.",
-    "summaryAr": "Air attacks on Havana port site stir different reactions among Florida’s Cuban American community.",
+    "pubDate": 1798576966000,
+    "summaryEn": "Western allies say the US strike violates international law.",
+    "summaryAr": "Western allies say the US strike violates international law.",
     "tags": [
       {
         "textEn": "INTEL",
@@ -32,13 +16,29 @@
     ]
   },
   {
-    "titleEn": "Britain cannot support US strike on Cuba, Foreign Secretary says",
-    "titleAr": "Britain cannot support US strike on Cuba, Foreign Secretary says",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/britain-cannot-support-us-strike-on-cuba-foreign-secretary-says?traffic_source=rss",
+    "titleEn": "PaperCut patches seven flaws exploited in zero-day attacks",
+    "titleAr": "PaperCut patches seven flaws exploited in zero-day attacks",
+    "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+    "source": "BleepingComputer",
+    "pubDate": 1798576605000,
+    "summaryEn": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed ser…",
+    "summaryAr": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed ser…",
+    "tags": [
+      {
+        "textEn": "ZERO-DAY",
+        "textAr": "يوم-الصفر",
+        "class": "tag-purple"
+      }
+    ]
+  },
+  {
+    "titleEn": "‘Hands off Cuba’: Protests continue over US air strikes",
+    "titleAr": "‘Hands off Cuba’: Protests continue over US air strikes",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss",
     "source": "Al Jazeera",
-    "pubDate": 1798543383000,
-    "summaryEn": "Britain cannot support US strike on Cuba, Foreign Secretary says",
-    "summaryAr": "Britain cannot support US strike on Cuba, Foreign Secretary says",
+    "pubDate": 1798574496000,
+    "summaryEn": "From Japan to Canada, protesters have rallied against US air strikes on Cuba.",
+    "summaryAr": "From Japan to Canada, protesters have rallied against US air strikes on Cuba.",
     "tags": [
       {
         "textEn": "INTEL",
@@ -48,13 +48,61 @@
     ]
   },
   {
-    "titleEn": "Yemen's Houthis say Saudi airstrike kills 28 in Mocha - Reuters",
-    "titleAr": "Yemen's Houthis say Saudi airstrike kills 28 in Mocha - Reuters",
+    "titleEn": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+    "titleAr": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+    "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+    "source": "BleepingComputer",
+    "pubDate": 1798571852000,
+    "summaryEn": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+    "summaryAr": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "UN Security Council members spar over US strike on Cuba, international law",
+    "titleAr": "UN Security Council members spar over US strike on Cuba, international law",
+    "link": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798571705000,
+    "summaryEn": "China and Russia were among members warning that the US was destabilising the international order with the Cuba attack.",
+    "summaryAr": "China and Russia were among members warning that the US was destabilising the international order with the Cuba attack.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Israel joining UNICEF board despite killing over 20,000 children",
+    "titleAr": "Israel joining UNICEF board despite killing over 20,000 children",
+    "link": "https://www.aljazeera.com/news/2026/12/29/israel-joining-unicef-board-despite-killing-over-20000-children?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798571608000,
+    "summaryEn": "The Israeli military remains on the UN blacklist for grave violations against children.",
+    "summaryAr": "The Israeli military remains on the UN blacklist for grave violations against children.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Yemen's Houthis say Saudi airstrike kills 37 in Mocha - Reuters",
+    "titleAr": "Yemen's Houthis say Saudi airstrike kills 37 in Mocha - Reuters",
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV21raHNRM2VLTFpoX2h1MWhSc2FsdGRzc2lCMG5ra0JBM1lpMTk1Y3djNXBoVjNxeDVEVHVfeGg5bDR4elkyM29kamJMbHF5cVJIMUFOeVFYNC11aHE1S1gxcld6LXhJNjJ5cXd2UWwxY2U3ejJLb0xzNTdQelhjSlZreWpJS25WQ0M4Z1JaMjBoZXpsNUZZbURhUmdVeUd3MGV1dTd6WV9ZckpyWjZ1aThMQ1dNbGZqWWtibE9na3dXQmxheGtGcg?oc=5",
     "source": "Reuters (Google News)",
-    "pubDate": 1798542685000,
-    "summaryEn": "Yemen's Houthis say Saudi airstrike kills 28 in Mocha Reuters",
-    "summaryAr": "Yemen's Houthis say Saudi airstrike kills 28 in Mocha Reuters",
+    "pubDate": 1798571408000,
+    "summaryEn": "Yemen's Houthis say Saudi airstrike kills 37 in Mocha Reuters",
+    "summaryAr": "Yemen's Houthis say Saudi airstrike kills 37 in Mocha Reuters",
     "tags": [
       {
         "textEn": "MARITIME",
@@ -64,13 +112,29 @@
     ]
   },
   {
-    "titleEn": "Gaza tents flooded as officials warn storm poses ‘extreme danger’",
-    "titleAr": "Gaza tents flooded as officials warn storm poses ‘extreme danger’",
-    "link": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss",
+    "titleEn": "US envoy likens Cuba to Houthis at emergency UN meeting",
+    "titleAr": "US envoy likens Cuba to Houthis at emergency UN meeting",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss",
     "source": "Al Jazeera",
-    "pubDate": 1798541964000,
-    "summaryEn": "Gaza's Winter Emergency Committee warns that 230,000 families are at risk of flooding as storm brings more rain.",
-    "summaryAr": "Gaza's Winter Emergency Committee warns that 230,000 families are at risk of flooding as storm brings more rain.",
+    "pubDate": 1798570372000,
+    "summaryEn": "US envoy Mike Waltz defended President Donald Trump’s order for strikes on Cuba at the UN Security Council.",
+    "summaryAr": "US envoy Mike Waltz defended President Donald Trump’s order for strikes on Cuba at the UN Security Council.",
+    "tags": [
+      {
+        "textEn": "MARITIME",
+        "textAr": "ملاحة بحرية",
+        "class": "tag-urgent"
+      }
+    ]
+  },
+  {
+    "titleEn": "Iran Sends More Arms, Cash to Kataib Hezbollah in Iraq, Reuters Says - ClashReport",
+    "titleAr": "Iran Sends More Arms, Cash to Kataib Hezbollah in Iraq, Reuters Says - ClashReport",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYzVocWxsTGhGMWZuSXZ6ejVNVzBnMjNTeGdtQVVYZEZPaTJUTDV3aGc4NWFBUTZDYjFnU2c3REg5UWRKNWZBU3RPcXpWQVNndGJPeWxJS2FrUFJFb0JNYVNud0w0bGFiVkEwM24wdEVUM1J0bTd6c2lZeHJYeVI1UENMamJ0N0Z4dlFKLThSWWNIU0RRS2ZGZ3JCVVhhN2ZNOEJTSXNXc0xyeDdacC11NmlSWDlDTlgxekNv?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1798568520000,
+    "summaryEn": "Iran Sends More Arms, Cash to Kataib Hezbollah in Iraq, Reuters Says ClashReport",
+    "summaryAr": "Iran Sends More Arms, Cash to Kataib Hezbollah in Iraq, Reuters Says ClashReport",
     "tags": [
       {
         "textEn": "INTEL",
@@ -80,13 +144,189 @@
     ]
   },
   {
-    "titleEn": "The Cuba attack: A desperate attempt to distract",
-    "titleAr": "The Cuba attack: A desperate attempt to distract",
-    "link": "https://www.aljazeera.com/opinions/2026/12/29/the-cuba-attack-a-desperate-attempt-to-distract?traffic_source=rss",
+    "titleEn": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
+    "titleAr": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
+    "link": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss",
     "source": "Al Jazeera",
-    "pubDate": 1798541622000,
-    "summaryEn": "Striking an embargoed island cannot make dismal approval ratings, the Iran debacle and the Epstein files go away.",
-    "summaryAr": "Striking an embargoed island cannot make dismal approval ratings, the Iran debacle and the Epstein files go away.",
+    "pubDate": 1798566182000,
+    "summaryEn": "Burnham questions evidence to justify US strike as Russia and China stand firmly with their ally in Havana.",
+    "summaryAr": "Burnham questions evidence to justify US strike as Russia and China stand firmly with their ally in Havana.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Why is Trump doubling down on the Monroe Doctrine now?",
+    "titleAr": "Why is Trump doubling down on the Monroe Doctrine now?",
+    "link": "https://www.aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798562837000,
+    "summaryEn": "Trump imposed the presidential policy in justifying US strikes on Cuba.",
+    "summaryAr": "Trump imposed the presidential policy in justifying US strikes on Cuba.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
+    "titleAr": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798562341000,
+    "summaryEn": "A 10-year-old Palestinian girl, Rawan al-Marnakh, has been killed by Israeli gunfire in northern Gaza.",
+    "summaryAr": "A 10-year-old Palestinian girl, Rawan al-Marnakh, has been killed by Israeli gunfire in northern Gaza.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Finland boosts air defences after shooting down Russian missile",
+    "titleAr": "Finland boosts air defences after shooting down Russian missile",
+    "link": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798559612000,
+    "summaryEn": "NATO member Finland buys $85m advanced drone detection radar after intercepting Russian missile.",
+    "summaryAr": "NATO member Finland buys $85m advanced drone detection radar after intercepting Russian missile.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Gaza photographer: Wedding photos become reminders of life cut short",
+    "titleAr": "Gaza photographer: Wedding photos become reminders of life cut short",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/gaza-photographer-wedding-photos-become-reminders-of-life-cut-short?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798559454000,
+    "summaryEn": "Gaza photographer Lina al-Agha’s wedding photos have become memorials to lives cut short.",
+    "summaryAr": "Gaza photographer Lina al-Agha’s wedding photos have become memorials to lives cut short.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Red Cross delivers medical supplies to Yemen's besieged Taiz - Reuters",
+    "titleAr": "Red Cross delivers medical supplies to Yemen's besieged Taiz - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRWNvbnF1b0dTR240T0RkMURyTHg0M2V5Y21NSGZ2eFBlQkFhVjJ0VzBaTk9jc2laMmR0dVpkWThXZWkzb3VVYXZIRDFnQURmSDk5Q2x4Ujc4V0Z4MXFCU0tXM1RNNVB0VGs3TTBadk53WXZTaU14ek9wY2hNODg1V3Nvc1IxbjV2c1BKdTVWNXA4eHVtUUZyZDFrSkp3TFJZdERkVnJXa3B3RUVJcTRB?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1798559043000,
+    "summaryEn": "Red Cross delivers medical supplies to Yemen's besieged Taiz Reuters",
+    "summaryAr": "Red Cross delivers medical supplies to Yemen's besieged Taiz Reuters",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Iran sees ‘misunderstandings’ with Baghdad on militia control",
+    "titleAr": "Iran sees ‘misunderstandings’ with Baghdad on militia control",
+    "link": "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798558333000,
+    "summaryEn": "Tensions have risen as Iraq attempts to disarm powerful Iran-backed armed groups, including Kataib Hezbollah.",
+    "summaryAr": "Tensions have risen as Iraq attempts to disarm powerful Iran-backed armed groups, including Kataib Hezbollah.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "EXCLUSIVE: Iran boosts arms and cash to Iraqi militia ally facing government pressure - Reuters",
+    "titleAr": "EXCLUSIVE: Iran boosts arms and cash to Iraqi militia ally facing government pressure - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUnNtbmRHalZ5RlpoUmNjNlp0VHBBTWVwelJmT2hQcklNTjBvSlhkMF9qdnhKQkRjTkhEVGVhZ2RCY0Y3SkN0VXNfUDNkU1habjZuZ2U3X1dWMngzTHoyVm9ZMzFENjlYdDVfMnlOMWNEQWxUR0xobVZRaXc1d0QzTXpvQUowUjNyMkN5RFpQLUZ1VlNONVFOTTRqVi1oUEhKdWNNd0l0SWZQMDBLeTRQdDhQUnktclBHWFU4dXlR?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1798556791000,
+    "summaryEn": "EXCLUSIVE: Iran boosts arms and cash to Iraqi militia ally facing government pressure Reuters",
+    "summaryAr": "EXCLUSIVE: Iran boosts arms and cash to Iraqi militia ally facing government pressure Reuters",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
+    "titleAr": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
+    "link": "https://www.aljazeera.com/news/2026/12/29/whats-driving-marco-rubio-mastermind-behind-us-strike-on-cuba?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798555311000,
+    "summaryEn": "US Secretary of State's anti-communist stance, shaped by his Cuban roots, fuels his hardline strategy towards Havana.",
+    "summaryAr": "US Secretary of State's anti-communist stance, shaped by his Cuban roots, fuels his hardline strategy towards Havana.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Most Gulf bourses rise despite U.S.-Iran tensions, shipping attacks - Reuters",
+    "titleAr": "Most Gulf bourses rise despite U.S.-Iran tensions, shipping attacks - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOT01qeG9iNlFyc3ItRlUxYnltVzU5OWExekNjS2Y1aEhQaTBVTE5pVk5rQ04wa0R2Q3NPVm8tMnhqTWp0aVprWE5EZnpUVWNJeHdubTRfTFI5NnZuZlBhMXVmekRQbWhxNWFzZzNicHB1MGxmb2VENll0M3BFQzhzUldrQ3JicGtwcEhoa1VrQ0h2UFhTVkE3Q2VaM3ZROFczcTZwSw?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1798552272000,
+    "summaryEn": "Most Gulf bourses rise despite U.S.-Iran tensions, shipping attacks Reuters",
+    "summaryAr": "Most Gulf bourses rise despite U.S.-Iran tensions, shipping attacks Reuters",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+    "titleAr": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+    "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+    "source": "The Hacker News",
+    "pubDate": 1798548399000,
+    "summaryEn": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research…",
+    "summaryAr": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research…",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+    "titleAr": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+    "link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+    "source": "CISA Advisories",
+    "pubDate": 1798545600000,
+    "summaryEn": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directo…",
+    "summaryAr": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directo…",
     "tags": [
       {
         "textEn": "INTEL",
@@ -103,22 +343,6 @@
     "pubDate": 1798541023000,
     "summaryEn": "Tehran sees 'misunderstandings' with Baghdad as Iraq moves to disarm Iran-allied groups Reuters",
     "summaryAr": "Tehran sees 'misunderstandings' with Baghdad as Iraq moves to disarm Iran-allied groups Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
-    "titleAr": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
-    "link": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798537405000,
-    "summaryEn": "Top officials accuse Washington of flouting international law and declare solidarity with Cuba after Havana strikes.",
-    "summaryAr": "Top officials accuse Washington of flouting international law and declare solidarity with Cuba after Havana strikes.",
     "tags": [
       {
         "textEn": "INTEL",
@@ -176,38 +400,6 @@
     ]
   },
   {
-    "titleEn": "Children in Yemen’s Sanaa live in fear of going to school",
-    "titleAr": "Children in Yemen’s Sanaa live in fear of going to school",
-    "link": "https://www.aljazeera.com/features/2026/12/29/children-in-yemens-sanaa-live-in-fear-of-going-to-school?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798530170000,
-    "summaryEn": "Parents in Sanaa prioritise safety over education as escalating air strikes heighten fears for their children's lives.",
-    "summaryAr": "Parents in Sanaa prioritise safety over education as escalating air strikes heighten fears for their children's lives.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
-    "titleAr": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
-    "link": "https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798529960000,
-    "summaryEn": "On the ground in the West Bank and Gaza, reality is already diverging from the new Israeli government’s rhetoric.",
-    "summaryAr": "On the ground in the West Bank and Gaza, reality is already diverging from the new Israeli government’s rhetoric.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
     "titleEn": "South Korean parliament approves expanded naval mission near Hormuz - Reuters",
     "titleAr": "South Korean parliament approves expanded naval mission near Hormuz - Reuters",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWWxBVkNDWXl3STU2UFpXUklxdUNhai1mc3loSlRGeXpNWlVxaGNlV1lDR05IR1Y2MHNJbWhpMS05Zmp5cERiNThXOTRpUTYyd296MjZqUE9nUGlOOEpHWGFzdDFzNHcwMnhPcDJqWXhTYkVzN2xmRDAwRHk0elJjWVZ3TF9HU1VJQWJ5WUx2UW00U0F1eVVaWEFJT2F1YVdNeTFtcTVWZWROZlg0ZWJnelU5Q21wQU16WmdBbHowOA?oc=5",
@@ -220,70 +412,6 @@
         "textEn": "MARITIME",
         "textAr": "ملاحة بحرية",
         "class": "tag-urgent"
-      }
-    ]
-  },
-  {
-    "titleEn": "Photos: Protests erupt worldwide in solidarity with Cuba against US strikes",
-    "titleAr": "Photos: Protests erupt worldwide in solidarity with Cuba against US strikes",
-    "link": "https://www.aljazeera.com/gallery/2026/12/29/photos-global-protests-erupt-against-us-strikes-in-solidarity-with-cuba?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798527912000,
-    "summaryEn": "Demonstrators worldwide gather outside US embassies, waving Cuban flags and condemning Washington's military actions.",
-    "summaryAr": "Demonstrators worldwide gather outside US embassies, waving Cuban flags and condemning Washington's military actions.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
-    "titleAr": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
-    "link": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798526278000,
-    "summaryEn": "Nakilat reports no crew injuries after the Bu Samra gas carrier is hit in the Strait of Hormuz.",
-    "summaryAr": "Nakilat reports no crew injuries after the Bu Samra gas carrier is hit in the Strait of Hormuz.",
-    "tags": [
-      {
-        "textEn": "MARITIME",
-        "textAr": "ملاحة بحرية",
-        "class": "tag-urgent"
-      }
-    ]
-  },
-  {
-    "titleEn": "Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit",
-    "titleAr": "Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit",
-    "link": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798523100000,
-    "summaryEn": "Iran's Foreign Minister Abbas Araghchi calls the US a 'significant and urgent threat' to global peace.",
-    "summaryAr": "Iran's Foreign Minister Abbas Araghchi calls the US a 'significant and urgent threat' to global peace.",
-    "tags": [
-      {
-        "textEn": "MARITIME",
-        "textAr": "ملاحة بحرية",
-        "class": "tag-urgent"
-      }
-    ]
-  },
-  {
-    "titleEn": "Thousands march in Havana to condemn US military strikes",
-    "titleAr": "Thousands march in Havana to condemn US military strikes",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798521738000,
-    "summaryEn": "Thousands of Cubans have marched with President Miguel Díaz-Canel in Havana to condemn US strikes on the country.",
-    "summaryAr": "Thousands of Cubans have marched with President Miguel Díaz-Canel in Havana to condemn US strikes on the country.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
       }
     ]
   },
@@ -320,13 +448,13 @@
     ]
   },
   {
-    "titleEn": "Pentagon to Move Carrier to Middle East From Caribbean, Officials Say - EnergyNow.com",
-    "titleAr": "Pentagon to Move Carrier to Middle East From Caribbean, Officials Say - EnergyNow.com",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNUNpeEtweXR5czNHU2pBcjE2MV9GdjZaclZtdTdST2RtUnBNNUhjVGhiZFNXQUF2RkxyaE9HYTYzeVEyekw4TTVsU2NZdGVMb3NjdkNyc2pHZHFsLXFOQ1B1Mm8xTVhwMDZVWmJtVkd0V3hOUnJORF84OUhSalJoTlhFcTlPWjdidjFoUzBHWEZqejIyckcyOWxKcTJ2WEc2?oc=5",
+    "titleEn": "Middle East Oil Refineries Could Ramp Up Output in 40-60 Days From End of Crisis, Vitol Bahrain Says - EnergyNow.com",
+    "titleAr": "Middle East Oil Refineries Could Ramp Up Output in 40-60 Days From End of Crisis, Vitol Bahrain Says - EnergyNow.com",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUGVBN1EyZ0xKOURvRndfTkhLMkZWNW5seHVaNGNvWE9TV0dJa0hjQ05ZQzA3TGlpQWk0R2s1bnROQmVnamJ1YkFKM25sTGpIbmRldjRybW02YXlLMFcyNEs4VF9OYVBERUk2M3JLaEkwSGhKM244cTJ5WG5HNjRNTDU1eTQyZmd3TVhCZVczbWVreWd3WmJSS1IzRUl0VzUtYmxORER2U1pyQnJ2Z1F4UFhWRmlGWHdvZzRoRmpqeVZzdWNsaDdpTFBn?oc=5",
     "source": "Reuters (Google News)",
-    "pubDate": 1798496602000,
-    "summaryEn": "Pentagon to Move Carrier to Middle East From Caribbean, Officials Say EnergyNow.com",
-    "summaryAr": "Pentagon to Move Carrier to Middle East From Caribbean, Officials Say EnergyNow.com",
+    "pubDate": 1798497257000,
+    "summaryEn": "Middle East Oil Refineries Could Ramp Up Output in 40-60 Days From End of Crisis, Vitol Bahrain Says EnergyNow.com",
+    "summaryAr": "Middle East Oil Refineries Could Ramp Up Output in 40-60 Days From End of Crisis, Vitol Bahrain Says EnergyNow.com",
     "tags": [
       {
         "textEn": "INTEL",
@@ -384,22 +512,6 @@
     ]
   },
   {
-    "titleEn": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
-    "titleAr": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1798482000000,
-    "summaryEn": "Iran says no talks with US unless sanctions lifted, naval blockade ended Reuters",
-    "summaryAr": "Iran says no talks with US unless sanctions lifted, naval blockade ended Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
     "titleEn": "How the UN lost ground in the Middle East during Guterres's decade in office - The National",
     "titleAr": "How the UN lost ground in the Middle East during Guterres's decade in office - The National",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLW9pazZWdU1mczZUTW4zaWpXc3k4UG1sUVc0UXc2Q2dLWkIzNWJHVjFlOWdmVmxLLXFLcktMSG5jTjZfbXp2VTcybWhnWlN3dmdsT1lQTEJCSkp6WFQzbWpEdmtDQjd5LTJtT1hlck0tV2JqbzhZQVZtVTA5RW5lSTVHYTRmMlhGcDk2ZnNMNnc?oc=5",
@@ -416,6 +528,22 @@
     ]
   },
   {
+    "titleEn": "Israel central bank chief to step down nearly two years early - Reuters",
+    "titleAr": "Israel central bank chief to step down nearly two years early - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1798475712000,
+    "summaryEn": "Israel central bank chief to step down nearly two years early Reuters",
+    "summaryAr": "Israel central bank chief to step down nearly two years early Reuters",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
     "titleEn": "Middle East Oil Price War Heralds Post-Conflict Glut: Bousso - EnergyNow.com",
     "titleAr": "Middle East Oil Price War Heralds Post-Conflict Glut: Bousso - EnergyNow.com",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdDAtNEN2TjAzSWowV2NvODJVTC1rZS1WYUVXU3NvVXpOb2F6T3oxTW14TDFJeG9sakNkSkNHR0FUdXVyM3FTZzQ3VU1SVXJhbHNOOF82V012Qk9XYUF3MS1CREdtWnZVNjU5MUszdTN1WXhpUGkyVk14QUtsZlAxc2RBSVlPQVVfUURWRzFFaWhYcHAy?oc=5",
@@ -423,6 +551,22 @@
     "pubDate": 1798471282000,
     "summaryEn": "Middle East Oil Price War Heralds Post-Conflict Glut: Bousso EnergyNow.com",
     "summaryAr": "Middle East Oil Price War Heralds Post-Conflict Glut: Bousso EnergyNow.com",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Oil futures stabilise after spike from US strike on Cuba - Jamaica Gleaner",
+    "titleAr": "Oil futures stabilise after spike from US strike on Cuba - Jamaica Gleaner",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd0lSTGFFc2JDZG01UFpIYTlGSHZ4NHVrQ25RN3h6N0h4aDhueHJMWFlrbUVLa09Bdy1JcVQ0dFBwWS1Hb3JCcDJHazhrUFJNVVFhaTFPenR6M0EwNGZyc1pDcTNxVGs0RVNFNFUyYVYwNngxWFVJbndHNndIZGxVSW9nNGFwYU1INXYySlZ5bEx6LXEyMkUweklxUWs5MmdEZXQyTFZ3?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1798467302000,
+    "summaryEn": "Oil futures stabilise after spike from US strike on Cuba Jamaica Gleaner",
+    "summaryAr": "Oil futures stabilise after spike from US strike on Cuba Jamaica Gleaner",
     "tags": [
       {
         "textEn": "INTEL",
@@ -496,6 +640,22 @@
     ]
   },
   {
+    "titleEn": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
+    "titleAr": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1798453200000,
+    "summaryEn": "Iran says no talks with US unless sanctions lifted, naval blockade ended Reuters",
+    "summaryAr": "Iran says no talks with US unless sanctions lifted, naval blockade ended Reuters",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
     "titleEn": "Iran says Iraq capable of resolving tensions with armed factions - Reuters",
     "titleAr": "Iran says Iraq capable of resolving tensions with armed factions - Reuters",
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVXo3RnJhOE1PenBxU0pkaUk0MmUxNEhQU0h2Qi1sSTRHWVRXRm82czFvaGh0SWJReDM4VUcwbkpGMFRHODFxbFlGWFJBU1Q2ME5IUVBlQ0tqUkZzZXR5clBJUl9Xb0YyZzREZXVBY1JReDVvMHlRVTdNaUttYmZ3cFV2SXZRck5NOEZZWWFkWnR6bjBuQnByVkNWem1WNUV3QTRsQ054MzJ4RFhKNVh6T3NaOWZZZw?oc=5",
@@ -503,6 +663,22 @@
     "pubDate": 1798451029000,
     "summaryEn": "Iran says Iraq capable of resolving tensions with armed factions Reuters",
     "summaryAr": "Iran says Iraq capable of resolving tensions with armed factions Reuters",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Israel military denies strikes that caused large fire near Beirut - Breakingviews",
+    "titleAr": "Israel military denies strikes that caused large fire near Beirut - Breakingviews",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vREdySnFqUC01cEtsMExSUjdXOXkxRXlvZlFrM0QxZWY5MzRMRHUzazJGbHp3bHdoYTJkYkNUd3I4dzBXajJrcWN1Y0JTZnAzZmZqZndzOFltOHByTXdEMW5BZXpIdUI5NGQwVm44UQ?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1798450232000,
+    "summaryEn": "Israel military denies strikes that caused large fire near Beirut Breakingviews",
+    "summaryAr": "Israel military denies strikes that caused large fire near Beirut Breakingviews",
     "tags": [
       {
         "textEn": "INTEL",
@@ -528,22 +704,6 @@
     ]
   },
   {
-    "titleEn": "Oil futures stabilise after spike from US strike on Cuba By Reuters - Investing.com South Africa",
-    "titleAr": "Oil futures stabilise after spike from US strike on Cuba By Reuters - Investing.com South Africa",
-    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZnhWRXdXMkEybm4zd042bW1pb2FBZjl2TUlna0lyeXNOZzJmRlcxU0hQOUJMNTduMGRyWmFvLXJJNVlpb0llTnRUS1MzMUhvUWtLTVhZQk9Ea1NnVTBNc3QyNUZUaldlSGJVNlBZMFdTODFieGx2R2NycHFMWENBcHRSbkZnOUV2T3h4R2kxUHB5Tk1BTm9EZHdwR1BFWldFd19DaGo2aWxEOHNIWm9CaXVzZVdzaXU0Y2pXU1JPYmhVUnNWRGVjTlRQYzA2aExhZ2pCZk9SRjJxNG5qU1Zjd2otNFg5akVMUmY0Yg?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1798444193000,
-    "summaryEn": "Oil futures stabilise after spike from US strike on Cuba By Reuters Investing.com South Africa",
-    "summaryAr": "Oil futures stabilise after spike from US strike on Cuba By Reuters Investing.com South Africa",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
     "titleEn": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander - Reuters",
     "titleAr": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander - Reuters",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
@@ -551,166 +711,6 @@
     "pubDate": 1798440602000,
     "summaryEn": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander Reuters",
     "summaryAr": "Israeli military says it will strike Hezbollah in Bekaa after killing group's commander Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Oil falls as U.S. push for direct talks with Iran reduces Middle East tensions - CNBC",
-    "titleAr": "Oil falls as U.S. push for direct talks with Iran reduces Middle East tensions - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9JTjdLSE1rMlNfV29rUTh0bmZ3WklMTmFsVmVaeGtoM2c0QjdmTDYwbVJNdFVkd1JlWmhOWm9KaU1CRXVxaTVmcFBGOW9OYm1kazRKdFBVNWtFdm81cFhjZ0JXQ1NhTWZRalR2UmlUNDN6S2ltZmtObw?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1798437331000,
-    "summaryEn": "Oil falls as U.S. push for direct talks with Iran reduces Middle East tensions CNBC",
-    "summaryAr": "Oil falls as U.S. push for direct talks with Iran reduces Middle East tensions CNBC",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Israel military denies strikes that caused large fire near Beirut - Reuters",
-    "titleAr": "Israel military denies strikes that caused large fire near Beirut - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mSnV5emxCVXdqck85Z3hOdS1tQ1g2TmVsRlY0N3RyZ05EUjhzekUyMV9zdmk3S19sSnotU0tod09jZHRFcHRsQzVrVWU1LWxCT3RjU3kyY0s2ZnFHcXM1NFM0Z2d1VHc?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1798436250000,
-    "summaryEn": "Israel military denies strikes that caused large fire near Beirut Reuters",
-    "summaryAr": "Israel military denies strikes that caused large fire near Beirut Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Hundreds mourn Hezbollah commander killed in Israeli strike - Reuters",
-    "titleAr": "Hundreds mourn Hezbollah commander killed in Israeli strike - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaZkRha2d2YkdLTXpaMnl1MHVDQzBldGNPNVF5Z0hrTWRPOGlFODhyRzZSZDFaLWIwVU5tRk91dGxDYzRLemFKNGtOYUZvYndLYW1ZYjJLNmlyUGRYNkJNUThZemR4Vms?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1798428411000,
-    "summaryEn": "Hundreds mourn Hezbollah commander killed in Israeli strike Reuters",
-    "summaryAr": "Hundreds mourn Hezbollah commander killed in Israeli strike Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-    "titleAr": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-    "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-    "source": "The Hacker News",
-    "pubDate": 1798427069000,
-    "summaryEn": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project war…",
-    "summaryAr": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project war…",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Oil falls as US push for direct talks with Iran reduces Middle East tensions - TradingView",
-    "titleAr": "Oil falls as US push for direct talks with Iran reduces Middle East tensions - TradingView",
-    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbWlhZGs2LUpPbUpUR2lZeUdtS1RYS0psc1VFV2pjcFRyY1JiY016U011OERGLUpOZTIwdnNJZ3dsaGpkNFRoR2hDcGdtV1pFTWJZRUdCZWZBZGltRWZwQ2xWX3B5UHpiSnBpYVR4RWxMczJ5aHFGMWxURFdqVTF0a0t6TVN3WVA1cUNPSHh4d3pRWUhzeTAtcXZWcTBMRm14SWhINmtJQ2RQNkJZRlgzem1UNFRuUUxUb2N1R1h2YklGc1dsLUh4SlBJaGo3Z0dhQmd2Z1g1QXB3X1JZVlhJ?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1798424160000,
-    "summaryEn": "Oil falls as US push for direct talks with Iran reduces Middle East tensions TradingView",
-    "summaryAr": "Oil falls as US push for direct talks with Iran reduces Middle East tensions TradingView",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Houthis, Yemeni government forces exchange blame over deadly Taiz market strike - Reuters",
-    "titleAr": "Houthis, Yemeni government forces exchange blame over deadly Taiz market strike - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObGxjcDlMYnJsLTZya2ZhSjlfMTdiT3hpdUZudmdmR1JYclFDVmhual9sQklSN3lFQ2lLRW0ybm5QU3BTZ1ZMMUZoV2VCSWltWDBmNTBmcG9EUWtrNzRYQ0VLYTR1dDA5ZDJCekZWTVI4Tl9pQThHcTItZXlOUHVDRFlaRFl6Uld1WlJza24yNzA5Q0ZzLVoyalpBMnlpWUs1ckQ0QjhxdzlTanRB?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1798409608000,
-    "summaryEn": "Houthis, Yemeni government forces exchange blame over deadly Taiz market strike Reuters",
-    "summaryAr": "Houthis, Yemeni government forces exchange blame over deadly Taiz market strike Reuters",
-    "tags": [
-      {
-        "textEn": "MARITIME",
-        "textAr": "ملاحة بحرية",
-        "class": "tag-urgent"
-      }
-    ]
-  },
-  {
-    "titleEn": "Tanker struck by unknown projectile off Oman's Khasab, UKMTO says - Reuters",
-    "titleAr": "Tanker struck by unknown projectile off Oman's Khasab, UKMTO says - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPek92Mkx0aHluQzlVbGlLdEpDQ19OUndzdWdwU1J2dFBPU190am1BT0FMaDFHaFo5YnNQaWcwbEtvcEhqOW9EWWZsM0d6UEJDV3pmbkM2R1NaNkluaElRaHprV0Y2SHR5dFZZMXdyWjh4VThWRUtUa29fa2xuVVBibVZJbXR0LWo1aU54Mlk5Ty13aWxiVGdDb08yNDFVbkxvaE5vbVVwYk9CQUh5Mno0cDQ4ay1FNHRF?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1798407550000,
-    "summaryEn": "Tanker struck by unknown projectile off Oman's Khasab, UKMTO says Reuters",
-    "summaryAr": "Tanker struck by unknown projectile off Oman's Khasab, UKMTO says Reuters",
-    "tags": [
-      {
-        "textEn": "MARITIME",
-        "textAr": "ملاحة بحرية",
-        "class": "tag-urgent"
-      }
-    ]
-  },
-  {
-    "titleEn": "US asked Iran for direct talks, says senior Iranian official - Reuters",
-    "titleAr": "US asked Iran for direct talks, says senior Iranian official - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWThzMHpGdDNFNk5uaENJbVgwem5GNGNqRlJXa3JmaGdpOUd1S0ZDM2daN2tLMmRaVEI2a0JMeHVzai16azBfLTRTQUo0Rmh6d0Q0YkxpU212dlJ4RmhMbnA5LWZzTXFjTU8xUEZ0TDFTTmZuU2FfcUZzYUxlTGJLaGItYTAyS3IyRzZkNW9WbVJuVkZHdVlsRWUxdW9GWlhEekNPMHpXUFp3TmNjakE?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1798403100000,
-    "summaryEn": "US asked Iran for direct talks, says senior Iranian official Reuters",
-    "summaryAr": "US asked Iran for direct talks, says senior Iranian official Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Houthis claim responsibility for attack on Saudi power station - Reuters",
-    "titleAr": "Houthis claim responsibility for attack on Saudi power station - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONDFmWEpMREw4bnNHSUxFZndSaml6MkUtd2tmYTQ0cHBVMHk4Ymt2azZhbUNVUkJqNE5ONkZBQVhzTTcwRDZkVzdaa2s4ZXlqNmFDNUZnenU2a0lxT0Jkc2JlSFFBaHBzUldWZVNHTW5DZURxSXRGaVN1OGVLNUkyU1Y2bC1rR0Q4QzlIWV9Hbmx4MjBkSzBpMXFXOXo5YlVxaFU0SjhGNEtDbTUxRkE?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1798399502000,
-    "summaryEn": "Houthis claim responsibility for attack on Saudi power station Reuters",
-    "summaryAr": "Houthis claim responsibility for attack on Saudi power station Reuters",
-    "tags": [
-      {
-        "textEn": "MARITIME",
-        "textAr": "ملاحة بحرية",
-        "class": "tag-urgent"
-      }
-    ]
-  },
-  {
-    "titleEn": "Funeral held for Hezbollah commander killed in Israeli strike",
-    "titleAr": "Funeral held for Hezbollah commander killed in Israeli strike",
-    "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Middle East",
-    "pubDate": 1798393870000,
-    "summaryEn": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-    "summaryAr": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
     "tags": [
       {
         "textEn": "INTEL",
