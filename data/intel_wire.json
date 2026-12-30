@@ -1,5 +1,37 @@
 [
   {
+    "titleEn": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
+    "titleAr": "Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba",
+    "link": "https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798657685000,
+    "summaryEn": "A report says Israel shared intelligence with Trump in June 2025, indicating that Iran had provided drones to Cuba.",
+    "summaryAr": "A report says Israel shared intelligence with Trump in June 2025, indicating that Iran had provided drones to Cuba.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah - Reuters",
+    "titleAr": "Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVy1JWWhOeGJIdk82by12RmlrWTd6NXZrS084Z1FsWjJPOVlVSi1MMExRWFdKTkc4M1NzY3hMZmNsbm5NeTNVNnJLVTlIcjJFc1FtVW9BNUs5ekFBTTFuTGZTV2w0VGMwaGUzclZjTFFWbHZWZ0Q0QThMTloxVVVEY3hHdVhKdGdJTzgxT2xkWDViQ3kwbWdvT1JacU0wd3JjSFV3SzlpOEFpVTBYOE1pQXowcklVdzc3M2k2cWJqdm04MU01dENMQw?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1798657134000,
+    "summaryEn": "Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah Reuters",
+    "summaryAr": "Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah Reuters",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
     "titleEn": "Cuban president says US claims of drone threat ‘completely ridiculous’",
     "titleAr": "Cuban president says US claims of drone threat ‘completely ridiculous’",
     "link": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss",
@@ -23,22 +55,6 @@
     "pubDate": 1798646192000,
     "summaryEn": "Baghdad and Kataib Hezbollah advance disarmament talks, signalling progress to bring militias under state control.",
     "summaryAr": "Baghdad and Kataib Hezbollah advance disarmament talks, signalling progress to bring militias under state control.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah - Reuters",
-    "titleAr": "Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVy1JWWhOeGJIdk82by12RmlrWTd6NXZrS084Z1FsWjJPOVlVSi1MMExRWFdKTkc4M1NzY3hMZmNsbm5NeTNVNnJLVTlIcjJFc1FtVW9BNUs5ekFBTTFuTGZTV2w0VGMwaGUzclZjTFFWbHZWZ0Q0QThMTloxVVVEY3hHdVhKdGdJTzgxT2xkWDViQ3kwbWdvT1JacU0wd3JjSFV3SzlpOEFpVTBYOE1pQXowcklVdzc3M2k2cWJqdm04MU01dENMQw?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1798645926000,
-    "summaryEn": "Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah Reuters",
-    "summaryAr": "Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah Reuters",
     "tags": [
       {
         "textEn": "INTEL",
@@ -224,13 +240,13 @@
     ]
   },
   {
-    "titleEn": "Tensions flare in Beirut as Hezbollah supporters block major roads",
-    "titleAr": "Tensions flare in Beirut as Hezbollah supporters block major roads",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tensions-flare-in-beirut-as-hezbollah-supporters-block-major-roads?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798633133000,
-    "summaryEn": "Major roads in Beirut have reopened following renewed protests by Hezbollah supporters.",
-    "summaryAr": "Major roads in Beirut have reopened following renewed protests by Hezbollah supporters.",
+    "titleEn": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+    "titleAr": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+    "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+    "source": "CISA Advisories",
+    "pubDate": 1798632000000,
+    "summaryEn": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-S…",
+    "summaryAr": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-S…",
     "tags": [
       {
         "textEn": "INTEL",
@@ -256,13 +272,13 @@
     ]
   },
   {
-    "titleEn": "Israel supplied US with unverified intel before Cuba strikes – Reuters - RT International",
-    "titleAr": "Israel supplied US with unverified intel before Cuba strikes – Reuters - RT International",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85Q3U1UXl1YzVpd1o3eVhOZGNrZmEzRnk2VzdFU00yMnhtQnZsa1R3RzVrLV8xdTNBNnJ0S2xlc0NCWnF6c21QVVFJbU9qNHl4allRQjdHSjdPUFFGTEpZQzBCZngyOFhFRVHSAW9BVV95cUxQNkVITjVkekZJQVJzLWJnWVowQ0p1RTBkWG9LdE9hM2pGV3JKLW1xNTV0NVozdDAyTDd3a1VLLU5GQUJONDgzcFAwdUNXTWdxcWJjZjhuYlNweEw5Tkl3QUJ1YndlUl9TN3lfZmdId1k?oc=5",
+    "titleEn": "Aluminium hits 18-month lows after Middle East smelter returns - TradingView",
+    "titleAr": "Aluminium hits 18-month lows after Middle East smelter returns - TradingView",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPY09RVTRjN2lTYXlXdjRtUUZ1QnpINV8yTExkeDZzRXRZbmdSUDBaTjV6QzF3U0pvTmZuRkpSODVwTlFiOENlTFVLUXdRb1lxVTFmNmFqNUxPUnhnWEFybXJaVUJZMHpTeHJ6RnctSDhRTDc1TGtlWUtjT294b1RBd1pKVEtJSmgwUDR6QVVIWGFNTU9MLU50YW9GQ3hCQ0JOc01aYmRsQ0g2TEpucUQzRmtiSVdLbWZJMGplZlBuMWRMMGllYzVuVmdoSGY?oc=5",
     "source": "Reuters (Google News)",
-    "pubDate": 1798627500000,
-    "summaryEn": "Israel supplied US with unverified intel before Cuba strikes – Reuters RT International",
-    "summaryAr": "Israel supplied US with unverified intel before Cuba strikes – Reuters RT International",
+    "pubDate": 1798630738000,
+    "summaryEn": "Aluminium hits 18-month lows after Middle East smelter returns TradingView",
+    "summaryAr": "Aluminium hits 18-month lows after Middle East smelter returns TradingView",
     "tags": [
       {
         "textEn": "INTEL",
@@ -354,9 +370,9 @@
   {
     "titleEn": "Red Cross delivers medical supplies to Yemen's besieged Taiz - Reuters",
     "titleAr": "Red Cross delivers medical supplies to Yemen's besieged Taiz - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRWNvbnF1b0dTR240T0RkMURyTHg0M2V5Y21NSGZ2eFBlQkFhVjJ0VzBaTk9jc2laMmR0dVpkWThXZWkzb3VVYXZIRDFnQURmSDk5Q2x4Ujc4V0Z4MXFCU0tXM1RNNVB0VGs3TTBadk53WXZTaU14ek9wY2hNODg1V3Nvc1IxbjV2c1BKdTVWNXA4eHVtUUZyZDFrSkp3TFJZdERkVnJXa3B3RUVJcTRB?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtcGF0dmpKcU05TEFheW5vOElDVlVXSks1Rk94aWpEdHhVbVVlbEp3amE1RVpjZTRtTnR3enpjdFdtNndRSU1qbUZTeVVkOUphUGQwTzNOaUtXRjYyLWczdkF2dTFCa2s?oc=5",
     "source": "Reuters (Google News)",
-    "pubDate": 1798590124000,
+    "pubDate": 1798589434000,
     "summaryEn": "Red Cross delivers medical supplies to Yemen's besieged Taiz Reuters",
     "summaryAr": "Red Cross delivers medical supplies to Yemen's besieged Taiz Reuters",
     "tags": [
@@ -384,34 +400,18 @@
     ]
   },
   {
-    "titleEn": "Trump was briefed on Israeli intelligence asserting a Cuba drone threat: Report - Middle East Eye",
-    "titleAr": "Trump was briefed on Israeli intelligence asserting a Cuba drone threat: Report - Middle East Eye",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZnJfQ29meDlWcnlUaXF0enJpaS1xYjFHX0NCekd3OTc4bF93NzVvTG1kLWRrY2djd3dBRzFIcVJYTU9wYWxRX0NEdTNpTHRXQmVFMjI3OElyTkNHNjFjbk5iUXBjMFBMYzBxRHUwcUw3aWdQcXV5SHJ0MHh6TGVWQ2R2WlRlX3JFOC1oUXVBR19FMDBuWE9HVFI0TVh6Zm5CX2gwTXkyZWZyLTVnaU1BMHIzcUNPZldvQ1JlWndSd1YwZw?oc=5",
+    "titleEn": "Asia Pivots to Coal as Middle East Conflict Chokes LNG Supply - EnergyNow.com",
+    "titleAr": "Asia Pivots to Coal as Middle East Conflict Chokes LNG Supply - EnergyNow.com",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOamczazBVQWd3UXkyWGdFMkp5U1lCd3gxRlB2ZGlTUXI5OUxsMkhkLThEcVhlSDMzcU1OdlgyQzNITlIteDFsNXd5NmEtdkFxVlVEOVB0RVotRmhfYm9INV9aeW1HanNNc2g3OUozdktwTzQzWFliQzBLNjVkUTZxUjNCREJvYkVhdTByT3Q0cTVYQXcxTWtB?oc=5",
     "source": "Reuters (Google News)",
-    "pubDate": 1798584240000,
-    "summaryEn": "Trump was briefed on Israeli intelligence asserting a Cuba drone threat: Report Middle East Eye",
-    "summaryAr": "Trump was briefed on Israeli intelligence asserting a Cuba drone threat: Report Middle East Eye",
+    "pubDate": 1798583802000,
+    "summaryEn": "Asia Pivots to Coal as Middle East Conflict Chokes LNG Supply EnergyNow.com",
+    "summaryAr": "Asia Pivots to Coal as Middle East Conflict Chokes LNG Supply EnergyNow.com",
     "tags": [
       {
         "textEn": "INTEL",
         "textAr": "استخبارات",
         "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Oil prices dip despite Gulf tanker attacks - Yahoo Finance",
-    "titleAr": "Oil prices dip despite Gulf tanker attacks - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcnNCMXM1LU8yX2JyTFFNZ2xJejRRRVg3M0tkeEpobnlhVGY2TzlMczdQVXpGemF4T0VhNEdVY0RueWsxYVhXQ2hSOVBHODhRTEs0YnYxTkluS0lPQzlGcnQ3alZuaXd4b0R2Vk1ITkdQT0NxOVlqeDNRYW1OSVNkODk0ZWk2TE1zV2huMWVfYlY?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1798583548000,
-    "summaryEn": "Oil prices dip despite Gulf tanker attacks Yahoo Finance",
-    "summaryAr": "Oil prices dip despite Gulf tanker attacks Yahoo Finance",
-    "tags": [
-      {
-        "textEn": "MARITIME",
-        "textAr": "ملاحة بحرية",
-        "class": "tag-urgent"
       }
     ]
   },
