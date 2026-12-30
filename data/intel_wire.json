@@ -32,8 +32,8 @@
     ]
   },
   {
-    "titleEn": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
-    "titleAr": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
+    "titleEn": "Iran war live: Trump says US ‘not fighting very much, just hanging around’",
+    "titleAr": "Iran war live: Trump says US ‘not fighting very much, just hanging around’",
     "link": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
     "source": "Al Jazeera",
     "pubDate": 1798588800000,
@@ -300,22 +300,6 @@
         "textEn": "MARITIME",
         "textAr": "ملاحة بحرية",
         "class": "tag-urgent"
-      }
-    ]
-  },
-  {
-    "titleEn": "Reuters: Iran Steps Up Arming of Kata'ib Hezbollah to Counter Al-Zaidi - Yemen Online",
-    "titleAr": "Reuters: Iran Steps Up Arming of Kata'ib Hezbollah to Counter Al-Zaidi - Yemen Online",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB4bE1TSWpwVVhHMnFkZ2hseXlMNkZwNUljSm1pYU5pdmtrWXdKSDVIalZRbHZaOFk3X2o4dnVUeHNnLXNpMnhlMGFJRmFfS281QnhhUQ?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1798570079000,
-    "summaryEn": "Reuters: Iran Steps Up Arming of Kata'ib Hezbollah to Counter Al-Zaidi Yemen Online",
-    "summaryAr": "Reuters: Iran Steps Up Arming of Kata'ib Hezbollah to Counter Al-Zaidi Yemen Online",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
       }
     ]
   },
@@ -716,6 +700,22 @@
         "textEn": "INTEL",
         "textAr": "استخبارات",
         "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Middle East Oil Exports Drop at Least 60% as Hormuz Stays Mostly Closed, Data Shows - EnergyNow.com",
+    "titleAr": "Middle East Oil Exports Drop at Least 60% as Hormuz Stays Mostly Closed, Data Shows - EnergyNow.com",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZFpxOE81X2xtUmRpYzlreEtocU9VY0ZkeVp5UE9BYlFpNmFEMzRKTVcxNHhPeXR2UmFhVThXRk5iVTgwaXc4R01JeVNCQkNVUzkxN1NDeXdCcHk2YW1xelpiUF9lcGpnT1prUzJWTzlxSkNPRHc4dXprWElreXNxeHdmUDFGLXJMRDE2c2VBc1JnSkQ2SmVuaV84VjZleVR6YWJHSnF0WjJUTmxTOThIUTFB?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1798459711000,
+    "summaryEn": "Middle East Oil Exports Drop at Least 60% as Hormuz Stays Mostly Closed, Data Shows EnergyNow.com",
+    "summaryAr": "Middle East Oil Exports Drop at Least 60% as Hormuz Stays Mostly Closed, Data Shows EnergyNow.com",
+    "tags": [
+      {
+        "textEn": "MARITIME",
+        "textAr": "ملاحة بحرية",
+        "class": "tag-urgent"
       }
     ]
   }
