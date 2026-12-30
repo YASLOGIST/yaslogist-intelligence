@@ -1,11 +1,11 @@
 [
   {
     "country": "Iran",
-    "attacks": "15",
+    "attacks": "19",
     "previous": "3",
     "intensity": "Critical",
     "trend": "up",
-    "deltaPct": 400,
+    "deltaPct": 533.3,
     "class": "intensity-high"
   },
   {
@@ -19,11 +19,11 @@
   },
   {
     "country": "Yemen",
-    "attacks": "3",
+    "attacks": "4",
     "previous": "1",
     "intensity": "Medium",
     "trend": "up",
-    "deltaPct": 200,
+    "deltaPct": 300,
     "class": "intensity-med"
   },
   {
@@ -56,10 +56,10 @@
   {
     "country": "Egypt",
     "attacks": "0",
-    "previous": "1",
+    "previous": "0",
     "intensity": "Low",
     "trend": "down",
-    "deltaPct": -100,
+    "deltaPct": 0,
     "class": "intensity-low"
   },
   {
