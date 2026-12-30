@@ -1,12 +1,12 @@
 [
   {
-    "titleEn": "Iraq says progress made in al-Zaidi’s talks with Iran-aligned armed group",
-    "titleAr": "Iraq says progress made in al-Zaidi’s talks with Iran-aligned armed group",
-    "link": "https://www.aljazeera.com/news/2026/12/30/iraq-says-progress-made-in-al-zaidis-talks-with-iran-aligned-armed-group?traffic_source=rss",
+    "titleEn": "Cuban president says US claims of drone threat ‘completely ridiculous’",
+    "titleAr": "Cuban president says US claims of drone threat ‘completely ridiculous’",
+    "link": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss",
     "source": "Al Jazeera",
-    "pubDate": 1798630105000,
-    "summaryEn": "Kataib Hezbollah reports 'positive outcomes' but has not agreed to disarm, as Baghdad targets June 30 deadline.",
-    "summaryAr": "Kataib Hezbollah reports 'positive outcomes' but has not agreed to disarm, as Baghdad targets June 30 deadline.",
+    "pubDate": 1798649875000,
+    "summaryEn": "Experts say images shared by Washington of drones it targeted do not have major offensive capabilities.",
+    "summaryAr": "Experts say images shared by Washington of drones it targeted do not have major offensive capabilities.",
     "tags": [
       {
         "textEn": "INTEL",
@@ -16,18 +16,258 @@
     ]
   },
   {
-    "titleEn": "Why Iran has warned South Korea over naval operations near Hormuz",
-    "titleAr": "Why Iran has warned South Korea over naval operations near Hormuz",
-    "link": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz?traffic_source=rss",
+    "titleEn": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
+    "titleAr": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
+    "link": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss",
     "source": "Al Jazeera",
-    "pubDate": 1798627757000,
-    "summaryEn": "Iran warns that South Korea will face 'consequences' for expanding naval operations to areas nearer its shores.",
-    "summaryAr": "Iran warns that South Korea will face 'consequences' for expanding naval operations to areas nearer its shores.",
+    "pubDate": 1798646192000,
+    "summaryEn": "Baghdad and Kataib Hezbollah advance disarmament talks, signalling progress to bring militias under state control.",
+    "summaryAr": "Baghdad and Kataib Hezbollah advance disarmament talks, signalling progress to bring militias under state control.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah - Reuters",
+    "titleAr": "Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVy1JWWhOeGJIdk82by12RmlrWTd6NXZrS084Z1FsWjJPOVlVSi1MMExRWFdKTkc4M1NzY3hMZmNsbm5NeTNVNnJLVTlIcjJFc1FtVW9BNUs5ekFBTTFuTGZTV2w0VGMwaGUzclZjTFFWbHZWZ0Q0QThMTloxVVVEY3hHdVhKdGdJTzgxT2xkWDViQ3kwbWdvT1JacU0wd3JjSFV3SzlpOEFpVTBYOE1pQXowcklVdzc3M2k2cWJqdm04MU01dENMQw?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1798645926000,
+    "summaryEn": "Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah Reuters",
+    "summaryAr": "Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah Reuters",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
+    "titleAr": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798644695000,
+    "summaryEn": "Russian strikes damaged at least three high-rise buildings and a kindergarten in Kyiv.",
+    "summaryAr": "Russian strikes damaged at least three high-rise buildings and a kindergarten in Kyiv.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+    "titleAr": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+    "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+    "source": "The Hacker News",
+    "pubDate": 1798643938000,
+    "summaryEn": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. …",
+    "summaryAr": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. …",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+    "titleAr": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+    "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+    "source": "The Hacker News",
+    "pubDate": 1798643246000,
+    "summaryEn": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authenticat…",
+    "summaryAr": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authenticat…",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Right-wing violence after Netanyahu-backed rallies echoes dark Israel episodes - Reuters",
+    "titleAr": "Right-wing violence after Netanyahu-backed rallies echoes dark Israel episodes - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZG92aWVoWXFDZmtMdncxcUxmaWI5NjZaRDVCeUVQS0dtYWozcDRCb2ZsRmhySWdsUzNENWo1ZHA2Z2ZtX3FhX1hLTGFLbTk1Vk5lY1NKSEc0cWFBQl9feU04RlE3Uk9fZ2ZRQ3ZRZ284OXRPWEZra1V2QkF5Qksyc1FobkJyeEhmbnh5bGgyWHhfc1FnZEVySXdtMk9idkFfRE80THV2c0lqMHRCXzFhSHBXLTNIcFM2N2hTc0ktQnp1NGc2OUpEemxYT0o?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1798642966000,
+    "summaryEn": "Right-wing violence after Netanyahu-backed rallies echoes dark Israel episodes Reuters",
+    "summaryAr": "Right-wing violence after Netanyahu-backed rallies echoes dark Israel episodes Reuters",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Germany questions legality of US strikes on Cuba",
+    "titleAr": "Germany questions legality of US strikes on Cuba",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/germany-questions-legality-of-us-strikes-on-cuba?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798642932000,
+    "summaryEn": "Germany has said the US strikes on Cuba have no basis in international law.",
+    "summaryAr": "Germany has said the US strikes on Cuba have no basis in international law.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Which countries support US aggression towards Cuba, and why?",
+    "titleAr": "Which countries support US aggression towards Cuba, and why?",
+    "link": "https://www.aljazeera.com/news/2026/12/30/which-countries-support-us-aggression-towards-cuba-and-why?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798639376000,
+    "summaryEn": "Latin American support for Trump's strike on Cuba is down to transactional interests, observers say.",
+    "summaryAr": "Latin American support for Trump's strike on Cuba is down to transactional interests, observers say.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Israel joining UNICEF board despite killing more than 20,000 children",
+    "titleAr": "Israel joining UNICEF board despite killing more than 20,000 children",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/israel-joining-unicef-board-despite-killing-more-than-20000-children?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798639006000,
+    "summaryEn": "Israel will join UNICEF’s executive board from January 1st, despite killing nearly 22,000 Palestinian children.",
+    "summaryAr": "Israel will join UNICEF’s executive board from January 1st, despite killing nearly 22,000 Palestinian children.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "‘Houthis of the Caribbean’: Could Cuba threaten shipping as the US claims?",
+    "titleAr": "‘Houthis of the Caribbean’: Could Cuba threaten shipping as the US claims?",
+    "link": "https://www.aljazeera.com/news/2026/12/30/houthis-of-the-caribbean-could-cuba-threaten-shipping-as-the-us-claims?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798638710000,
+    "summaryEn": "Experts say Cuba likely possesses some capability to disrupt shipping lanes but lacks the will to do so.",
+    "summaryAr": "Experts say Cuba likely possesses some capability to disrupt shipping lanes but lacks the will to do so.",
     "tags": [
       {
         "textEn": "MARITIME",
         "textAr": "ملاحة بحرية",
         "class": "tag-urgent"
+      }
+    ]
+  },
+  {
+    "titleEn": "Israel forecasts Ben Gurion Airport traffic to rise 25% in 2027 - Reuters",
+    "titleAr": "Israel forecasts Ben Gurion Airport traffic to rise 25% in 2027 - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUWFvTTZ2NGRjZWtCTWdDeDRVZi1Wc0dFbmlWSzU2UDhrdk9aOXEwZWtWRGFrdEdiRUlmaUY0T3hxZDFEWklMeHE5TkJQbXMwUEJoR2tncF9wbzF6Vi1CdThSUy1ULTJWbVVtQ3dITTYxbEkzaFFSdUkzN3RQZ2JTblEzQ2IwRFdlTklMLVZFVUd0UWlKa0xYTWhGcEIwVmpvdjZmVWRMWjFEVWd3UF9j?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1798634265000,
+    "summaryEn": "Israel forecasts Ben Gurion Airport traffic to rise 25% in 2027 Reuters",
+    "summaryAr": "Israel forecasts Ben Gurion Airport traffic to rise 25% in 2027 Reuters",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Why is Israel joining UNICEF’s board despite killing 21,000 children?",
+    "titleAr": "Why is Israel joining UNICEF’s board despite killing 21,000 children?",
+    "link": "https://www.aljazeera.com/news/2026/12/30/why-is-israel-joining-unicefs-board-despite-killing-21000-children?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798633400000,
+    "summaryEn": "Israel joins executive board of UN children's division, sparking outrage over grave violations against children in Gaza.",
+    "summaryAr": "Israel joins executive board of UN children's division, sparking outrage over grave violations against children in Gaza.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Flydubai co-pilot to stand trial in UAE on hijacking and terrorism charges",
+    "titleAr": "Flydubai co-pilot to stand trial in UAE on hijacking and terrorism charges",
+    "link": "https://www.bbc.co.uk/news/articles/ckwyydy89njyo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Middle East",
+    "pubDate": 1798633282000,
+    "summaryEn": "The co-pilot is accused of planning to crash the plane, which was flying to Israel with more than 170 people on board.",
+    "summaryAr": "The co-pilot is accused of planning to crash the plane, which was flying to Israel with more than 170 people on board.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Tensions flare in Beirut as Hezbollah supporters block major roads",
+    "titleAr": "Tensions flare in Beirut as Hezbollah supporters block major roads",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tensions-flare-in-beirut-as-hezbollah-supporters-block-major-roads?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798633133000,
+    "summaryEn": "Major roads in Beirut have reopened following renewed protests by Hezbollah supporters.",
+    "summaryAr": "Major roads in Beirut have reopened following renewed protests by Hezbollah supporters.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Iranian scientist was assassinated by Israel, Tasnim news agency reports - Reuters",
+    "titleAr": "Iranian scientist was assassinated by Israel, Tasnim news agency reports - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaEV1RkM3YWN3bExZWHBacWJJdTdleThWaWc3dUlmYUQ2Q0dLaUd5ZVA1clhqeE1iRjF5SjRjb0NCUklZRG1Za0hvV0lrd3VwUjktRllucHFtOFl6dW9EWE12U0RkbGtEX0RoMXZFWEZzTlhpTUwzUmhoanBXTzR5SWQycGJkMzROSmdCVGlmXzF1TWh2cmE0Vi1mN2trS0t1LWVnZHJ2TUppZFlqdGt0dGtxWmpkaFpTRGUtWWtUaWg1Zms?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1798631491000,
+    "summaryEn": "Iranian scientist was assassinated by Israel, Tasnim news agency reports Reuters",
+    "summaryAr": "Iranian scientist was assassinated by Israel, Tasnim news agency reports Reuters",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Israel supplied US with unverified intel before Cuba strikes – Reuters - RT International",
+    "titleAr": "Israel supplied US with unverified intel before Cuba strikes – Reuters - RT International",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85Q3U1UXl1YzVpd1o3eVhOZGNrZmEzRnk2VzdFU00yMnhtQnZsa1R3RzVrLV8xdTNBNnJ0S2xlc0NCWnF6c21QVVFJbU9qNHl4allRQjdHSjdPUFFGTEpZQzBCZngyOFhFRVHSAW9BVV95cUxQNkVITjVkekZJQVJzLWJnWVowQ0p1RTBkWG9LdE9hM2pGV3JKLW1xNTV0NVozdDAyTDd3a1VLLU5GQUJONDgzcFAwdUNXTWdxcWJjZjhuYlNweEw5Tkl3QUJ1YndlUl9TN3lfZmdId1k?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1798627500000,
+    "summaryEn": "Israel supplied US with unverified intel before Cuba strikes – Reuters RT International",
+    "summaryAr": "Israel supplied US with unverified intel before Cuba strikes – Reuters RT International",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
       }
     ]
   },
@@ -39,22 +279,6 @@
     "pubDate": 1798626203000,
     "summaryEn": "Iraq says progress made at prime minister's crisis talks with Iran-backed militia Reuters",
     "summaryAr": "Iraq says progress made at prime minister's crisis talks with Iran-backed militia Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Amsterdam protesters condemn US military strikes on Cuba",
-    "titleAr": "Amsterdam protesters condemn US military strikes on Cuba",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798625746000,
-    "summaryEn": "Amsterdam became the latest city to see protests against US military intervention in Cuba",
-    "summaryAr": "Amsterdam became the latest city to see protests against US military intervention in Cuba",
     "tags": [
       {
         "textEn": "INTEL",
@@ -80,22 +304,6 @@
     ]
   },
   {
-    "titleEn": "Saudi Arabia lifts Jazan alert; UKMTO says tanker hit at refinery - Reuters",
-    "titleAr": "Saudi Arabia lifts Jazan alert; UKMTO says tanker hit at refinery - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1798623930000,
-    "summaryEn": "Saudi Arabia lifts Jazan alert; UKMTO says tanker hit at refinery Reuters",
-    "summaryAr": "Saudi Arabia lifts Jazan alert; UKMTO says tanker hit at refinery Reuters",
-    "tags": [
-      {
-        "textEn": "MARITIME",
-        "textAr": "ملاحة بحرية",
-        "class": "tag-urgent"
-      }
-    ]
-  },
-  {
     "titleEn": "Trump saw Israeli intelligence suggesting Cuba threat: Reuters -... - LBCI Lebanon",
     "titleAr": "Trump saw Israeli intelligence suggesting Cuba threat: Reuters -... - LBCI Lebanon",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQl95QUNacFp3NEF2ejJOd0Y5NnBFdFBOWUtUcko5OVRqS2trM0tleGoyZEtZXzlqVnpTYW5QdXJNOHZYWjV2Z1JaeFFjZndPbXRoY1NBQVQwTWhIcDc2TFpibm5JSVRmc09iMWNfUVhzNVk5VTgybEF1NWsxaUpjQ0Y5MU5YMURGblJTVjFReGFMS0o3YVdVN0FvRUtVRE9YUjlIb3gxV205NmM4c2VxMQ?oc=5",
@@ -112,70 +320,6 @@
     ]
   },
   {
-    "titleEn": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
-    "titleAr": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
-    "link": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798622215000,
-    "summaryEn": "Flooding at 16 displacement sites affects more than 3,100 people as crews struggle with shortages of pumps and fuel.",
-    "summaryAr": "Flooding at 16 displacement sites affects more than 3,100 people as crews struggle with shortages of pumps and fuel.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Photos: Freezing rains, sewage worsen Gaza’s displacement camp crisis",
-    "titleAr": "Photos: Freezing rains, sewage worsen Gaza’s displacement camp crisis",
-    "link": "https://www.aljazeera.com/gallery/2026/12/30/photos-freezing-rains-and-sewage-worsen-gazas-displacement-camp-crisis?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798620962000,
-    "summaryEn": "Over 1.4 million displaced in Gaza endure freezing winter storms, as makeshift shelters fail and diseases threaten them.",
-    "summaryAr": "Over 1.4 million displaced in Gaza endure freezing winter storms, as makeshift shelters fail and diseases threaten them.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Turkiye says Russian-made S-400 missile systems have left the country",
-    "titleAr": "Turkiye says Russian-made S-400 missile systems have left the country",
-    "link": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798617996000,
-    "summaryEn": "Ankara is transferring ownership of Russian S-400 defence systems as it plans to buy F-35 fighter jets from the US.",
-    "summaryAr": "Ankara is transferring ownership of Russian S-400 defence systems as it plans to buy F-35 fighter jets from the US.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Israel considers 427 new settlement homes in occupied West Bank",
-    "titleAr": "Israel considers 427 new settlement homes in occupied West Bank",
-    "link": "https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798617571000,
-    "summaryEn": "Peace Now says plans would legalise an outpost near Beit Sahour and add nearly 400 homes in Bruchin settlement.",
-    "summaryAr": "Peace Now says plans would legalise an outpost near Beit Sahour and add nearly 400 homes in Bruchin settlement.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
     "titleEn": "Trump Was Warned by Israel of Iranian Drone Threat From Cuba, Reuters Reports - The Media Line",
     "titleAr": "Trump Was Warned by Israel of Iranian Drone Threat From Cuba, Reuters Reports - The Media Line",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdjdVZjhnZ3JOZ3NNYzUxSFc2cTFqNUlTVF9LSnYyUk1BZWYyN3I2S3EtQVNPSHdpV04xNFZITGVtRTFGeXE2NUNYYlJwelQ4VXFSWUp5Q2pFYXA4aU9LVUxYdzBHTEt2STd4ZFdOY1dMY3RsUl9LSWNrd1NBMEQtcXJDbXh0QTJDTllCRVpYYUk4UUg1SlU3NHJadEhncGVrOWRtZTQtZ1BhUElJNDFXQ3Bn?oc=5",
@@ -183,22 +327,6 @@
     "pubDate": 1798616173000,
     "summaryEn": "Trump Was Warned by Israel of Iranian Drone Threat From Cuba, Reuters Reports The Media Line",
     "summaryAr": "Trump Was Warned by Israel of Iranian Drone Threat From Cuba, Reuters Reports The Media Line",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Between blueberries and a ‘ceasefire’: A year of fighting for life in Gaza",
-    "titleAr": "Between blueberries and a ‘ceasefire’: A year of fighting for life in Gaza",
-    "link": "https://www.aljazeera.com/features/2026/12/30/between-blueberries-and-a-ceasefire-in-gaza-a-year-of-fighting-for-life?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798615448000,
-    "summaryEn": "Gaza correspondent Maram Humaid writes on trying to return to normal in Gaza, even when the reality is anything but that",
-    "summaryAr": "Gaza correspondent Maram Humaid writes on trying to return to normal in Gaza, even when the reality is anything but that",
     "tags": [
       {
         "textEn": "INTEL",
@@ -240,18 +368,18 @@
     ]
   },
   {
-    "titleEn": "Yemen's Houthis say they attacked energy facilities across Saudi Arabia - Reuters",
-    "titleAr": "Yemen's Houthis say they attacked energy facilities across Saudi Arabia - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVUdSSkk2elVkYTRmY29uYjdSQ3ZON0FWdWJ0RFhWRmNpZ0RhODRyVmpla1U0TWNNLWt0R1FpNVBEdml5aWwwcmczTzVySm9oT0V4bXNOQi1qOFR2bXJrR21udnBEY3hMNTJ2YlpIbGY4SGV4LWNwcUZOUmkwVTNiUXVxME5JbTRydjhQQ1prWDNaRmNhNFc3RHMybUlwaVV3Skk5dngwM1RCcHIzZU40dnUzSVhQUlhyNkZ0bWw5N2Y5UQ?oc=5",
+    "titleEn": "Middle East Oil Refineries Could Ramp Up Output in 40-60 Days From End of Crisis, Vitol Bahrain Says - EnergyNow.com",
+    "titleAr": "Middle East Oil Refineries Could Ramp Up Output in 40-60 Days From End of Crisis, Vitol Bahrain Says - EnergyNow.com",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUGVBN1EyZ0xKOURvRndfTkhLMkZWNW5seHVaNGNvWE9TV0dJa0hjQ05ZQzA3TGlpQWk0R2s1bnROQmVnamJ1YkFKM25sTGpIbmRldjRybW02YXlLMFcyNEs4VF9OYVBERUk2M3JLaEkwSGhKM244cTJ5WG5HNjRNTDU1eTQyZmd3TVhCZVczbWVreWd3WmJSS1IzRUl0VzUtYmxORER2U1pyQnJ2Z1F4UFhWRmlGWHdvZzRoRmpqeVZzdWNsaDdpTFBn?oc=5",
     "source": "Reuters (Google News)",
-    "pubDate": 1798587615000,
-    "summaryEn": "Yemen's Houthis say they attacked energy facilities across Saudi Arabia Reuters",
-    "summaryAr": "Yemen's Houthis say they attacked energy facilities across Saudi Arabia Reuters",
+    "pubDate": 1798584251000,
+    "summaryEn": "Middle East Oil Refineries Could Ramp Up Output in 40-60 Days From End of Crisis, Vitol Bahrain Says EnergyNow.com",
+    "summaryAr": "Middle East Oil Refineries Could Ramp Up Output in 40-60 Days From End of Crisis, Vitol Bahrain Says EnergyNow.com",
     "tags": [
       {
-        "textEn": "MARITIME",
-        "textAr": "ملاحة بحرية",
-        "class": "tag-urgent"
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
       }
     ]
   },
@@ -288,22 +416,6 @@
     ]
   },
   {
-    "titleEn": "South Korean parliament approves expanded naval mission near Hormuz, draws Iranian ire - Reuters",
-    "titleAr": "South Korean parliament approves expanded naval mission near Hormuz, draws Iranian ire - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWWxBVkNDWXl3STU2UFpXUklxdUNhai1mc3loSlRGeXpNWlVxaGNlV1lDR05IR1Y2MHNJbWhpMS05Zmp5cERiNThXOTRpUTYyd296MjZqUE9nUGlOOEpHWGFzdDFzNHcwMnhPcDJqWXhTYkVzN2xmRDAwRHk0elJjWVZ3TF9HU1VJQWJ5WUx2UW00U0F1eVVaWEFJT2F1YVdNeTFtcTVWZWROZlg0ZWJnelU5Q21wQU16WmdBbHowOA?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1798580895000,
-    "summaryEn": "South Korean parliament approves expanded naval mission near Hormuz, draws Iranian ire Reuters",
-    "summaryAr": "South Korean parliament approves expanded naval mission near Hormuz, draws Iranian ire Reuters",
-    "tags": [
-      {
-        "textEn": "MARITIME",
-        "textAr": "ملاحة بحرية",
-        "class": "tag-urgent"
-      }
-    ]
-  },
-  {
     "titleEn": "PaperCut patches seven flaws exploited in zero-day attacks",
     "titleAr": "PaperCut patches seven flaws exploited in zero-day attacks",
     "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
@@ -327,22 +439,6 @@
     "pubDate": 1798571852000,
     "summaryEn": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
     "summaryAr": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Reuters: Iran Steps Up Arming of Kata'ib Hezbollah to Counter Al-Zaidi - Yemen Online",
-    "titleAr": "Reuters: Iran Steps Up Arming of Kata'ib Hezbollah to Counter Al-Zaidi - Yemen Online",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB4bE1TSWpwVVhHMnFkZ2hseXlMNkZwNUljSm1pYU5pdmtrWXdKSDVIalZRbHZaOFk3X2o4dnVUeHNnLXNpMnhlMGFJRmFfS281QnhhUQ?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1798570079000,
-    "summaryEn": "Reuters: Iran Steps Up Arming of Kata'ib Hezbollah to Counter Al-Zaidi Yemen Online",
-    "summaryAr": "Reuters: Iran Steps Up Arming of Kata'ib Hezbollah to Counter Al-Zaidi Yemen Online",
     "tags": [
       {
         "textEn": "INTEL",
@@ -512,6 +608,22 @@
     ]
   },
   {
+    "titleEn": "South Korean parliament approves expanded naval mission near Hormuz, draws Iranian ire - Reuters",
+    "titleAr": "South Korean parliament approves expanded naval mission near Hormuz, draws Iranian ire - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWWxBVkNDWXl3STU2UFpXUklxdUNhai1mc3loSlRGeXpNWlVxaGNlV1lDR05IR1Y2MHNJbWhpMS05Zmp5cERiNThXOTRpUTYyd296MjZqUE9nUGlOOEpHWGFzdDFzNHcwMnhPcDJqWXhTYkVzN2xmRDAwRHk0elJjWVZ3TF9HU1VJQWJ5WUx2UW00U0F1eVVaWEFJT2F1YVdNeTFtcTVWZWROZlg0ZWJnelU5Q21wQU16WmdBbHowOA?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1798527540000,
+    "summaryEn": "South Korean parliament approves expanded naval mission near Hormuz, draws Iranian ire Reuters",
+    "summaryAr": "South Korean parliament approves expanded naval mission near Hormuz, draws Iranian ire Reuters",
+    "tags": [
+      {
+        "textEn": "MARITIME",
+        "textAr": "ملاحة بحرية",
+        "class": "tag-urgent"
+      }
+    ]
+  },
+  {
     "titleEn": "Oil Falls as US Push for Direct Talks with Iran Reduces Middle East Tensions - ASHARQ AL-AWSAT English",
     "titleAr": "Oil Falls as US Push for Direct Talks with Iran Reduces Middle East Tensions - ASHARQ AL-AWSAT English",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObVdXRkphRDFrdUg4QVBYUGpTelhvTDRmb3N4czAweUl3Q0Z3c2RCRXJnYzc1V2plUTc2eTZXQWdmMDlmZXpCWlBKZy11MWJPU01fYW83QzNHeGg3bzBSUTA2T1Y5emRJdjIwb1F2VHpvcFE3ZVctODRKZ1NLeTcxeFJUZlE2NnptTVhmWnhsQXozZ0ZsLWVkS29wSFpNMnlVdjB3a09NaW9XejJZ?oc=5",
@@ -576,22 +688,6 @@
     ]
   },
   {
-    "titleEn": "Middle East Oil Refineries Could Ramp Up Output in 40-60 Days From End of Crisis, Vitol Bahrain Says - EnergyNow.com",
-    "titleAr": "Middle East Oil Refineries Could Ramp Up Output in 40-60 Days From End of Crisis, Vitol Bahrain Says - EnergyNow.com",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUGVBN1EyZ0xKOURvRndfTkhLMkZWNW5seHVaNGNvWE9TV0dJa0hjQ05ZQzA3TGlpQWk0R2s1bnROQmVnamJ1YkFKM25sTGpIbmRldjRybW02YXlLMFcyNEs4VF9OYVBERUk2M3JLaEkwSGhKM244cTJ5WG5HNjRNTDU1eTQyZmd3TVhCZVczbWVreWd3WmJSS1IzRUl0VzUtYmxORER2U1pyQnJ2Z1F4UFhWRmlGWHdvZzRoRmpqeVZzdWNsaDdpTFBn?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1798497257000,
-    "summaryEn": "Middle East Oil Refineries Could Ramp Up Output in 40-60 Days From End of Crisis, Vitol Bahrain Says EnergyNow.com",
-    "summaryAr": "Middle East Oil Refineries Could Ramp Up Output in 40-60 Days From End of Crisis, Vitol Bahrain Says EnergyNow.com",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
     "titleEn": "Pentagon to Move Carrier to Middle East From Caribbean, Officials Say - EnergyNow.com",
     "titleAr": "Pentagon to Move Carrier to Middle East From Caribbean, Officials Say - EnergyNow.com",
     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNUNpeEtweXR5czNHU2pBcjE2MV9GdjZaclZtdTdST2RtUnBNNUhjVGhiZFNXQUF2RkxyaE9HYTYzeVEyekw4TTVsU2NZdGVMb3NjdkNyc2pHZHFsLXFOQ1B1Mm8xTVhwMDZVWmJtVkd0V3hOUnJORF84OUhSalJoTlhFcTlPWjdidjFoUzBHWEZqejIyckcyOWxKcTJ2WEc2?oc=5",
@@ -620,102 +716,6 @@
         "textEn": "MARITIME",
         "textAr": "ملاحة بحرية",
         "class": "tag-urgent"
-      }
-    ]
-  },
-  {
-    "titleEn": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-    "titleAr": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-    "source": "BleepingComputer",
-    "pubDate": 1798487975000,
-    "summaryEn": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
-    "summaryAr": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
-    "tags": [
-      {
-        "textEn": "ZERO-DAY",
-        "textAr": "يوم-الصفر",
-        "class": "tag-purple"
-      }
-    ]
-  },
-  {
-    "titleEn": "Britons detained in Iran sign joint letter by Europeans appealing for help",
-    "titleAr": "Britons detained in Iran sign joint letter by Europeans appealing for help",
-    "link": "https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Middle East",
-    "pubDate": 1798482246000,
-    "summaryEn": "The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail.",
-    "summaryAr": "The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "How the UN lost ground in the Middle East during Guterres's decade in office - The National",
-    "titleAr": "How the UN lost ground in the Middle East during Guterres's decade in office - The National",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLW9pazZWdU1mczZUTW4zaWpXc3k4UG1sUVc0UXc2Q2dLWkIzNWJHVjFlOWdmVmxLLXFLcktMSG5jTjZfbXp2VTcybWhnWlN3dmdsT1lQTEJCSkp6WFQzbWpEdmtDQjd5LTJtT1hlck0tV2JqbzhZQVZtVTA5RW5lSTVHYTRmMlhGcDk2ZnNMNnc?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1798479535000,
-    "summaryEn": "How the UN lost ground in the Middle East during Guterres's decade in office The National",
-    "summaryAr": "How the UN lost ground in the Middle East during Guterres's decade in office The National",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Oil prices settle lower, shaking off US strike on Cuba - Reuters",
-    "titleAr": "Oil prices settle lower, shaking off US strike on Cuba - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1798475710000,
-    "summaryEn": "Oil prices settle lower, shaking off US strike on Cuba Reuters",
-    "summaryAr": "Oil prices settle lower, shaking off US strike on Cuba Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Middle East Oil Price War Heralds Post-Conflict Glut: Bousso - EnergyNow.com",
-    "titleAr": "Middle East Oil Price War Heralds Post-Conflict Glut: Bousso - EnergyNow.com",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdDAtNEN2TjAzSWowV2NvODJVTC1rZS1WYUVXU3NvVXpOb2F6T3oxTW14TDFJeG9sakNkSkNHR0FUdXVyM3FTZzQ3VU1SVXJhbHNOOF82V012Qk9XYUF3MS1CREdtWnZVNjU5MUszdTN1WXhpUGkyVk14QUtsZlAxc2RBSVlPQVVfUURWRzFFaWhYcHAy?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1798471282000,
-    "summaryEn": "Middle East Oil Price War Heralds Post-Conflict Glut: Bousso EnergyNow.com",
-    "summaryAr": "Middle East Oil Price War Heralds Post-Conflict Glut: Bousso EnergyNow.com",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Iran rejects Vance, Bessent proposal, says no talks with US unless sanctions, naval blockade ended - The Jerusalem Post",
-    "titleAr": "Iran rejects Vance, Bessent proposal, says no talks with US unless sanctions, naval blockade ended - The Jerusalem Post",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96X0NEdUdHVE92Q0RuMTRJeEN4ODVxSDZMUWN4WnJXWjZKOE5zelJncEg5c3ktRm85YWVRaTh1Z3p5bWYwZDRUUDhxYTVTZC15UXRtNERzT1Y0bTNleDN5S2loWHlLWU50TGc?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1798467653000,
-    "summaryEn": "Iran rejects Vance, Bessent proposal, says no talks with US unless sanctions, naval blockade ended The Jerusalem Post",
-    "summaryAr": "Iran rejects Vance, Bessent proposal, says no talks with US unless sanctions, naval blockade ended The Jerusalem Post",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
       }
     ]
   }
