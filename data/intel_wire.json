@@ -1,5 +1,53 @@
 [
   {
+    "titleEn": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
+    "titleAr": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
+    "link": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798677646000,
+    "summaryEn": "This is a breaking news story.",
+    "summaryAr": "This is a breaking news story.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Hong Kong lights up skies with its largest-ever drone show",
+    "titleAr": "Hong Kong lights up skies with its largest-ever drone show",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798675245000,
+    "summaryEn": "Hong Kong staged a record 5,000 drones over the skies at Victoria Harbour waterfront.",
+    "summaryAr": "Hong Kong staged a record 5,000 drones over the skies at Victoria Harbour waterfront.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
+    "titleAr": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798675200000,
+    "summaryEn": "More tankers catch fire after hitting mines in the Strait of Hormuz as Trump prepares to meet his team on Iran combat.",
+    "summaryAr": "More tankers catch fire after hitting mines in the Strait of Hormuz as Trump prepares to meet his team on Iran combat.",
+    "tags": [
+      {
+        "textEn": "MARITIME",
+        "textAr": "ملاحة بحرية",
+        "class": "tag-urgent"
+      }
+    ]
+  },
+  {
     "titleEn": "Israeli president condemns racism after attacks on Palestinian citizens",
     "titleAr": "Israeli president condemns racism after attacks on Palestinian citizens",
     "link": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
@@ -12,6 +60,22 @@
         "textEn": "INTEL",
         "textAr": "استخبارات",
         "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Yemen's Houthis urge evacuation of Riyadh commercial tower, say it is a target - Reuters",
+    "titleAr": "Yemen's Houthis urge evacuation of Riyadh commercial tower, say it is a target - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQelY3ekpEWW5ONGNwVEZyalMzcEJRVVJveXhOSXJKZV96VC1aTm82a3cydGdSZ0NJV182SEt0LURKR0haRm9GVzJNeTNqUVV3TkZoYmNiNlNuZm84U01kWFpvdHptUnFSek9qNEd0VTdvaHhBMHRaLUVTeGZJLW5PeWdZRk5GLTZESFAxeDNPemxHTGFlSjhmMVRyTFZRWElPNFQtTVRCUi1LMjhZZHFhd1VMTUZTcnpwcXUxazBZTWFjWVE?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1798671968000,
+    "summaryEn": "Yemen's Houthis urge evacuation of Riyadh commercial tower, say it is a target Reuters",
+    "summaryAr": "Yemen's Houthis urge evacuation of Riyadh commercial tower, say it is a target Reuters",
+    "tags": [
+      {
+        "textEn": "MARITIME",
+        "textAr": "ملاحة بحرية",
+        "class": "tag-urgent"
       }
     ]
   },
@@ -180,57 +244,9 @@
     "titleAr": "Gianni Infantino urged to step in over anti-Arab football chants in Israel - The National",
     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUlpuYTBzd3VOMXBERVlNTGxYWWM5ZzRDY29ueS1fVWlZVVc0VjByeW1fOWY5U2lpcDVXazREZ2lBWnRHZlc0amoyYkE2bTQyRHhIVktxbTlNcGNpRVJSaFFOLTJTaE0xZVlWWXhVcEpFc2NFN2xYdmJMd3ZFU0MxOVp1Zm5aZkNCOWkxM2RBR1hYNlRUQWx6MDRfMTE2aXdjMzF3YklvMGc2SnZ4WVJXZWZuUmVsaDBlRU0yWGVmX3JyNmhERmtR?oc=5",
     "source": "Reuters (Google News)",
-    "pubDate": 1798653600000,
+    "pubDate": 1798653750000,
     "summaryEn": "Gianni Infantino urged to step in over anti-Arab football chants in Israel The National",
     "summaryAr": "Gianni Infantino urged to step in over anti-Arab football chants in Israel The National",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Cuban president says US claims of drone threat ‘completely ridiculous’",
-    "titleAr": "Cuban president says US claims of drone threat ‘completely ridiculous’",
-    "link": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798649875000,
-    "summaryEn": "Experts say images shared by Washington of drones it targeted do not have major offensive capabilities.",
-    "summaryAr": "Experts say images shared by Washington of drones it targeted do not have major offensive capabilities.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
-    "titleAr": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
-    "link": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798646192000,
-    "summaryEn": "Baghdad and Kataib Hezbollah advance disarmament talks, signalling progress to bring militias under state control.",
-    "summaryAr": "Baghdad and Kataib Hezbollah advance disarmament talks, signalling progress to bring militias under state control.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
-    "titleAr": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798644695000,
-    "summaryEn": "Russian strikes damaged at least three high-rise buildings and a kindergarten in Kyiv.",
-    "summaryAr": "Russian strikes damaged at least three high-rise buildings and a kindergarten in Kyiv.",
     "tags": [
       {
         "textEn": "INTEL",
@@ -434,27 +450,11 @@
   {
     "titleEn": "Red Cross delivers medical supplies to Yemen's besieged Taiz - Reuters",
     "titleAr": "Red Cross delivers medical supplies to Yemen's besieged Taiz - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtcGF0dmpKcU05TEFheW5vOElDVlVXSks1Rk94aWpEdHhVbVVlbEp3amE1RVpjZTRtTnR3enpjdFdtNndRSU1qbUZTeVVkOUphUGQwTzNOaUtXRjYyLWczdkF2dTFCa2s?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRWNvbnF1b0dTR240T0RkMURyTHg0M2V5Y21NSGZ2eFBlQkFhVjJ0VzBaTk9jc2laMmR0dVpkWThXZWkzb3VVYXZIRDFnQURmSDk5Q2x4Ujc4V0Z4MXFCU0tXM1RNNVB0VGs3TTBadk53WXZTaU14ek9wY2hNODg1V3Nvc1IxbjV2c1BKdTVWNXA4eHVtUUZyZDFrSkp3TFJZdERkVnJXa3B3RUVJcTRB?oc=5",
     "source": "Reuters (Google News)",
-    "pubDate": 1798589434000,
+    "pubDate": 1798590124000,
     "summaryEn": "Red Cross delivers medical supplies to Yemen's besieged Taiz Reuters",
     "summaryAr": "Red Cross delivers medical supplies to Yemen's besieged Taiz Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Middle East Oil Refineries Could Ramp Up Output in 40-60 Days From End of Crisis, Vitol Bahrain Says - EnergyNow.com",
-    "titleAr": "Middle East Oil Refineries Could Ramp Up Output in 40-60 Days From End of Crisis, Vitol Bahrain Says - EnergyNow.com",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUGVBN1EyZ0xKOURvRndfTkhLMkZWNW5seHVaNGNvWE9TV0dJa0hjQ05ZQzA3TGlpQWk0R2s1bnROQmVnamJ1YkFKM25sTGpIbmRldjRybW02YXlLMFcyNEs4VF9OYVBERUk2M3JLaEkwSGhKM244cTJ5WG5HNjRNTDU1eTQyZmd3TVhCZVczbWVreWd3WmJSS1IzRUl0VzUtYmxORER2U1pyQnJ2Z1F4UFhWRmlGWHdvZzRoRmpqeVZzdWNsaDdpTFBn?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1798584251000,
-    "summaryEn": "Middle East Oil Refineries Could Ramp Up Output in 40-60 Days From End of Crisis, Vitol Bahrain Says EnergyNow.com",
-    "summaryAr": "Middle East Oil Refineries Could Ramp Up Output in 40-60 Days From End of Crisis, Vitol Bahrain Says EnergyNow.com",
     "tags": [
       {
         "textEn": "INTEL",
@@ -492,6 +492,22 @@
         "textEn": "INTEL",
         "textAr": "استخبارات",
         "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Oil prices dip despite Gulf tanker attacks - Yahoo Finance",
+    "titleAr": "Oil prices dip despite Gulf tanker attacks - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcnNCMXM1LU8yX2JyTFFNZ2xJejRRRVg3M0tkeEpobnlhVGY2TzlMczdQVXpGemF4T0VhNEdVY0RueWsxYVhXQ2hSOVBHODhRTEs0YnYxTkluS0lPQzlGcnQ3alZuaXd4b0R2Vk1ITkdQT0NxOVlqeDNRYW1OSVNkODk0ZWk2TE1zV2huMWVfYlY?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1798583548000,
+    "summaryEn": "Oil prices dip despite Gulf tanker attacks Yahoo Finance",
+    "summaryAr": "Oil prices dip despite Gulf tanker attacks Yahoo Finance",
+    "tags": [
+      {
+        "textEn": "MARITIME",
+        "textAr": "ملاحة بحرية",
+        "class": "tag-urgent"
       }
     ]
   },
@@ -700,22 +716,6 @@
         "textEn": "MARITIME",
         "textAr": "ملاحة بحرية",
         "class": "tag-urgent"
-      }
-    ]
-  },
-  {
-    "titleEn": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-    "titleAr": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-    "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-    "source": "The Hacker News",
-    "pubDate": 1798530625000,
-    "summaryEn": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, …",
-    "summaryAr": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, …",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
       }
     ]
   }
