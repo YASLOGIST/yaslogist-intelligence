@@ -1,12 +1,44 @@
 [
   {
-    "titleEn": "2026 in review: Wars, elections and the year’s biggest stories",
-    "titleAr": "2026 in review: Wars, elections and the year’s biggest stories",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
+    "titleEn": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+    "titleAr": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+    "link": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
     "source": "Al Jazeera",
-    "pubDate": 1798736788000,
-    "summaryEn": "From the US raid in Venezuela to its strike on Cuba, the war involving Iran, ongoing genocide in Gaza and the Ukraine.",
-    "summaryAr": "From the US raid in Venezuela to its strike on Cuba, the war involving Iran, ongoing genocide in Gaza and the Ukraine.",
+    "pubDate": 1798749976000,
+    "summaryEn": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
+    "summaryAr": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Colombian president warns of ‘intensified offensive’ after new drone attack",
+    "titleAr": "Colombian president warns of ‘intensified offensive’ after new drone attack",
+    "link": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798749256000,
+    "summaryEn": "President Abelardo de la Espriella said two soldiers were killed by an armed faction linked to FARC splinter group.",
+    "summaryAr": "President Abelardo de la Espriella said two soldiers were killed by an armed faction linked to FARC splinter group.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Oil surges 7% as Trump weighs resuming Iran strikes - Reuters",
+    "titleAr": "Oil surges 7% as Trump weighs resuming Iran strikes - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1798747395000,
+    "summaryEn": "Oil surges 7% as Trump weighs resuming Iran strikes Reuters",
+    "summaryAr": "Oil surges 7% as Trump weighs resuming Iran strikes Reuters",
     "tags": [
       {
         "textEn": "INTEL",
@@ -20,9 +52,105 @@
     "titleAr": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
     "source": "Reuters (Google News)",
-    "pubDate": 1798735757000,
+    "pubDate": 1798746219000,
     "summaryEn": "Iran says it is ready for renewed war as Trump weighs resuming strikes Reuters",
     "summaryAr": "Iran says it is ready for renewed war as Trump weighs resuming strikes Reuters",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
+    "titleAr": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
+    "link": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798745101000,
+    "summaryEn": "Rights office says killings, displacement and annexation of Palestinian land persisted through December with impunity.",
+    "summaryAr": "Rights office says killings, displacement and annexation of Palestinian land persisted through December with impunity.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Iran War Upends IEA’s Oil Market Outlook as Global Supply and Demand to Contract in 2026 - EnergyNow.com",
+    "titleAr": "Iran War Upends IEA’s Oil Market Outlook as Global Supply and Demand to Contract in 2026 - EnergyNow.com",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPak5XcGxWUXBlNVhTbFd3RkFvM2dzMUdvcm84a3Nzc2hxLVJYMU1zOHBsYlY0eV90Z2NlY0xDajNSdUxweFJ6WVprRjNzOHVrT0cwbXM0LUZvRHRmdF9VMEN0NUZpZ1VjYjFNeEdiSHZ1SHpyZ2otTVhyLXVsb09yVm1NUUhQM2dMMUNkQjFCalh1a2Y3bjlqX1ZNOHFVRDM5Ylh2clBwd0JmTUFtcmZUeUUyRnhsRXNjeUE?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1798741072000,
+    "summaryEn": "Iran War Upends IEA’s Oil Market Outlook as Global Supply and Demand to Contract in 2026 EnergyNow.com",
+    "summaryAr": "Iran War Upends IEA’s Oil Market Outlook as Global Supply and Demand to Contract in 2026 EnergyNow.com",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Cuba deploys military vehicle in Havana after US strike",
+    "titleAr": "Cuba deploys military vehicle in Havana after US strike",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798740995000,
+    "summaryEn": "Cuban soldiers and an armoured vehicle were seen in Havana’s Revolution Square after a US strike on a naval shipyard.",
+    "summaryAr": "Cuban soldiers and an armoured vehicle were seen in Havana’s Revolution Square after a US strike on a naval shipyard.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
+    "titleAr": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
+    "link": "https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798740832000,
+    "summaryEn": "US and Israeli pressure, as well as calls from inside Lebanon, are increasing for the LAF to confront Hezbollah.",
+    "summaryAr": "US and Israeli pressure, as well as calls from inside Lebanon, are increasing for the LAF to confront Hezbollah.",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "UN rights chief urges probe of strike in Sudan that killed Al Jazeera cameraman - Reuters",
+    "titleAr": "UN rights chief urges probe of strike in Sudan that killed Al Jazeera cameraman - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbzVuc1JieGJKbnh1bDRyU0M4blUtSG1GcFNuN0JXak1fRDZUTTJLUjhqUHJ4bGZmTVB6NGVDbUdIOFlfLTZuSTRUakIyYU9zNEthWTRKTUs4THlkcmlmTk9BT1N2OEt3WnA3VVRITFpHTklqVThISTdPRmtBZ1d2N0NIRENKMUNuVTBLU09wTHpSMFNIb0lPYWZBQ3F4THVWZUZTM0ZESnFoUEl0Z1pCU0lrdU9ORTEweGF0RnpjRTc?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1798738936000,
+    "summaryEn": "UN rights chief urges probe of strike in Sudan that killed Al Jazeera cameraman Reuters",
+    "summaryAr": "UN rights chief urges probe of strike in Sudan that killed Al Jazeera cameraman Reuters",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "2026 in review: Wars, elections and the year’s biggest stories",
+    "titleAr": "2026 in review: Wars, elections and the year’s biggest stories",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss",
+    "source": "Al Jazeera",
+    "pubDate": 1798736788000,
+    "summaryEn": "From the US raid in Venezuela to its strike on Cuba, the war involving Iran, ongoing genocide in Gaza and the Ukraine.",
+    "summaryAr": "From the US raid in Venezuela to its strike on Cuba, the war involving Iran, ongoing genocide in Gaza and the Ukraine.",
     "tags": [
       {
         "textEn": "INTEL",
@@ -80,22 +208,6 @@
     ]
   },
   {
-    "titleEn": "UN rights chief urges probe of strike in Sudan that killed Al Jazeera cameraman - Reuters",
-    "titleAr": "UN rights chief urges probe of strike in Sudan that killed Al Jazeera cameraman - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbzVuc1JieGJKbnh1bDRyU0M4blUtSG1GcFNuN0JXak1fRDZUTTJLUjhqUHJ4bGZmTVB6NGVDbUdIOFlfLTZuSTRUakIyYU9zNEthWTRKTUs4THlkcmlmTk9BT1N2OEt3WnA3VVRITFpHTklqVThISTdPRmtBZ1d2N0NIRENKMUNuVTBLU09wTHpSMFNIb0lPYWZBQ3F4THVWZUZTM0ZESnFoUEl0Z1pCU0lrdU9ORTEweGF0RnpjRTc?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1798730870000,
-    "summaryEn": "UN rights chief urges probe of strike in Sudan that killed Al Jazeera cameraman Reuters",
-    "summaryAr": "UN rights chief urges probe of strike in Sudan that killed Al Jazeera cameraman Reuters",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
     "titleEn": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
     "titleAr": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
     "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
@@ -144,70 +256,6 @@
     ]
   },
   {
-    "titleEn": "Saudi-led coalition says Yemen's Houthis have begun laying naval mines in southern Red Sea - Reuters",
-    "titleAr": "Saudi-led coalition says Yemen's Houthis have begun laying naval mines in southern Red Sea - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPc2laV3RrdUxkcExybGF0c2tKQ2dISUxyY1hrNVZqemhOcm1lUDdTUXVKeER3RFByY3ktVXNwcjh6azlZYUNLVlROQTl6N1E2MXFjdUtoZXh3WmFrN251UTZRQi1iWGhreFd5TnBTQm1HN0M5Q1dtdXUzbXFpOXczdXoxMVB2cjM0RVZYLWJqV3I0SExENjZyWGV5TEJsYmZpYndlaGJJSWNlR0VVeDh6cnIzZm5kYVlaemVrX0Q4aHI2eER5bkh3YU5oX1I?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1798726199000,
-    "summaryEn": "Saudi-led coalition says Yemen's Houthis have begun laying naval mines in southern Red Sea Reuters",
-    "summaryAr": "Saudi-led coalition says Yemen's Houthis have begun laying naval mines in southern Red Sea Reuters",
-    "tags": [
-      {
-        "textEn": "MARITIME",
-        "textAr": "ملاحة بحرية",
-        "class": "tag-urgent"
-      }
-    ]
-  },
-  {
-    "titleEn": "Why was JD Vance missing when Trump announced the Cuba strikes?",
-    "titleAr": "Why was JD Vance missing when Trump announced the Cuba strikes?",
-    "link": "https://www.aljazeera.com/news/2026/12/31/why-was-jd-vance-missing-when-trump-announced-the-cuba-strikes?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798724540000,
-    "summaryEn": "Trump, Rubio and Hegseth have all defended Monday's attack, but the vice president has stayed out of public view.",
-    "summaryAr": "Trump, Rubio and Hegseth have all defended Monday's attack, but the vice president has stayed out of public view.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "‘I just want it to end’: Cubans reflect on the US strikes in Havana",
-    "titleAr": "‘I just want it to end’: Cubans reflect on the US strikes in Havana",
-    "link": "https://www.aljazeera.com/features/longform/2026/12/31/i-just-want-it-to-end-cubans-reflect-on-the-us-strikes-in-havana?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798723146000,
-    "summaryEn": "Residents in Havana's Casablanca neighbourhood say they were terrified by Monday's US bombing campaign at a nearby site.",
-    "summaryAr": "Residents in Havana's Casablanca neighbourhood say they were terrified by Monday's US bombing campaign at a nearby site.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
-    "titleAr": "Yemeni parties demand UN action after Houthi attack kills two in Taiz",
-    "link": "https://www.aljazeera.com/news/2026/12/31/yemeni-parties-demand-un-action-after-houthi-attack-kills-two-in-taiz?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798721981000,
-    "summaryEn": "Political bloc says Houthi attack hit residential areas in besieged Taiz, killing two and wounding at least 47.",
-    "summaryAr": "Political bloc says Houthi attack hit residential areas in besieged Taiz, killing two and wounding at least 47.",
-    "tags": [
-      {
-        "textEn": "MARITIME",
-        "textAr": "ملاحة بحرية",
-        "class": "tag-urgent"
-      }
-    ]
-  },
-  {
     "titleEn": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
     "titleAr": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
     "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
@@ -224,45 +272,13 @@
     ]
   },
   {
-    "titleEn": "Turkish football fans set to unite at New Year’s march for Gaza in Istanbul",
-    "titleAr": "Turkish football fans set to unite at New Year’s march for Gaza in Istanbul",
-    "link": "https://www.aljazeera.com/sports/2026/12/31/turkish-football-fans-set-to-unite-at-new-years-march-for-gaza-in-istanbul?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798720142000,
-    "summaryEn": "Pro-Palestinian flags and banners have become a regular sight in Turkish stadiums amid Israel's genocidal war on Gaza.",
-    "summaryAr": "Pro-Palestinian flags and banners have become a regular sight in Turkish stadiums amid Israel's genocidal war on Gaza.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Tehran says scientists assassinated: Israel’s history of killings in Iran",
-    "titleAr": "Tehran says scientists assassinated: Israel’s history of killings in Iran",
-    "link": "https://www.aljazeera.com/news/2026/12/31/iran-says-scientists-assassinated-how-israel-carried-out-killings-in-iran?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798719175000,
-    "summaryEn": "Assassinations mark the continuation of Israel’s covert operations, alongside open conflict.",
-    "summaryAr": "Assassinations mark the continuation of Israel’s covert operations, alongside open conflict.",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "Mohamed Salah Avenue: Mayor defends call to rename street after footballer",
-    "titleAr": "Mohamed Salah Avenue: Mayor defends call to rename street after footballer",
-    "link": "https://www.aljazeera.com/sports/2026/12/31/mohamed-salah-street-trabzon-turkiye-football-super-lig?traffic_source=rss",
-    "source": "Al Jazeera",
-    "pubDate": 1798716693000,
-    "summaryEn": "Egyptian striker has helped Turkish Super League team Trabzonspor in their title challenge.",
-    "summaryAr": "Egyptian striker has helped Turkish Super League team Trabzonspor in their title challenge.",
+    "titleEn": "CISA Adds One Known Exploited Vulnerability to Catalog",
+    "titleAr": "CISA Adds One Known Exploited Vulnerability to Catalog",
+    "link": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+    "source": "CISA Advisories",
+    "pubDate": 1798718400000,
+    "summaryEn": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-160777 Halo Service Solutions HaloPSA…",
+    "summaryAr": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-160777 Halo Service Solutions HaloPSA…",
     "tags": [
       {
         "textEn": "INTEL",
@@ -327,6 +343,22 @@
     "pubDate": 1798694383000,
     "summaryEn": "Middle East diesel exports likely hit multi-year low in 2026, data shows Reuters",
     "summaryAr": "Middle East diesel exports likely hit multi-year low in 2026, data shows Reuters",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Iranian state media publishes AI video of Trump being assassinated - South China Morning Post",
+    "titleAr": "Iranian state media publishes AI video of Trump being assassinated - South China Morning Post",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTjZhYnRQYVRlR3V6RFJBTXJzeHM0aGRaVzRfN3lzT0paMUJSUlRrVi05dTdHOHdJS1p6aXRCd0xGdDR5NmV5NjQ1SU1hVmFCSlFEU1d5UmJCX0dsLU14TVhGaGw5aDExSDF0M1FTaHVWa0RTUWhCQkJ0TkNjODFaU0lXc0NqWTFndTdnN05NU2piMkFraFZqWGx4RWFYYW9aZ3ZZTFRNbV9RNWVyUVRvMVZCak9JUVBPb1BRdzRna9IBvwFBVV95cUxNa0J3TEt0czI5b0Q1LVNwTE5lZnVaMVZOdmJBUENuY0E0dnUtSFR5VFVhbk4td2VHOWxHNl9OYVVsWGJhbDRSazJQZFloaFlrc0JKNHc4eTJZM1NvbFhrbkYtREhTUVg3SER3V1gtdmcyODFGcHRPYTc3X3ktUUdablFyc2c0OFBwdDlPTXlDbmM4MVBvVVNvbTliV1hwUGtmelAwUzB4QVpkaFp6QzVOSWxvVGZzTmYyd25fQjVMdw?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1798668562000,
+    "summaryEn": "Iranian state media publishes AI video of Trump being assassinated South China Morning Post",
+    "summaryAr": "Iranian state media publishes AI video of Trump being assassinated South China Morning Post",
     "tags": [
       {
         "textEn": "INTEL",
@@ -407,6 +439,22 @@
     "pubDate": 1798642966000,
     "summaryEn": "Right-wing violence after Netanyahu-backed rallies echoes dark Israel episodes Reuters",
     "summaryAr": "Right-wing violence after Netanyahu-backed rallies echoes dark Israel episodes Reuters",
+    "tags": [
+      {
+        "textEn": "INTEL",
+        "textAr": "استخبارات",
+        "class": ""
+      }
+    ]
+  },
+  {
+    "titleEn": "Middle East war: 6 things UAE residents need to know this evening (Dec 30, 2026) - Gulf News",
+    "titleAr": "Middle East war: 6 things UAE residents need to know this evening (Dec 30, 2026) - Gulf News",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeFJ2ZG5Iblp0Rll0akduRm5sTFdVbTloZDdFUndNSmdkcGdrOWNldnVVQjI5YU1iMVUxQlBmekktc0NIcnFveGx1T2Z1bjV5elVkcXJOa25ZbnNYMkNIZmM4N21MNEY2STVFOU16WjJqYVdpWWRZMTdVYktyMHV4WkZpUjZhVXBPcU1PYWJTZnZoS082TENxV283RjlHV1RRMmtYeklseVM1RUpydW9VR1Q1ONIBwwFBVV95cUxPUjlDZHk4RG9NenVlZ3RCY1V6MUQtVW8wV1haVjdDSFJwbDRpTENuNS1YUWtyUGJYeENQOFVDd1dxX2NCVW1XbTBCSmd5YzdGS0RrWTV3eW0yM3V5Z2xkRGQ1NmhYcUVqMHNnUW1zdmUwaHRJYW1GZTJGOTY1UHlheEw1WWN4ZmxHeDI1TDFVUFZVQl9TY2JDTEpXYVd4VjNJZ0pHY0hDVGZNMXFURk51NVNiVWZfVWxCSGpJNnF5ZDZJUW8?oc=5",
+    "source": "Reuters (Google News)",
+    "pubDate": 1798641885000,
+    "summaryEn": "Middle East war: 6 things UAE residents need to know this evening (Dec 30, 2026) Gulf News",
+    "summaryAr": "Middle East war: 6 things UAE residents need to know this evening (Dec 30, 2026) Gulf News",
     "tags": [
       {
         "textEn": "INTEL",
@@ -668,54 +716,6 @@
         "textEn": "MARITIME",
         "textAr": "ملاحة بحرية",
         "class": "tag-urgent"
-      }
-    ]
-  },
-  {
-    "titleEn": "Trump was briefed on Israeli intelligence asserting Cuba had received drones from Iran: sources - Arab News",
-    "titleAr": "Trump was briefed on Israeli intelligence asserting Cuba had received drones from Iran: sources - Arab News",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPS1hzcHEtODFaRVFHNnhoOVJNZlZvdFF1cTQ1cEJWQzFNbG9tTlg1QjhURjJIVnNCeDZ0M2RtbDJnQUJRbkxEenVEa1pOTnZmSW1DNTlaakkwcFlnczJaQThxQ2dJamxkU3labE5oekd3aTdXOFR1Zmc2QURaLUJyZDRqTU9fRV9rY1NnZHJPbTktYU9ES1VaV2RZak5rR1FZQWx0SFM5azhkc19jdHdTQm9HdmtGcEtyWXRZcG5FT3NhbHdPOTlOUm52SWJVU1FsSXJDbktB?oc=5",
-    "source": "Reuters (Google News)",
-    "pubDate": 1798580460000,
-    "summaryEn": "Trump was briefed on Israeli intelligence asserting Cuba had received drones from Iran: sources Arab News",
-    "summaryAr": "Trump was briefed on Israeli intelligence asserting Cuba had received drones from Iran: sources Arab News",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
-      }
-    ]
-  },
-  {
-    "titleEn": "PaperCut patches seven flaws exploited in zero-day attacks",
-    "titleAr": "PaperCut patches seven flaws exploited in zero-day attacks",
-    "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-    "source": "BleepingComputer",
-    "pubDate": 1798576605000,
-    "summaryEn": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed ser…",
-    "summaryAr": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed ser…",
-    "tags": [
-      {
-        "textEn": "ZERO-DAY",
-        "textAr": "يوم-الصفر",
-        "class": "tag-purple"
-      }
-    ]
-  },
-  {
-    "titleEn": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-    "titleAr": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-    "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-    "source": "BleepingComputer",
-    "pubDate": 1798571852000,
-    "summaryEn": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
-    "summaryAr": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
-    "tags": [
-      {
-        "textEn": "INTEL",
-        "textAr": "استخبارات",
-        "class": ""
       }
     ]
   }

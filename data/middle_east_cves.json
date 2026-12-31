@@ -1,58 +1,58 @@
 [
   {
-    "id": "CVE-2026-121879",
-    "system": "SICAM FCM Configurator",
-    "severity": "Critical",
-    "cvss": 9.3,
-    "badge": "badge-critical"
-  },
-  {
-    "id": "CVE-2026-136161",
+    "id": "CVE-2026-136162",
     "system": "SIMATIC Drive Controller CPU 1504D TF (6ES7615-4DF10-0AB0)",
     "severity": "High",
     "cvss": 8.2,
     "badge": "badge-high"
   },
   {
-    "id": "CVE-2026-64979",
-    "system": "SIMATIC Drive Controller CPU 1504D TF (6ES7615-4DF10-0AB0)",
+    "id": "CVE-2026-101199",
+    "system": "Building X Access for Android",
     "severity": "Medium",
-    "cvss": 6.3,
+    "cvss": 6.8,
     "badge": "badge-medium"
   },
   {
-    "id": "CVE-2026-64978",
-    "system": "SIMATIC Drive Controller CPU 1504D TF (6ES7615-4DF10-0AB0)",
-    "severity": "Medium",
-    "cvss": 6.3,
-    "badge": "badge-medium"
-  },
-  {
-    "id": "CVE-2026-142119",
-    "system": "OnlyOffice Workspace",
-    "severity": "Critical",
-    "cvss": 9.8,
-    "badge": "badge-critical"
-  },
-  {
-    "id": "CVE-2026-123903",
-    "system": "VMware vCenter Server",
-    "severity": "Critical",
-    "cvss": 9.8,
-    "badge": "badge-critical"
-  },
-  {
-    "id": "CVE-2026-81576",
-    "system": "codemeter-runtime",
+    "id": "CVE-2026-101194",
+    "system": "Building X Access for Android",
     "severity": "High",
-    "cvss": 7.7,
+    "cvss": 7.1,
     "badge": "badge-high"
   },
   {
-    "id": "CVE-2026-81575",
+    "id": "CVE-2026-121005",
+    "system": "Tecnomatix Plant Simulation V2504",
+    "severity": "High",
+    "cvss": 7.3,
+    "badge": "badge-high"
+  },
+  {
+    "id": "CVE-2026-121004",
+    "system": "Tecnomatix Plant Simulation V2504",
+    "severity": "High",
+    "cvss": 7.3,
+    "badge": "badge-high"
+  },
+  {
+    "id": "CVE-2026-81574",
     "system": "codemeter-runtime",
     "severity": "High",
-    "cvss": 7.5,
+    "cvss": 8.2,
+    "badge": "badge-high"
+  },
+  {
+    "id": "CVE-2026-81573",
+    "system": "codemeter-runtime",
+    "severity": "High",
+    "cvss": 8.6,
+    "badge": "badge-high"
+  },
+  {
+    "id": "CVE-2026-81572",
+    "system": "codemeter-runtime",
+    "severity": "High",
+    "cvss": 7.8,
     "badge": "badge-high"
   }
 ]
